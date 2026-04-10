@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="6f00df3e934c8710e21b313efaba1078" extends="baseline_core" label="Milestone Baseline" max_length="40" name="project_key_milestone_baseline" type="collection">
+        <element attributes="edge_encryption_enabled=true,field_decorations=rollup_calc_field_decoration" hint="Planned start date" label="Actual start date" max_length="40" name="work_start" read_only="true" read_only_option="client_script_modifiable" type="glide_date_time"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:gs.nowDateTime()" hint="Planned end date" label="Planned end date" max_length="40" name="end_date" read_only="true" read_only_option="client_script_modifiable" type="glide_date_time"/>
+        <element attributes="edge_encryption_enabled=true,field_decorations=rollup_calc_field_decoration" default="javascript:gs.nowDateTime()" hint="Planned start date" label="Planned start date" max_length="40" name="start_date" read_only="true" read_only_option="client_script_modifiable" type="glide_date_time"/>
+        <element attributes="edge_encryption_enabled=true" display="true" label="Short description" max_length="160" name="short_description" read_only="true" read_only_option="client_script_modifiable" type="string"/>
+        <element label="Key milestone" max_length="40" name="key_milestone" type="boolean"/>
+        <element attributes="edge_encryption_enabled=true,ignore_filter_on_new=true,ts_weight=50" default="javascript:getNextObjNumberPadded();" label="Number" max_length="40" name="number" read_only="true" read_only_option="client_script_modifiable" type="string"/>
+        <element attributes="field_decorations=rollup_calc_field_decoration" default="0" hint="Percentage of work completed" label="Percent complete" max_length="15" name="percent_complete" read_only="true" read_only_option="client_script_modifiable" type="percent_complete"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" default="asap" hint="Rule to define how the start date is determined" label="Time constraint" max_length="40" name="time_constraint" read_only="true" read_only_option="client_script_modifiable" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Start ASAP" sequence="1" value="asap"/>
+                <element inactive_on_update="false" label="Must start on" sequence="2" value="start_on"/>
+                <element inactive_on_update="false" label="Start no earlier than" sequence="3" value="snet"/>
+                <element inactive_on_update="false" label="Start no later than" sequence="4" value="snlt"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" choice="3" choice_field="status" choice_table="planned_task" default="green" label="Status" max_length="40" name="status" type="string">
+            <choice/>
+        </element>
+        <element attributes="ignore_filter_on_new=true" default="true" label="Active" max_length="40" name="active" read_only="true" read_only_option="client_script_modifiable" type="boolean"/>
+        <element choice="3" default="1" label="State" max_length="40" name="state" read_only="true" read_only_option="client_script_modifiable" type="integer">
+            <choice>
+                <element inactive_on_update="false" label="Closed Skipped" sequence="5" value="7"/>
+                <element inactive_on_update="false" label="Open" sequence="1" value="1"/>
+                <element inactive_on_update="false" label="Work in Progress" sequence="2" value="2"/>
+                <element inactive_on_update="false" label="Closed Complete" sequence="3" value="3"/>
+                <element inactive_on_update="false" label="Pending" sequence="-5" value="-5"/>
+                <element inactive_on_update="false" label="Closed Incomplete" sequence="4" value="4"/>
+            </choice>
+        </element>
+    </element>
+</database>

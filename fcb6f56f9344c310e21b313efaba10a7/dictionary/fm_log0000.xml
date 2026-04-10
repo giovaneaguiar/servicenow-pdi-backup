@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="c6cf433a934c8710e21b313efaba1010" extends="syslog0000" label="Financial Management Log" max_length="40" name="fm_log0000" type="collection"/>
+</database>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="b4df8b3a934c8710e21b313efaba1026" label="Project Template" max_length="40" name="project_template" type="collection">
+        <element attributes="base_start=true" default="javascript:SNC.PPMConfig.getProjectTable(current.getTableName());" label="Table" max_length="80" name="table" read_only="true" read_only_option="client_script_modifiable" table_reference="true" type="table_name"/>
+        <element attributes="edge_encryption_enabled=true" display="true" label="Name" max_length="40" name="name" type="string"/>
+        <element dependent="table" label="Default template" max_length="65000" name="default_template" read_only="true" read_only_option="client_script_modifiable" type="template_value"/>
+        <element default="true" label="Active" max_length="40" name="active" type="boolean"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Description" max_length="100" name="description" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Project Calculation Type" max_length="40" name="calculation_type" read_only="true" read_only_option="client_script_modifiable" type="string"/>
+        <element default="global" hint="Domain to which the template belongs" label="Domain" max_length="32" name="sys_domain" type="domain_id"/>
+        <element dependent="table" label="Template" max_length="65000" name="template" type="template_value"/>
+        <index name="index">
+            <element name="sys_domain"/>
+        </index>
+    </element>
+</database>

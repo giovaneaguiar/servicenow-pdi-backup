@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="94ffcbba934c8710e21b313efaba1076" label="Program Status Report" max_length="40" name="program_status" type="collection">
+        <element label="Comments on Resources" max_length="65536" name="resources_comments" type="html"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Cost" max_length="40" name="cost" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Yellow" sequence="2" value="yellow"/>
+                <element inactive_on_update="false" label="Red" sequence="3" value="red"/>
+                <element inactive_on_update="false" label="Green" sequence="1" value="green"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" hint="Actual end date of the program" label="Actual end date" max_length="40" name="work_end" read_only="true" read_only_option="client_script_modifiable" type="glide_date_time"/>
+        <element attributes="encode_utf8=false" label="Program" max_length="32" name="program" read_only="true" read_only_option="client_script_modifiable" reference="pm_program" reference_cascade_rule="delete" type="reference"/>
+        <element label="Comments" max_length="65536" name="comments" type="html"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Scope" max_length="40" name="scope" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Green" sequence="1" value="green"/>
+                <element inactive_on_update="false" label="Yellow" sequence="2" value="yellow"/>
+                <element inactive_on_update="false" label="Red" sequence="3" value="red"/>
+            </choice>
+        </element>
+        <element attributes="omit_sys_original=true" hint="Planned cost of the program" label="Planned cost" max_length="20" name="planned_cost" read_only="true" read_only_option="client_script_modifiable" type="currency"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Schedule" max_length="40" name="schedule" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Green" sequence="1" value="green"/>
+                <element inactive_on_update="false" label="Yellow" sequence="2" value="yellow"/>
+                <element inactive_on_update="false" label="Red" sequence="3" value="red"/>
+            </choice>
+        </element>
+        <element choice="3" choice_field="state" choice_table="task" hint="State of the program" label="State" max_length="40" name="state" read_only="true" read_only_option="client_script_modifiable" type="integer">
+            <choice/>
+        </element>
+        <element attributes="edge_encryption_enabled=true" default="javascript:getNextObjNumberPadded();" label="Number" max_length="130" name="number" type="string"/>
+        <element label="Comments on Cost" max_length="65536" name="cost_comments" type="html"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Budget" max_length="40" name="budget" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Yellow" sequence="2" value="yellow"/>
+                <element inactive_on_update="false" label="Red" sequence="3" value="red"/>
+                <element inactive_on_update="false" label="Green" sequence="1" value="green"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" hint="Actual start date of the program" label="Actual start date" max_length="40" name="work_start" read_only="true" read_only_option="client_script_modifiable" type="glide_date_time"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" choice_field="phase" choice_table="pm_program" hint="program phase" label="Phase" max_length="40" name="phase" read_only="true" read_only_option="client_script_modifiable" type="string">
+            <choice/>
+        </element>
+        <element label="Executive Summary" max_length="65536" name="executive_summary" type="html"/>
+        <element label="Key Activities planned" max_length="65536" name="key_activities_next_week" type="html"/>
+        <element attributes="omit_sys_original=true" hint="Budget cost of the program" label="Budget Cost" max_length="20" name="budget_cost" read_only="true" read_only_option="client_script_modifiable" type="currency"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Resources" max_length="40" name="resources" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Green" sequence="1" value="green"/>
+                <element inactive_on_update="false" label="Yellow" sequence="2" value="yellow"/>
+                <element inactive_on_update="false" label="Red" sequence="3" value="red"/>
+            </choice>
+        </element>
+        <element default="0" hint="Percentage of work completed of the program" label="Percent Complete" max_length="15" name="percent_complete" read_only="true" read_only_option="client_script_modifiable" type="percent_complete"/>
+        <element label="Comments on Scope" max_length="65536" name="scope_comments" type="html"/>
+        <element choice="3" default="javascript:current.getTableName();" hint="TeamSpace to which the program status report belongs" label="Task type" max_length="80" name="sys_class_name" read_only="true" read_only_option="client_script_modifiable" type="sys_class_name">
+            <choice/>
+        </element>
+        <element label="Comments on Budget" max_length="65536" name="budget_comments" type="html"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Overall Health" max_length="40" name="overall_health" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Yellow" sequence="2" value="yellow"/>
+                <element inactive_on_update="false" label="Red" sequence="3" value="red"/>
+                <element inactive_on_update="false" label="Green" sequence="1" value="green"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" hint="Estimated end date of the program" label="Planned end date" max_length="40" name="end_date" read_only="true" read_only_option="client_script_modifiable" type="glide_date_time"/>
+        <element default="javascript:new GlideDateTime().getLocalDate()" label="Status Date" mandatory="true" max_length="130" name="as_on" type="date"/>
+        <element attributes="edge_encryption_enabled=true" hint="Estimated start date of the program" label="Planned start date" max_length="40" name="start_date" read_only="true" read_only_option="client_script_modifiable" type="glide_date_time"/>
+        <element label="Last Week's Achievements" max_length="65536" name="achievements_last_week" type="html"/>
+        <element attributes="omit_sys_original=true" hint="Actual cost of the program" label="Actual cost" max_length="20" name="work_cost" read_only="true" read_only_option="client_script_modifiable" type="currency"/>
+        <element label="Comments on Schedule" max_length="65536" name="schedule_comments" type="html"/>
+        <element default="global" hint="Domain to which the status belongs" label="Domain" max_length="32" name="sys_domain" type="domain_id"/>
+        <index name="index">
+            <element name="program"/>
+        </index>
+        <index name="index2">
+            <element name="sys_class_name"/>
+        </index>
+        <index name="index3">
+            <element name="sys_domain"/>
+        </index>
+    </element>
+</database>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" audit="true" db_object_id="07dfc77a934c8710e21b313efaba1015" extends="sys_import_set_row" label="Import planned task" max_length="40" name="imp_planned_task" type="collection">
+        <element attributes="edge_encryption_enabled=true" label="Short description" max_length="160" name="u_short_description" type="string"/>
+        <element attributes="edge_encryption_enabled=true" hint="Constraint Date field shows the date associated with constraint type" label="Constraint date" max_length="40" name="u_constraint_date" type="glide_date_time"/>
+        <element label="Milestone" max_length="40" name="u_milestone" type="boolean"/>
+        <element attributes="edge_encryption_enabled=true" label="Dependency" max_length="400" name="u_dependency_text" type="string"/>
+        <element attributes="edge_encryption_enabled=true,field_decorations=rollup_calc_field_decoration" default="javascript:new GlideDateTime().getDisplayValue()" hint="Planned end date" label="Planned end date" max_length="40" name="u_end_date" type="glide_date_time"/>
+        <element attributes="edge_encryption_enabled=true,field_decorations=rollup_calc_field_decoration" hint="Estimated duration" label="Duration" max_length="40" name="u_duration" type="string"/>
+        <element attributes="field_decorations=rollup_calc_field_decoration" default="0" hint="Percentage of work completed" label="Percent complete" max_length="15" name="u_percent_complete" type="percent_complete"/>
+        <element label="Key milestone" max_length="40" name="u_key_milestone" type="boolean"/>
+        <element attributes="edge_encryption_enabled=true,field_decorations=rollup_calc_field_decoration" hint="Actual duration" label="Actual duration" max_length="40" name="u_work_duration" type="string"/>
+        <element attributes="edge_encryption_enabled=true" hint="Work Breakdown Structure" label="WBS" max_length="80" name="u_wbs" read_only="true" read_only_option="client_script_modifiable" type="string"/>
+        <element attributes="edge_encryption_enabled=true" hint="Actual end date of the project" label="Actual end date" max_length="40" name="u_work_end" type="glide_date_time"/>
+        <element label="WBS Order" max_length="40" name="u_wbs_order" type="integer"/>
+        <element attributes="edge_encryption_enabled=true" hint="Actual start date of the project" label="Actual start date" max_length="40" name="u_work_start" type="glide_date_time"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" choice_field="time_constraint" choice_table="planned_task" default="asap" hint="Rule to define how the start date is determined" label="Time constraint" max_length="40" name="u_time_constraint" type="string">
+            <choice/>
+        </element>
+        <element default="global" hint="Domain to which the task belongs" label="Domain" max_length="32" name="u_sys_domain" type="domain_id"/>
+        <element attributes="edge_encryption_enabled=true,field_decorations=rollup_calc_field_decoration" default="javascript:new GlideDateTime().getDisplayValue()" hint="Planned start date" label="Planned start date" max_length="40" name="u_start_date" type="glide_date_time"/>
+        <element attributes="edge_encryption_enabled=true" label="Number" max_length="40" name="u_number" type="string"/>
+        <element attributes="encode_utf8=false" label="Project" mandatory="true" max_length="32" name="u_project" reference="planned_task" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" label="Parent wbs" max_length="80" name="u_parent_wbs" type="string"/>
+        <element choice="3" label="Task type" max_length="80" name="u_sys_class_name" type="sys_class_name">
+            <choice/>
+        </element>
+        <element choice="3" choice_field="state" choice_table="planned_task" default="1" label="State" max_length="40" name="u_state" type="integer">
+            <choice/>
+        </element>
+        <element attributes="edge_encryption_enabled=true" label="Description" max_length="4000" name="u_description" spell_check="true" type="string"/>
+        <index name="index">
+            <element name="u_project"/>
+        </index>
+        <index name="index2">
+            <element name="u_sys_class_name"/>
+        </index>
+        <index name="index3">
+            <element name="u_sys_domain"/>
+        </index>
+    </element>
+</database>

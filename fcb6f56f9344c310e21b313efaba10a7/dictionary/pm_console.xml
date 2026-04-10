@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true,update_synch=true" db_object_id="95bf4fb6934c8710e21b313efaba10b1" extends="sys_metadata" label="Planning Console" max_length="40" name="pm_console" type="collection">
+        <element label="Enable Client Side Planning" max_length="40" name="enable_client_side" type="boolean"/>
+        <element default="global" hint="Domain to which the pm_console belongs" label="Domain" max_length="32" name="sys_domain" type="domain_id"/>
+        <element label="Seeded" max_length="40" name="seeded" read_only="true" read_only_option="client_script_modifiable" type="boolean"/>
+        <element attributes="no_sort=true,slushbucket_ref_no_expand=true" hint="Child tables for this console" label="Child Tables" max_length="1024" name="child_tables" reference="sys_db_object" type="glide_list"/>
+        <element attributes="edge_encryption_enabled=true" default="default" label="Context" max_length="40" name="context" read_only="true" read_only_option="client_script_modifiable" type="string"/>
+        <element label="Load Relations" max_length="40" name="load_relations" type="boolean"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" default="pm_project" display="true" label="Entity" max_length="40" name="entity" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Project" sequence="1" value="pm_project"/>
+                <element inactive_on_update="false" label="Demand" sequence="5" value="dmn_demand"/>
+                <element inactive_on_update="false" label="Investment Funding Details" value="sn_invst_pln_invst_investment"/>
+                <element inactive_on_update="false" label="Release" sequence="4" value="rm_release"/>
+                <element inactive_on_update="false" label="Portfolio" sequence="3" value="pm_portfolio"/>
+                <element inactive_on_update="false" label="Program" sequence="2" value="pm_program"/>
+                <element inactive_on_update="false" label="Planned Task" sequence="6" value="planned_task"/>
+                <element inactive_on_update="false" label="Funding Base" value="sn_invst_pln_invst_funding_base_request"/>
+                <element inactive_on_update="false" label="Fund Request" sequence="7" value="sn_invst_pln_invst_funding_base_request"/>
+            </choice>
+        </element>
+        <element attributes="base_start=true" label="Table" max_length="80" name="table" table_reference="true" type="table_name"/>
+        <index name="index">
+            <element name="sys_domain"/>
+        </index>
+    </element>
+</database>

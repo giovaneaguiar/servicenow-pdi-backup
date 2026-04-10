@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true,update_synch=true" db_object_id="a4afcf76934c8710e21b313efaba1098" label="Diagnostics Scripts" max_length="40" name="adt_script" type="collection">
+        <element label="Diagnostic script" max_length="8000" name="diagnostic_script" type="script"/>
+        <element label="Fix script" max_length="8000" name="fix_script" type="script"/>
+        <element attributes="edge_encryption_enabled=true" label="Description" max_length="4000" name="description" type="string"/>
+        <element attributes="record_watcher_blacklist=true" hint="Roles that could trigger this fix Script" label="Fix script Access Roles" max_length="255" name="fix_roles" type="user_roles"/>
+        <element attributes="edge_encryption_enabled=true" display="true" label="Name" mandatory="true" max_length="130" name="name" type="string"/>
+        <element label="Has Fix script" max_length="40" name="has_fix_sript" type="boolean"/>
+    </element>
+</database>

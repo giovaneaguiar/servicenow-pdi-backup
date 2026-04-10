@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="bfbf8bf6934c8710e21b313efaba102d" label="Budget" max_length="40" name="fm_budget" type="collection">
+        <element attributes="omit_sys_original=true" hint="calculated amount of expenses since the start date, updated daily" label="Actual" max_length="20" name="actual" read_only="true" read_only_option="strict_read_only" type="currency"/>
+        <element attributes="edge_encryption_enabled=true" hint="date this budget starts" label="Start" mandatory="true" max_length="40" name="start" type="glide_date_time"/>
+        <element attributes="omit_sys_original=true" hint="forecast of expenses through the end date based on current actual" label="Projected" max_length="20" name="projected" read_only="true" read_only_option="strict_read_only" type="currency"/>
+        <element attributes="edge_encryption_enabled=true" display="true" label="Name" mandatory="true" max_length="40" name="name" type="string"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:getNextObjNumberPadded();" label="Number" max_length="40" name="number" read_only="true" read_only_option="strict_read_only" type="string"/>
+        <element default="global" label="Domain" max_length="32" name="sys_domain" type="domain_id"/>
+        <element attributes="omit_sys_original=true" hint="total planned expenses, this is an entered amount" label="Planned" max_length="20" name="planned" type="currency"/>
+        <element attributes="edge_encryption_enabled=true" hint="date this budget ends" label="End" mandatory="true" max_length="40" name="end" type="glide_date_time"/>
+        <element attributes="omit_sys_original=true" hint="calculated amount remaining in budget (planned - actual)" label="Remaining" max_length="20" name="remaining" read_only="true" read_only_option="strict_read_only" type="currency"/>
+        <index name="index">
+            <element name="sys_domain"/>
+        </index>
+    </element>
+</database>

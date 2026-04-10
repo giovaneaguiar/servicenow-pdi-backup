@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true,ignore_delete_children=true" db_object_id="91205fbe934c8710e21b313efaba1062" extends="rm_feature" label="Epic" max_length="40" name="rm_epic" type="collection">
+        <element default="0" hint="Number of stories without story points" label="Missing estimates" max_length="40" name="missing_estimates" read_only="true" read_only_option="strict_read_only" type="integer"/>
+        <element default="0" hint="Number of stories in the epic" label="Total story count" max_length="40" name="total_story_count" read_only="true" read_only_option="strict_read_only" type="integer"/>
+        <element attributes="encode_utf8=false" hint="Identifies the theme that this epic is associated with" label="Theme" max_length="32" name="theme" reference="scrum_theme" reference_floats="true" reference_qual="javascript:'sys_idIN'+ScrumSecurityManager.getEpicDotTheme(current).join(',')" type="reference"/>
+        <element attributes="encode_utf8=false" default="3f804840d7333100b4964ebfae610329" hint="Color of Epic" label="Color" max_length="32" name="color" reference="sys_report_color" type="reference"/>
+        <element default="0" hint="Sum of estimates of all the completed stories in the epic" label="Completed estimate" max_length="40" name="completed_estimate" read_only="true" read_only_option="strict_read_only" type="integer"/>
+        <element attributes="encode_utf8=false,readonly_clickthrough=true" label="Demand" max_length="32" name="demand" read_only="true" read_only_option="strict_read_only" reference="dmn_demand" type="reference"/>
+        <element attributes="encode_utf8=false" hint="Identifies the parent epic that this epic is associated with" label="Parent epic" max_length="32" name="parent_epic" reference="rm_epic" reference_floats="true" reference_qual="javascript:ScrumSecurityManager.getEpicDotParentEpic(current)" type="reference"/>
+        <element attributes="scale=0" default="0" hint="Percentage of epic completed by story estimate" label="Percent complete by estimate" max_length="15" name="percent_complete_by_estimate" read_only="true" read_only_option="strict_read_only" type="percent_complete"/>
+        <element hint="Global rank for all epics" label="Global rank" max_length="40" name="global_rank" read_only="true" read_only_option="strict_read_only" type="longint"/>
+        <element attributes="scale=0" default="0" hint="Percentage of epic completed by story count" label="Percent complete by count" max_length="15" name="percent_complete_by_count" read_only="true" read_only_option="strict_read_only" type="percent_complete"/>
+        <element default="0" hint="Number of completed stories in the epic" label="Completed count" max_length="40" name="completed_count" read_only="true" read_only_option="strict_read_only" type="integer"/>
+        <element default="0" hint="Sum of estimates of all the stories in the epic" label="Total estimate" max_length="40" name="total_estimate" read_only="true" read_only_option="strict_read_only" type="integer"/>
+        <index name="index">
+            <element name="demand"/>
+        </index>
+        <index name="index2">
+            <element name="parent_epic"/>
+        </index>
+        <index name="index3">
+            <element name="color"/>
+        </index>
+        <index name="index4">
+            <element name="theme"/>
+        </index>
+    </element>
+</database>

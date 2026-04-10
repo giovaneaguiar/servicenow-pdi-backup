@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="6a00db3e934c8710e21b313efaba10b2" label="Feedback type" max_length="40" name="cf_feedback_type" type="collection">
+        <element hint="Value" label="Value" mandatory="true" max_length="40" name="value" type="integer"/>
+        <element attributes="edge_encryption_enabled=true" display="true" hint="Label" label="Label" mandatory="true" max_length="40" name="label" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Type" mandatory="true" max_length="40" name="type" type="string"/>
+        <element default="global" hint="Domain to which the feedback type belongs" label="Domain" max_length="32" name="sys_domain" type="domain_id"/>
+        <index name="index">
+            <element name="sys_domain"/>
+        </index>
+    </element>
+</database>

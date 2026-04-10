@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" audit="true" db_object_id="1eff87fa934c8710e21b313efaba10fb" extends="task" label="Budget Task" max_length="40" name="itfm_budget_task" type="collection">
+        <element attributes="encode_utf8=false" hint="Plan" label="Plan" mandatory="true" max_length="32" name="plan" read_only="true" read_only_option="strict_read_only" reference="itfm_plan" type="reference"/>
+        <element attributes="encode_utf8=false" label="Period" mandatory="true" max_length="32" name="fiscal_period" read_only="true" read_only_option="strict_read_only" reference="fiscal_period" type="reference"/>
+        <element choice="1" default="budget" hint="Plan Type" label="Plan Type" max_length="40" name="type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Budget" sequence="1" value="budget"/>
+                <element inactive_on_update="false" label="Forecast" sequence="2" value="forecast"/>
+            </choice>
+        </element>
+    </element>
+</database>

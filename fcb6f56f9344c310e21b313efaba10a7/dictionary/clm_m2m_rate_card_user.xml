@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="c4cfcbf6934c8710e21b313efaba1027" label="Rate Card Users" max_length="40" name="clm_m2m_rate_card_user" type="collection">
+        <element attributes="encode_utf8=false" label="Rate card" max_length="32" name="rate_card" read_only="true" read_only_option="strict_read_only" reference="fm_contract_rate_card" reference_cascade_rule="delete" type="reference"/>
+        <index name="index">
+            <element name="rate_card"/>
+        </index>
+    </element>
+</database>

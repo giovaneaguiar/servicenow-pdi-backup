@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="cb1053be934c8710e21b313efaba10b6" extends="baseline_core" label="Demand Baseline" max_length="40" name="dmn_demand_baseline" type="collection">
+        <element attributes="omit_sys_original=true" hint="Expected Captial expense associated with this Request" label="Capital expense" max_length="20" name="capital_outlay" read_only="true" read_only_option="instance_configured" type="currency"/>
+        <element attributes="omit_sys_original=true" hint="Expected Labor costs associated with this Request" label="Labor cost" max_length="20" name="labor_costs" read_only="true" read_only_option="instance_configured" type="currency"/>
+        <element hint="Expected ROI percentage associated with this Request" label="ROI %" max_length="15" name="expected_roi" read_only="true" read_only_option="instance_configured" type="decimal"/>
+        <element attributes="omit_sys_original=true" hint="Expected Operating expense associated with this Request" label="Operating expense" max_length="20" name="operational_outlay" read_only="true" read_only_option="instance_configured" type="currency"/>
+        <element attributes="omit_sys_original=true" hint="Expected Total costs associated with this Request" label="Total planned cost" max_length="20" name="total_costs" read_only="true" read_only_option="instance_configured" type="currency"/>
+        <element attributes="omit_sys_original=true" hint="Total value of capex budget across all fiscal years" label="Capital budget" max_length="20" name="capital_budget" read_only="true" read_only_option="instance_configured" type="currency"/>
+        <element default="0" label="Discount Rate %" max_length="15" name="discount_rate" read_only="true" read_only_option="instance_configured" type="decimal"/>
+        <element attributes="omit_sys_original=true" hint="Expected Financial Return associated with this Request" label="Financial return" max_length="20" name="financial_return" read_only="true" read_only_option="instance_configured" type="currency"/>
+        <element attributes="encode_utf8=false" hint="Demand baseline headerå" label="Demand baseline header" max_length="32" name="dmn_demand_baseline_header" read_only="true" read_only_option="instance_configured" reference="dmn_demand_baseline_header" reference_cascade_rule="delete" type="reference"/>
+        <element attributes="encode_utf8=false,readonly_clickthrough=true" hint="Demand Origin" label="Demand Origin" max_length="32" name="dmn_demand" read_only="true" read_only_option="instance_configured" reference="dmn_demand" type="reference"/>
+        <element attributes="omit_sys_original=true" hint="Expected Financial benefit value of this Request" label="Financial benefit" max_length="20" name="financial_benefit" read_only="true" read_only_option="instance_configured" type="currency"/>
+        <element label="Internal rate of return %" max_length="15" name="irr_value" read_only="true" read_only_option="instance_configured" type="decimal"/>
+        <element attributes="omit_sys_original=true" hint="Total value of operating budget across all fiscal years" label="Operating budget" max_length="20" name="operational_budget" read_only="true" read_only_option="instance_configured" type="currency"/>
+        <element attributes="omit_sys_original=true" label="Net present value" max_length="20" name="npv_value" read_only="true" read_only_option="instance_configured" type="currency"/>
+        <element attributes="omit_sys_original=true" label="Resource planned cost" max_length="20" name="resource_planned_cost" read_only="true" read_only_option="instance_configured" type="currency"/>
+        <element attributes="omit_sys_original=true" hint="Expected Other costs associated with this Request" label="Other cost" max_length="20" name="other_costs" read_only="true" read_only_option="instance_configured" type="currency"/>
+        <element attributes="omit_sys_original=true" label="Resource allocated cost" max_length="20" name="resource_allocated_cost" read_only="true" read_only_option="instance_configured" type="currency"/>
+        <index name="index">
+            <element name="dmn_demand"/>
+        </index>
+        <index name="index2">
+            <element name="dmn_demand_baseline_header"/>
+        </index>
+    </element>
+</database>

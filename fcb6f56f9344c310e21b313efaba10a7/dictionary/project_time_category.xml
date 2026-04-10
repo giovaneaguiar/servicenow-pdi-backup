@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true,update_synch=true" db_object_id="b0ffcfba934c8710e21b313efaba1007" extends="sys_metadata" label="Project Time Category" max_length="40" name="project_time_category" type="collection">
+        <element attributes="encode_utf8=false" default="global" hint="Project time category being overridden by the current record" label="Overrides" max_length="32" name="sys_overrides" reference="project_time_category" type="reference"/>
+        <element default="global" hint="Domain to which the project time category belongs" label="Domain" max_length="32" name="sys_domain" type="domain_id"/>
+        <element attributes="edge_encryption_enabled=true" label="Description" max_length="40" name="description" type="string"/>
+        <element display="true" label="Name" mandatory="true" max_length="40" name="name" type="translated_field"/>
+        <index name="index">
+            <element name="sys_domain"/>
+        </index>
+        <index name="index2">
+            <element name="sys_overrides"/>
+        </index>
+    </element>
+</database>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="c290173a938c8710e21b313efaba1025" label="Product assignment group" max_length="40" name="m2m_product_group" type="collection">
+        <element attributes="encode_utf8=false" hint="The Product associated with this Assignment Group" label="Product" max_length="32" name="product" reference="cmdb_application_product_model" type="reference"/>
+        <element default="global" hint="Domain to which the m2m_product_group belongs" label="Domain" max_length="32" name="sys_domain" type="domain_id"/>
+        <element attributes="encode_utf8=false,tree_picker=true" hint="The Assignment Group associated with this Product" label="Assignment group" max_length="32" name="group" reference="sys_user_group" reference_qual="typeLIKE1bff3b1493030200ea933007f67ffb6d^EQ" type="reference"/>
+        <element default="javascript:current.getTableName();" hint="Holds the name of the table" label="Sys class name" max_length="40" name="sys_class_name" type="sys_class_name"/>
+        <index name="index">
+            <element name="group"/>
+        </index>
+        <index name="index2">
+            <element name="product"/>
+        </index>
+        <index name="index3">
+            <element name="sys_class_name"/>
+        </index>
+        <index name="index4">
+            <element name="sys_domain"/>
+        </index>
+    </element>
+</database>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl">
+    <sys_security_acl action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <admin_overrides>true</admin_overrides>
+        <advanced>false</advanced>
+        <applies_to/>
+        <condition/>
+        <controlled_by_refs/>
+        <decision_type>allow</decision_type>
+        <description/>
+        <local_or_existing>Existing</local_or_existing>
+        <name>planned_task_recalculation_exclusions.*</name>
+        <operation display_value="read">read</operation>
+        <script/>
+        <security_attribute/>
+        <sys_class_name>sys_security_acl</sys_class_name>
+        <sys_created_by>giovane.aguiar</sys_created_by>
+        <sys_created_on>2026-04-08 17:23:05</sys_created_on>
+        <sys_id>55bf8fb6934c8710e21b313efaba107c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>planned_task_recalculation_exclusions.*</sys_name>
+        <sys_package display_value="Planned Task_v2" source="com.snc.planned_task_v2">48bf4bb6934c8710e21b313efaba103a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Backup Global">fcb6f56f9344c310e21b313efaba10a7</sys_scope>
+        <sys_update_name>sys_security_acl_55bf8fb6934c8710e21b313efaba107c</sys_update_name>
+        <sys_updated_by>giovane.aguiar</sys_updated_by>
+        <sys_updated_on>2026-04-08 17:23:05</sys_updated_on>
+        <type display_value="record">record</type>
+    </sys_security_acl>
+</record_update>

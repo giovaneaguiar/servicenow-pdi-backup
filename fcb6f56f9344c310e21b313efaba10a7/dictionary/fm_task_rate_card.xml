@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="23bf4bf6934c8710e21b313efaba1029" extends="fm_rate_card" label="Task Rate Card" max_length="40" name="fm_task_rate_card" type="collection">
+        <element hint="check to use time worked and billable rates to generate expense amount, unchecked will use 'Task rate' value" label="Use time worked" max_length="40" name="use_time_worked" type="boolean"/>
+        <element attributes="omit_sys_original=true" hint="if using task time worked entries, this value will be used as the default hourly rate if the worker's rate cannot be resolved using a labor rate card." label="Default labor rate" max_length="20" name="default_labor_rate" type="currency"/>
+        <element attributes="omit_sys_original=true" hint="cost of this type of task on a per task basis" label="Task rate" max_length="20" name="task_rate" type="currency"/>
+    </element>
+</database>

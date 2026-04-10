@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true,update_synch=true" db_object_id="bfdf8b7a934c8710e21b313efaba10a5" extends="sys_metadata" label="Demand Stage Config" max_length="40" name="dmn_stage_config" type="collection">
+        <element attributes="edge_encryption_enabled=true" label="Image Name" max_length="40" name="image_name" type="string"/>
+        <element label="Label" mandatory="true" max_length="40" name="label" type="translated_field"/>
+        <element label="Order" max_length="40" name="order" type="integer"/>
+        <element label="Field Value" mandatory="true" max_length="40" name="field_value" type="translated_field"/>
+        <element label="Name" mandatory="true" max_length="40" name="name" type="translated_field"/>
+        <element dependent="table" label="Field" mandatory="true" max_length="80" name="field" type="field_name"/>
+        <element attributes="base_start=true" label="Table" mandatory="true" max_length="80" name="table" table_reference="true" type="table_name"/>
+    </element>
+</database>

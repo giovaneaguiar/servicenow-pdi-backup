@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true,update_synch=true" db_object_id="04bf4bb6934c8710e21b313efaba103f" extends="sys_metadata" label="Task Relationships Allowed" max_length="40" name="task_rel_allowed" type="collection">
+        <element attributes="edge_encryption_enabled=true" hint="Script when creating a child to parent relationship" label="Child script" max_length="8000" name="child_script" type="string"/>
+        <element attributes="encode_utf8=false" label="Type" max_length="32" name="type" reference="task_rel_type" type="reference"/>
+        <element attributes="base_table=task" label="Child task" max_length="80" name="child_task" type="table_name"/>
+        <element attributes="base_table=task" label="Parent task" max_length="80" name="parent_task" type="table_name"/>
+        <element attributes="edge_encryption_enabled=true" hint="Script when creating a parent to child relationship" label="Parent script" max_length="8000" name="parent_script" type="string"/>
+        <index name="index">
+            <element name="type"/>
+        </index>
+    </element>
+</database>

@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_choice action="INSERT_OR_UPDATE" field="aggregate_type" table="sn_app_widget" version="3">
+        <sys_choice_set action="INSERT_OR_UPDATE">
+            <element>aggregate_type</element>
+            <name>sn_app_widget</name>
+            <sys_class_name>sys_choice_set</sys_class_name>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2026-04-08 17:24:29</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>aggregate_type</sys_name>
+            <sys_package display_value="Widgets" source="com.snc.app.widgets">f5001b3e934c8710e21b313efaba1078</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Backup Global">fcb6f56f9344c310e21b313efaba10a7</sys_scope>
+            <sys_update_name>sys_choice_sn_app_widget_aggregate_type</sys_update_name>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2026-04-08 17:24:29</sys_updated_on>
+        </sys_choice_set>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>aggregate_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Sum</label>
+            <language>en</language>
+            <name>sn_app_widget</name>
+            <sequence>1</sequence>
+            <synonyms/>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2026-04-08 17:24:29</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2026-04-08 17:24:29</sys_updated_on>
+            <value>SUM</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>aggregate_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Average</label>
+            <language>en</language>
+            <name>sn_app_widget</name>
+            <sequence>2</sequence>
+            <synonyms/>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2026-04-08 17:24:29</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2026-04-08 17:24:29</sys_updated_on>
+            <value>AVG</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>aggregate_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Minimum</label>
+            <language>en</language>
+            <name>sn_app_widget</name>
+            <sequence>3</sequence>
+            <synonyms/>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2026-04-08 17:24:29</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2026-04-08 17:24:29</sys_updated_on>
+            <value>MIN</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>aggregate_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Maximum</label>
+            <language>en</language>
+            <name>sn_app_widget</name>
+            <sequence>4</sequence>
+            <synonyms/>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2026-04-08 17:24:29</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2026-04-08 17:24:29</sys_updated_on>
+            <value>MAX</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>aggregate_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Count</label>
+            <language>en</language>
+            <name>sn_app_widget</name>
+            <sequence>5</sequence>
+            <synonyms/>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2026-04-08 17:24:29</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2026-04-08 17:24:29</sys_updated_on>
+            <value>COUNT</value>
+        </sys_choice>
+    </sys_choice>
+</record_update>

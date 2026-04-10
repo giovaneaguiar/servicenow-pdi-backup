@@ -1,0 +1,532 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_choice action="INSERT_OR_UPDATE" field="action" table="resource_plan_logs" version="3">
+        <sys_choice_set action="INSERT_OR_UPDATE">
+            <element>action</element>
+            <name>resource_plan_logs</name>
+            <sys_class_name>sys_choice_set</sys_class_name>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2026-04-08 17:23:53</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>action</sys_name>
+            <sys_package display_value="Resource Management" source="com.snc.resource_management">90ef0f7a934c8710e21b313efaba10b0</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Backup Global">fcb6f56f9344c310e21b313efaba10a7</sys_scope>
+            <sys_update_name>sys_choice_resource_plan_logs_action</sys_update_name>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2026-04-08 17:23:53</sys_updated_on>
+        </sys_choice_set>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>action</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Confirmed</label>
+            <language>en</language>
+            <name>resource_plan_logs</name>
+            <sequence>1</sequence>
+            <synonyms/>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2026-04-08 17:23:53</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2026-04-08 17:23:53</sys_updated_on>
+            <value>confirmed</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>action</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Allocated</label>
+            <language>en</language>
+            <name>resource_plan_logs</name>
+            <sequence>2</sequence>
+            <synonyms/>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2026-04-08 17:23:53</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2026-04-08 17:23:53</sys_updated_on>
+            <value>allocated</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>action</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Confirmed (Resource Finder)</label>
+            <language>en</language>
+            <name>resource_plan_logs</name>
+            <sequence>3</sequence>
+            <synonyms/>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2026-04-08 17:23:53</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2026-04-08 17:23:53</sys_updated_on>
+            <value>confirmed_from_finder</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>action</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Allocated (Resource Finder)</label>
+            <language>en</language>
+            <name>resource_plan_logs</name>
+            <sequence>4</sequence>
+            <synonyms/>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2026-04-08 17:23:53</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2026-04-08 17:23:53</sys_updated_on>
+            <value>allocated_from_finder</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>action</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Completed</label>
+            <language>en</language>
+            <name>resource_plan_logs</name>
+            <sequence>5</sequence>
+            <synonyms/>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2026-04-08 17:23:53</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2026-04-08 17:23:53</sys_updated_on>
+            <value>completed</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>action</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Cancelled</label>
+            <language>en</language>
+            <name>resource_plan_logs</name>
+            <sequence>6</sequence>
+            <synonyms/>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2026-04-08 17:23:53</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2026-04-08 17:23:53</sys_updated_on>
+            <value>cancelled</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>action</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Booking Type Updated</label>
+            <language>en</language>
+            <name>resource_plan_logs</name>
+            <sequence>7</sequence>
+            <synonyms/>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2026-04-08 17:23:53</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2026-04-08 17:23:53</sys_updated_on>
+            <value>booking_type_updated</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>action</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Requested Extension</label>
+            <language>en</language>
+            <name>resource_plan_logs</name>
+            <sequence>8</sequence>
+            <synonyms/>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2026-04-08 17:23:53</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2026-04-08 17:23:53</sys_updated_on>
+            <value>extension_requested</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>action</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Extension Allocated</label>
+            <language>en</language>
+            <name>resource_plan_logs</name>
+            <sequence>9</sequence>
+            <synonyms/>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2026-04-08 17:23:53</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2026-04-08 17:23:53</sys_updated_on>
+            <value>extension_completed</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>action</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Resource Plan Extended</label>
+            <language>en</language>
+            <name>resource_plan_logs</name>
+            <sequence>10</sequence>
+            <synonyms/>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2026-04-08 17:23:53</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2026-04-08 17:23:53</sys_updated_on>
+            <value>extended</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>action</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Allocation Deleted</label>
+            <language>en</language>
+            <name>resource_plan_logs</name>
+            <sequence>11</sequence>
+            <synonyms/>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2026-04-08 17:23:53</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2026-04-08 17:23:53</sys_updated_on>
+            <value>allocation_deleted</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>action</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Hours Updated</label>
+            <language>en</language>
+            <name>resource_plan_logs</name>
+            <sequence>12</sequence>
+            <synonyms/>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2026-04-08 17:23:53</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2026-04-08 17:23:53</sys_updated_on>
+            <value>hours_updated</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>action</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Resource Plan Moved</label>
+            <language>en</language>
+            <name>resource_plan_logs</name>
+            <sequence>13</sequence>
+            <synonyms/>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2026-04-08 17:23:53</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2026-04-08 17:23:53</sys_updated_on>
+            <value>resource_plan_moved</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>action</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Task Moved</label>
+            <language>en</language>
+            <name>resource_plan_logs</name>
+            <sequence>14</sequence>
+            <synonyms/>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2026-04-08 17:23:53</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2026-04-08 17:23:53</sys_updated_on>
+            <value>task_moved</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>action</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Resource Plan Replaced</label>
+            <language>en</language>
+            <name>resource_plan_logs</name>
+            <sequence>15</sequence>
+            <synonyms/>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2026-04-08 17:23:53</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2026-04-08 17:23:53</sys_updated_on>
+            <value>resource_plan_replaced</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>action</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Allocation Replaced</label>
+            <language>en</language>
+            <name>resource_plan_logs</name>
+            <sequence>16</sequence>
+            <synonyms/>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2026-04-08 17:23:53</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2026-04-08 17:23:53</sys_updated_on>
+            <value>allocation_replaced</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>action</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Allocation Shifted</label>
+            <language>en</language>
+            <name>resource_plan_logs</name>
+            <sequence>17</sequence>
+            <synonyms/>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2026-04-08 17:23:53</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2026-04-08 17:23:53</sys_updated_on>
+            <value>allocation_shifted</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>action</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Allocation Deleted</label>
+            <language>en</language>
+            <name>resource_plan_logs</name>
+            <sequence>18</sequence>
+            <synonyms/>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2026-04-08 17:23:53</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2026-04-08 17:23:53</sys_updated_on>
+            <value>allocation_deleted</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>action</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Rejected</label>
+            <language>en</language>
+            <name>resource_plan_logs</name>
+            <sequence>19</sequence>
+            <synonyms/>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2026-04-08 17:23:53</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2026-04-08 17:23:53</sys_updated_on>
+            <value>rejected</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>action</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Confirmed For Specific Period</label>
+            <language>en</language>
+            <name>resource_plan_logs</name>
+            <sequence>20</sequence>
+            <synonyms/>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2026-04-08 17:23:53</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2026-04-08 17:23:53</sys_updated_on>
+            <value>confirmed_for_specific_period</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>action</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Requested</label>
+            <language>en</language>
+            <name>resource_plan_logs</name>
+            <sequence>21</sequence>
+            <synonyms/>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2026-04-08 17:23:53</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2026-04-08 17:23:53</sys_updated_on>
+            <value>requested</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>action</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Allocated For Specific Period</label>
+            <language>en</language>
+            <name>resource_plan_logs</name>
+            <sequence>22</sequence>
+            <synonyms/>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2026-04-08 17:23:53</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2026-04-08 17:23:53</sys_updated_on>
+            <value>allocated_for_specific_period</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>action</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Resource Plan Reduced</label>
+            <language>en</language>
+            <name>resource_plan_logs</name>
+            <sequence>23</sequence>
+            <synonyms/>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2026-04-08 17:23:53</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2026-04-08 17:23:53</sys_updated_on>
+            <value>resource_plan_reduced</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>action</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Plan Hours Updated</label>
+            <language>en</language>
+            <name>resource_plan_logs</name>
+            <sequence>24</sequence>
+            <synonyms/>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2026-04-08 17:23:53</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2026-04-08 17:23:53</sys_updated_on>
+            <value>resource_plan_planned_hours_updated</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>action</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Requested Hours Updated</label>
+            <language>en</language>
+            <name>resource_plan_logs</name>
+            <sequence>25</sequence>
+            <synonyms/>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2026-04-08 17:23:53</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2026-04-08 17:23:53</sys_updated_on>
+            <value>requested_hours_updated</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>action</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Time Card Approved</label>
+            <language>en</language>
+            <name>resource_plan_logs</name>
+            <sequence>26</sequence>
+            <synonyms/>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2026-04-08 17:23:53</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2026-04-08 17:23:53</sys_updated_on>
+            <value>time_card_Approved</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>action</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Time Card Recalled</label>
+            <language>en</language>
+            <name>resource_plan_logs</name>
+            <sequence>27</sequence>
+            <synonyms/>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2026-04-08 17:23:53</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2026-04-08 17:23:53</sys_updated_on>
+            <value>time_card_Recalled</value>
+        </sys_choice>
+    </sys_choice>
+</record_update>

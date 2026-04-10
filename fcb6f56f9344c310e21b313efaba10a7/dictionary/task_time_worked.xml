@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="d5035aa8c891221055906c7518aa2df6" label="Time Worked" max_length="40" name="task_time_worked" type="collection">
+        <element attributes="encode_utf8=false" hint="Rate type under which the time is logged" label="Rate type" max_length="32" name="rate_type" reference="rate_type" reference_qual="active=true" type="reference"/>
+        <index name="index">
+            <element name="rate_type"/>
+        </index>
+    </element>
+</database>

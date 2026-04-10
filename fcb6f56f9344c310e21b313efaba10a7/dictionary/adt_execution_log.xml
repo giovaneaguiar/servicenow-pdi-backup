@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="a0afcf76934c8710e21b313efaba1054" label="Diagnostic Execution Log" max_length="40" name="adt_execution_log" type="collection">
+        <element label="Diagnostic Context" max_length="8000" name="diag_context" type="json"/>
+        <element default="0" label="Progress" max_length="40" name="progress" type="integer"/>
+        <element label="UI Result" max_length="8000" name="ui_result" type="json"/>
+        <element attributes="edge_encryption_enabled=true" label="Ended At" max_length="40" name="ended_at" type="glide_date_time"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" default="not_started" label="Execution status" max_length="40" name="execution_status" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Not Started" sequence="4" value="not_started"/>
+                <element inactive_on_update="false" label="Executing" sequence="1" value="executing"/>
+                <element inactive_on_update="false" label="Error" sequence="5" value="error"/>
+                <element inactive_on_update="false" label="Success" sequence="2" value="success"/>
+                <element inactive_on_update="false" label="Failure" sequence="3" value="failure"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" label="Started At" max_length="40" name="started_at" type="glide_date_time"/>
+    </element>
+</database>

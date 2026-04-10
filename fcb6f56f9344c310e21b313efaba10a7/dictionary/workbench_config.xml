@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true,update_synch=true" db_object_id="23cf073a934c8710e21b313efaba1062" extends="sys_metadata" label="Workbench Configuration" max_length="40" name="workbench_config" type="collection">
+        <element default="100" label="Max entities" max_length="40" name="max_entities" type="integer"/>
+        <element default="parent" dependent="phase_table" label="Phase field" max_length="80" name="phase_field" type="field_name"/>
+        <element attributes="edge_encryption_enabled=true" label="List view" max_length="40" name="list_view" type="string"/>
+        <element attributes="base_start=true" label="Phase table" max_length="80" name="phase_table" type="table_name"/>
+        <element dependent="child_table" label="Filter field" max_length="80" name="filter_field" type="field_name"/>
+        <element dependent="child_table" label="Lane field" max_length="80" name="lane_field" type="field_name"/>
+        <element attributes="base_start=true" label="Child table" max_length="80" name="child_table" type="table_name"/>
+        <element label="Phase name" max_length="40" name="phase_name" type="translated_field"/>
+        <element attributes="edge_encryption_enabled=true" label="Config filter" max_length="40" name="config_filter" type="string"/>
+        <element label="Phase Actions" max_length="8000" name="phase_actions" type="script"/>
+        <element label="Order" max_length="40" name="order" type="integer"/>
+        <element attributes="edge_encryption_enabled=true" label="Template view" max_length="40" name="template_view" type="string"/>
+    </element>
+</database>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="update_synch=true" db_object_id="bd8f8aa0c811221055906c7518aa2dbf" extends="sys_metadata" label="Dynamic Filter Options" max_length="40" name="sys_filter_option_dynamic" text_index="true" type="collection">
+        <element attributes="encode_utf8=false" hint="Schedule record defining time spans that can be selected as an operand in a filter" label="Schedule" max_length="32" name="filter_by_schedule" reference="cmn_schedule" type="reference"/>
+        <index name="index">
+            <element name="filter_by_schedule"/>
+        </index>
+    </element>
+</database>

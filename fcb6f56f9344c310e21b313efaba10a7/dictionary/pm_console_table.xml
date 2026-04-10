@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true,update_synch=true" db_object_id="c2bf43f6934c8710e21b313efaba10b8" extends="sys_metadata" label="Planning Console Table" max_length="40" name="pm_console_table" type="collection">
+        <element attributes="encode_utf8=false" label="Console" max_length="32" name="pm_console" reference="pm_console" reference_cascade_rule="delete_no_workflow" type="reference"/>
+        <element attributes="allow_public=true,base_start=true,allow_public=true" display="true" label="Table" max_length="80" name="table" table_reference="true" type="table_name"/>
+        <element attributes="encode_utf8=false" default="global" hint="Console table being overridden by the current record" label="Overrides" max_length="32" name="sys_overrides" reference="pm_console_table" type="reference"/>
+        <element default="global" hint="Domain to which the pm_console_table belongs" label="Domain" max_length="32" name="sys_domain" type="domain_id"/>
+        <element dependent="table" label="Mapping Column" max_length="80" name="mapping_column" type="field_name"/>
+        <element label="Seeded" max_length="40" name="seeded" read_only="true" read_only_option="client_script_modifiable" type="boolean"/>
+        <index name="index">
+            <element name="pm_console"/>
+        </index>
+        <index name="index2">
+            <element name="sys_domain"/>
+        </index>
+        <index name="index3">
+            <element name="sys_overrides"/>
+        </index>
+    </element>
+</database>

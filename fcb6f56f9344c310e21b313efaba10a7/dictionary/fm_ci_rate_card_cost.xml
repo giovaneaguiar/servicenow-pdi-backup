@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="67bf0bf6934c8710e21b313efaba10d3" extends="fm_recurring_rate_card" label="Rate Card Cost" max_length="40" name="fm_ci_rate_card_cost" type="collection">
+        <element attributes="encode_utf8=false" hint="rate card that this cost belongs to" label="Rate card" max_length="32" name="rate_card" reference="fm_ci_rate_card" reference_cascade_rule="clear" type="reference"/>
+        <element label="Scratch pad" max_length="8000" name="scratchpad" type="name_values"/>
+        <index name="index">
+            <element name="rate_card"/>
+        </index>
+    </element>
+</database>

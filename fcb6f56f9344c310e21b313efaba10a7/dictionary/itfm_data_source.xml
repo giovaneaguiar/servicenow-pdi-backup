@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="92ff87fa934c8710e21b313efaba106d" label="Financial Data Source" max_length="40" name="itfm_data_source" type="collection">
+        <element attributes="allow_references=true,types=glide_date;glide_date_time" dependent="table" dependent_on_field="table" label="Posting date" mandatory="true" max_length="80" name="posting_date" type="field_name"/>
+        <element attributes="show_condition_count=true" dependent="table" dependent_on_field="table" label="Condition" max_length="1000" name="condition" type="conditions"/>
+        <element attributes="allow_references=true" dependent="table" dependent_on_field="table" label="GL Account" mandatory="true" max_length="80" name="account_number" type="field_name"/>
+        <element attributes="base_start=true" hint="The table you would like to import gl data from" label="Table" max_length="80" name="table" type="table_name"/>
+        <element attributes="allow_references=true" dependent="table" dependent_on_field="table" label="Currency" max_length="80" name="currency" type="field_name"/>
+        <element attributes="allow_references=false,types=integer" dependent="table" dependent_on_field="table" label="State" mandatory="true" max_length="80" name="state" type="field_name"/>
+        <element attributes="edge_encryption_enabled=true" display="true" hint="Name of the source" label="Name" mandatory="true" max_length="40" name="name" type="string"/>
+        <element attributes="allow_references=true" dependent="table" dependent_on_field="table" label="Amount" mandatory="true" max_length="80" name="amount" type="field_name"/>
+    </element>
+</database>

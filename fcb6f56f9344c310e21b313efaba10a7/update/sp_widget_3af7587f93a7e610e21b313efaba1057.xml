@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_widget">
+    <sp_widget action="INSERT_OR_UPDATE">
+        <category>custom</category>
+        <client_script><![CDATA[api.controller=function() {
+  var c = this;
+};]]></client_script>
+        <controller_as>c</controller_as>
+        <css>.card {
+  margin-top: 64px;
+  margin-bottom: 64px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  padding: 1rem;
+  font-family: sans-serif;
+  width: 100%;
+}
+
+.card-header {
+  background-color: #2a2b3c;
+  font-weight: bold;
+  padding: 0.5rem;
+  border-radius: 6px 6px 0 0;
+  color: white;
+  text-align: center;
+}
+
+.card-body {
+  padding: 0.5rem 0;
+}
+
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 4px 0;
+  font-size: 14px;
+  flex-wrap: wrap;
+}
+
+.info-row span {
+  display: block;
+  text-align: right;
+}
+
+.info-row span .time { font-size: 12px; color: #666; }
+
+
+.info-row.today {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f2f7ff;
+  border-radius: 6px;
+  padding: 6px 8px;
+}
+
+.info-row.today strong {
+  color: #717171;
+}
+
+.info-row.today span {
+  display: none;
+}
+
+.card-footer {
+  text-align: center;
+  margin-top: 0.5rem;
+  font-size: 12px;
+  color: #666;
+  font-style: italic;
+}
+</css>
+        <data_table>sp_instance</data_table>
+        <demo_data/>
+        <description/>
+        <docs/>
+        <field_list/>
+        <has_preview>false</has_preview>
+        <id>siga_horarios</id>
+        <internal>false</internal>
+        <link><![CDATA[function link(scope, element, attrs, controller) {
+  
+}]]></link>
+        <name>SIGA - Horários</name>
+        <option_schema/>
+        <public>false</public>
+        <roles/>
+        <script><![CDATA[(function() {
+    data.horarios = {};
+
+    // Mapeamento de value → label
+    var diasMap = {
+        "segunda": "Segunda-feira",
+        "terca": "Terça-feira",
+        "quarta": "Quarta-feira",
+        "quinta": "Quinta-feira",
+        "sexta": "Sexta-feira",
+        "sabado": "Sábado",
+        "domingo": "Domingo"
+    };
+
+    data.diasSemana = [
+        "segunda", "terca", "quarta", "quinta", "sexta", "sabado", "domingo"
+    ];
+
+    var userId = gs.getUserID();
+
+    var grUser = new GlideRecord("u_usuario_academico");
+    grUser.addQuery("u_user", userId);
+    grUser.query();
+
+    if (grUser.next()) {
+        var usuarioAcademicoId = grUser.getUniqueValue();
+
+        var grHorario = new GlideRecord("u_horario");
+        grHorario.addQuery("u_usuario", usuarioAcademicoId);
+        grHorario.orderBy("u_dia_da_semana");
+        grHorario.orderBy("u_horario_inicio");
+        grHorario.query();
+
+        while (grHorario.next()) {
+            var diaValue = grHorario.getValue("u_dia_da_semana"); // ex: "segunda"
+            if (!data.horarios[diaValue]) data.horarios[diaValue] = [];
+
+            data.horarios[diaValue].push({
+                disciplina: grHorario.getValue("u_disciplina"),
+                sala: grHorario.getValue("u_sala"),
+                inicio: grHorario.getDisplayValue("u_horario_inicio"),
+                fim: grHorario.getDisplayValue("u_horario_fim")
+            });
+        }
+    } else {
+        data.erro = "Usuário acadêmico não encontrado.";
+    }
+
+    // Descobre o dia atual
+    var gdt = new GlideDateTime();
+    var dow = gdt.getDayOfWeekLocalTime(); // 1=segunda ... 7=domingo
+    data.hojeValue = data.diasSemana[dow - 1];   // ex: "segunda"
+    data.hojeLabel = diasMap[data.hojeValue];    // ex: "Segunda-feira"
+
+    // Também expõe o mapa pro client usar
+    data.diasMap = diasMap;
+
+})();
+]]></script>
+        <servicenow>false</servicenow>
+        <sys_class_name>sp_widget</sys_class_name>
+        <sys_created_by>giovane.aguiar</sys_created_by>
+        <sys_created_on>2025-08-30 13:51:54</sys_created_on>
+        <sys_id>3af7587f93a7e610e21b313efaba1057</sys_id>
+        <sys_mod_count>24</sys_mod_count>
+        <sys_name>SIGA - Horários</sys_name>
+        <sys_package display_value="Global" source="global">global</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Backup Global">fcb6f56f9344c310e21b313efaba10a7</sys_scope>
+        <sys_update_name>sp_widget_3af7587f93a7e610e21b313efaba1057</sys_update_name>
+        <sys_updated_by>giovane.aguiar</sys_updated_by>
+        <sys_updated_on>2025-09-03 00:10:04</sys_updated_on>
+        <template><![CDATA[<div class="card">
+  <div class="card-header">Horários</div>
+
+  <div class="card-body">
+
+    <!-- Hoje -->
+    <div class="info-row today">
+      <strong>Hoje - {{c.data.hojeLabel}}</strong>
+    </div>
+
+    <!-- Demais dias -->
+    <div ng-repeat="(dia, aulas) in c.data.horarios">
+      <div class="info-row" ng-if="dia !== c.data.hojeValue">
+        <strong>{{c.data.diasMap[dia]}}</strong><span></span>
+      </div>
+      <div class="info-row" ng-repeat="aula in aulas" ng-if="dia !== c.data.hojeValue">
+        <strong>{{aula.disciplina}}</strong><span>Sala: {{aula.sala}}</span>
+      </div>
+    </div>
+
+    <!-- Aulas de hoje -->
+    <div ng-repeat="aula in c.data.horarios[c.data.hojeValue]">
+      <div class="info-row">
+        <strong>{{aula.disciplina}}</strong><span>Sala: {{aula.sala}}</span>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="card-footer">
+    <small>* Horários referentes ao semestre atual</small>
+  </div>
+</div>
+]]></template>
+    </sp_widget>
+    <sys_es_latest_script action="INSERT_OR_UPDATE">
+        <id>3af7587f93a7e610e21b313efaba1057</id>
+        <sys_created_by>giovane.aguiar</sys_created_by>
+        <sys_created_on>2025-08-30 13:51:54</sys_created_on>
+        <sys_id>8508d8bf93a7e610e21b313efaba103c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>giovane.aguiar</sys_updated_by>
+        <sys_updated_on>2025-08-30 13:51:54</sys_updated_on>
+        <table>sp_widget</table>
+        <use_es_latest>true</use_es_latest>
+    </sys_es_latest_script>
+</record_update>

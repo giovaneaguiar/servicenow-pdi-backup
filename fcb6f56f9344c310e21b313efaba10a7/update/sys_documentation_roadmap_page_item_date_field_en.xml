@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="item_date_field" label="Panel date" language="en" table="roadmap_page">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>item_date_field</element>
+            <help/>
+            <hint>Date time field to be used for placing panel on the roadmap</hint>
+            <label>Panel date</label>
+            <language>en</language>
+            <name>roadmap_page</name>
+            <plural>Panel dates</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2026-04-08 17:23:31</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Panel date</sys_name>
+            <sys_package display_value="Timeline Visualization" source="com.snc.timeline_visualization">77cf473a934c8710e21b313efaba1061</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Backup Global">fcb6f56f9344c310e21b313efaba10a7</sys_scope>
+            <sys_update_name>sys_documentation_roadmap_page_item_date_field_en</sys_update_name>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2026-04-08 17:23:31</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

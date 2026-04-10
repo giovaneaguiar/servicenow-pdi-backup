@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="8e005b3e934c8710e21b313efaba1067" label="Widget entity" max_length="40" name="sn_app_widget_entity" type="collection">
+        <element attributes="encode_utf8=false" label="Widget" mandatory="true" max_length="32" name="widget" reference="sn_app_widget" reference_cascade_rule="delete" type="reference"/>
+        <element default="global" label="Domain" max_length="32" name="sys_domain" type="domain_id"/>
+        <element attributes="base_start=true" display="true" label="Table" max_length="80" name="table" type="table_name"/>
+        <element dependent="table" dependent_on_field="table" label="Aggregate filter" max_length="4000" name="aggregate_filter" type="conditions"/>
+        <element attributes="types=decimal;integer;currency;glide_duration;percent_complete;" dependent="table" dependent_on_field="table" label="Aggregate field" max_length="80" name="aggregate_field" type="field_name"/>
+        <index name="index">
+            <element name="sys_domain"/>
+        </index>
+        <index name="index2">
+            <element name="widget"/>
+        </index>
+    </element>
+</database>

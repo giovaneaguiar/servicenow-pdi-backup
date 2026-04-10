@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="efff4ffa934c8710e21b313efaba1018" label="Budget" max_length="40" name="itfm_budget" type="collection">
+        <element attributes="edge_encryption_enabled=true" default="javascript:getNextObjNumberPadded();" display="true" label="Number" max_length="40" name="number" read_only="true" read_only_option="strict_read_only" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Segment 9" max_length="32" name="f_segment_nine" read_only="true" read_only_option="strict_read_only" type="string"/>
+        <element attributes="encode_utf8=false" label="Vendor" max_length="32" name="vendor" reference="core_company" reference_qual="vendor=true^EQ" type="reference"/>
+        <element attributes="encode_utf8=false" label="Demand" max_length="32" name="demand" reference="dmn_demand" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" label="Custom Field 3" max_length="100" name="custom_field_three" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Choice" max_length="150" name="choice" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Segment 6" max_length="32" name="f_segment_six" read_only="true" read_only_option="strict_read_only" type="string"/>
+        <element attributes="encode_utf8=false" hint="Account number is used for categorizing data" label="Account number" max_length="32" name="account_number" reference="itfm_gl_accounts" type="reference"/>
+        <element attributes="encode_utf8=false" label="Business Service" max_length="32" name="business_service" reference="cmdb_ci_service" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" label="Segment 2" max_length="32" name="f_segment_two" read_only="true" read_only_option="strict_read_only" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Segment 13" max_length="32" name="f_segment_thirteen" read_only="true" read_only_option="strict_read_only" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Segment 20" max_length="32" name="f_segment_twenty" read_only="true" read_only_option="strict_read_only" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Segment 27" max_length="32" name="f_segment_twenty_seven" read_only="true" read_only_option="strict_read_only" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Segment 17" max_length="32" name="f_segment_seventeen" read_only="true" read_only_option="strict_read_only" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Segment 23" max_length="32" name="f_segment_twenty_three" read_only="true" read_only_option="strict_read_only" type="string"/>
+        <element attributes="encode_utf8=false" label="Budget Key Match" max_length="32" name="budget_key" read_only="true" read_only_option="strict_read_only" reference="itfm_plan_key" type="reference"/>
+        <element attributes="encode_utf8=false" label="Business Unit" max_length="32" name="business_unit" reference="business_unit" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" label="Segment 12" max_length="32" name="f_segment_twelve" read_only="true" read_only_option="strict_read_only" type="string"/>
+        <element attributes="encode_utf8=false" label="Cost center" max_length="32" name="cost_center" reference="cmn_cost_center" type="reference"/>
+        <element attributes="encode_utf8=false" label="Project" max_length="32" name="project" reference="pm_project" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" label="Custom Field 2" max_length="100" name="custom_field_two" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Segment 5" max_length="32" name="f_segment_five" read_only="true" read_only_option="strict_read_only" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Segment 16" max_length="32" name="f_segment_sixteen" read_only="true" read_only_option="strict_read_only" type="string"/>
+        <element choice="3" default="1" label="State" max_length="40" name="state" type="integer">
+            <choice>
+                <element inactive_on_update="false" label="Cleansed" sequence="2" value="2"/>
+                <element inactive_on_update="false" label="Locked" sequence="3" value="3"/>
+                <element inactive_on_update="false" label="Uncleansed" sequence="1" value="1"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" label="Segment 19" max_length="32" name="f_segment_nineteen" read_only="true" read_only_option="strict_read_only" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Segment 26" max_length="32" name="f_segment_twenty_six" read_only="true" read_only_option="strict_read_only" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Segment 22" max_length="32" name="f_segment_twenty_two" read_only="true" read_only_option="strict_read_only" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Segment 4" max_length="32" name="f_segment_four" read_only="true" read_only_option="strict_read_only" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Segment 15" max_length="32" name="f_segment_fifteen" read_only="true" read_only_option="strict_read_only" type="string"/>
+        <element attributes="encode_utf8=false" label="Budget Model" mandatory="true" max_length="32" name="cost_model" read_only="true" read_only_option="strict_read_only" reference="itfm_cost_model" reference_qual="budgeting=true^EQ" type="reference"/>
+        <element attributes="encode_utf8=false" label="Location" max_length="32" name="location" reference="cmn_location" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" label="Segment 11" max_length="32" name="f_segment_eleven" read_only="true" read_only_option="strict_read_only" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Segment 1" max_length="32" name="f_segment_one" read_only="true" read_only_option="strict_read_only" type="string"/>
+        <element attributes="encode_utf8=false" label="Department" max_length="32" name="department" reference="cmn_department" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" label="Custom Field 1" max_length="100" name="custom_field_one" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Segment 8" max_length="32" name="f_segment_eight" read_only="true" read_only_option="strict_read_only" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Segment 25" max_length="32" name="f_segment_twenty_five" read_only="true" read_only_option="strict_read_only" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Notes" max_length="250" name="notes" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Segment 7" max_length="32" name="f_segment_seven" read_only="true" read_only_option="strict_read_only" type="string"/>
+        <element attributes="encode_utf8=false" label="Portfolio" max_length="32" name="portfolio" reference="pm_portfolio" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" label="Segment 3" max_length="32" name="f_segment_three" read_only="true" read_only_option="strict_read_only" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Segment 14" max_length="32" name="f_segment_fourteen" read_only="true" read_only_option="strict_read_only" type="string"/>
+        <element attributes="omit_sys_original=true" hint="Amount of planned expenses" label="Amount" max_length="20" name="amount" type="currency"/>
+        <element attributes="edge_encryption_enabled=true" label="Segment 10" max_length="32" name="f_segment_ten" read_only="true" read_only_option="strict_read_only" type="string"/>
+        <element attributes="encode_utf8=false" label="IT Shared Service" max_length="32" name="shared_service" reference="itfm_shared_service" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" label="Custom Field 4" max_length="100" name="custom_field_four" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Segment 18" max_length="32" name="f_segment_eighteen" read_only="true" read_only_option="strict_read_only" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Segment 24" max_length="32" name="f_segment_twenty_four" read_only="true" read_only_option="strict_read_only" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Segment 21" max_length="32" name="f_segment_twenty_one" read_only="true" read_only_option="strict_read_only" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Segment 28" max_length="32" name="f_segment_twenty_eight" read_only="true" read_only_option="strict_read_only" type="string"/>
+        <index name="index">
+            <element name="account_number"/>
+        </index>
+        <index name="index2">
+            <element name="budget_key"/>
+        </index>
+        <index name="index3">
+            <element name="business_service"/>
+        </index>
+        <index name="index4">
+            <element name="business_unit"/>
+        </index>
+        <index name="index5">
+            <element name="cost_center"/>
+        </index>
+        <index name="index6">
+            <element name="cost_model"/>
+        </index>
+        <index name="index7">
+            <element name="custom_field_four"/>
+        </index>
+        <index name="index8">
+            <element name="custom_field_one"/>
+        </index>
+        <index name="index9">
+            <element name="custom_field_three"/>
+        </index>
+        <index name="index10">
+            <element name="custom_field_two"/>
+        </index>
+        <index name="index11">
+            <element name="demand"/>
+        </index>
+        <index name="index12">
+            <element name="department"/>
+        </index>
+        <index name="index13">
+            <element name="location"/>
+        </index>
+        <index name="index14">
+            <element name="portfolio"/>
+        </index>
+        <index name="index15">
+            <element name="project"/>
+        </index>
+        <index name="index16">
+            <element name="shared_service"/>
+        </index>
+        <index name="index17">
+            <element name="vendor"/>
+        </index>
+    </element>
+</database>

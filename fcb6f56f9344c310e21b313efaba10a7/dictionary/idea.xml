@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" audit="true" db_object_id="ffdf8b7a934c8710e21b313efaba105b" extends="im_idea_core" label="Idea" max_length="40" name="idea" type="collection">
+        <element attributes="array=denormalized,no_sort=true,slushbucket_ref_no_expand=true" label="Business Capabilities" max_length="4000" name="business_capabilities" reference="cmdb_ci_business_capability" type="glide_list"/>
+        <element attributes="first_field=short_description,second_field=number" calculation="current.short_description + '\u200B' + current.number;" label="Idea" max_length="300" name="idea" type="composite_field" virtual="true"/>
+        <element attributes="array=denormalized,no_sort=true,slushbucket_ref_no_expand=true" label="Collaborators" max_length="4000" name="collaborators" reference="sys_user" type="glide_list"/>
+        <element attributes="encode_utf8=false,tree_picker=true" label="Business Unit" max_length="32" name="business_unit" reference="business_unit" type="reference"/>
+        <element attributes="array=denormalized,no_sort=true,slushbucket_ref_no_expand=true,tree_picker=true" label="Impacted Business Units" max_length="4000" name="impacted_business_units" reference="business_unit" type="glide_list"/>
+        <element attributes="array=denormalized,no_sort=true,slushbucket_ref_no_expand=true" label="Business Applications" max_length="4000" name="business_applications" reference="cmdb_ci_business_app" reference_qual="javascript: new APMBusinessPlanner().getRelatedApplications(current.business_capabilities);" type="glide_list"/>
+        <element attributes="encode_utf8=false" label="Portfolio" max_length="32" name="portfolio" reference="pm_portfolio" type="reference"/>
+        <element attributes="first_field=demand,second_field=demand.number" calculation="current.demand.short_description + '\u200B' + current.demand.number;" label="Demand" max_length="300" name="demand_composite" type="composite_field" virtual="true"/>
+        <element attributes="encode_utf8=false" label="Department" max_length="32" name="department" reference="cmn_department" reference_qual="javascript: current.business_unit ? 'business_unit=' + current.business_unit : ''" type="reference"/>
+    </element>
+</database>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="e9bfcfb6934c8710e21b313efaba106a" label="Portal board" max_length="40" name="planned_task_custom_console" type="collection">
+        <element choice="1" default="custom" dependent="group_type" label="Type" mandatory="true" max_length="40" name="type" type="choice">
+            <choice>
+                <element dependent_value="resourceplan" inactive_on_update="false" label="Group manager" sequence="5" value="group_manager"/>
+                <element dependent_value="apm" inactive_on_update="false" label="Demands/Projects" sequence="1" value="custom"/>
+                <element dependent_value="resourceplan" inactive_on_update="false" label="Portfolio" sequence="1" value="pm_portfolio"/>
+                <element dependent_value="resourceplan" inactive_on_update="false" label="User manager" sequence="6" value="user_manager"/>
+                <element dependent_value="investment" inactive_on_update="false" label="Portfolio" sequence="1" value="pm_portfolio"/>
+                <element dependent_value="resourceplan" inactive_on_update="false" label="Program" sequence="2" value="pm_program"/>
+                <element dependent_value="resourceplan" inactive_on_update="false" label="Role" sequence="7" value="role"/>
+                <element dependent_value="investment" inactive_on_update="false" label="Program" sequence="2" value="pm_program"/>
+                <element dependent_value="resourceplan" inactive_on_update="false" label="Demands/Projects" sequence="3" value="custom"/>
+                <element dependent_value="resourceplan" inactive_on_update="false" label="Resource Plan" sequence="8" value="resource_plan"/>
+                <element dependent_value="investment" inactive_on_update="false" label="Demands/Projects" sequence="3" value="custom"/>
+                <element dependent_value="resourceplan" inactive_on_update="false" label="Group" sequence="4" value="group"/>
+            </choice>
+        </element>
+        <element default="true" hint="This console is active" label="Active" max_length="40" name="active" type="boolean"/>
+        <element attributes="readable=true" dependent="table2" label="Filter 2" max_length="3500" name="filter2" type="conditions"/>
+        <element attributes="edge_encryption_enabled=true" label="End date" max_length="40" name="end_date" type="glide_date"/>
+        <element hint="Summary section visiblity preference specific to the board" label="Summary Visibilty" max_length="40" name="show_summary_pref" type="boolean"/>
+        <element attributes="edge_encryption_enabled=true" label="Start date" max_length="40" name="start_date" type="glide_date"/>
+        <element attributes="edge_encryption_enabled=true" hint="Timeline preferences specific to the board" label="Timeline Preferences" max_length="65000" name="timeline_pref" type="string"/>
+        <element choice="1" default="investment" label="Group" mandatory="true" max_length="40" name="group_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Investment Portal" sequence="1" value="investment"/>
+                <element inactive_on_update="false" label="Resource Plan Portal" sequence="2" value="resourceplan"/>
+                <element inactive_on_update="false" label="Application Portfolio" sequence="3" value="apm"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" hint="Name of the console" label="Name" mandatory="true" max_length="80" name="name" type="string"/>
+        <element attributes="base_start=true" label="Table 2" max_length="80" name="table2" type="table_name"/>
+        <element hint="Include Active Projects/Demands" label="Include active" max_length="40" name="include_active" type="boolean"/>
+        <element attributes="encode_utf8=false" default="javascript:gs.getUserID()" hint="Owner of the console - defaults to the user who created it" label="Owner" max_length="32" name="owner" reference="sys_user" type="reference"/>
+        <element attributes="no_sort=true,slushbucket_ref_no_expand=true" hint="Widgets visibility and order preferences specific to the board" label="Widgets Preferences" max_length="1024" name="widget_pref" reference="planned_task_custom_console_widget" type="glide_list"/>
+        <element attributes="edge_encryption_enabled=true" hint="Finance grid preferences specific to the board" label="Finance Grid Preferences" max_length="65000" name="finance_grid_pref" type="string"/>
+        <element attributes="base_start=true" label="Table" max_length="80" name="table" type="table_name"/>
+        <element attributes="no_sort=true,slushbucket_ref_no_expand=true" label="Pinned by user" max_length="1024" name="pinned_by" reference="sys_user" type="glide_list"/>
+        <element attributes="edge_encryption_enabled=true" hint="Short description of the console" label="Short description" max_length="160" name="short_description" type="string"/>
+        <element attributes="edge_encryption_enabled=true" hint="Entity of Type" label="Entity" max_length="4000" name="entity" type="string"/>
+        <element attributes="edge_encryption_enabled=true" hint="Overview grid preferences specific to the board" label="Overview Grid Preferences" max_length="65000" name="overview_grid_pref" type="string"/>
+        <element default="global" hint="Domain to which the console belongs" label="Domain" max_length="32" name="sys_domain" type="domain_id"/>
+        <index name="index">
+            <element name="owner"/>
+        </index>
+        <index name="index2">
+            <element name="sys_domain"/>
+        </index>
+    </element>
+</database>

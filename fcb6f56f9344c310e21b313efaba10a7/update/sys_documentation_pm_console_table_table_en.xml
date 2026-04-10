@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="table" label="Table" language="en" table="pm_console_table">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>table</element>
+            <help/>
+            <hint/>
+            <label>Table</label>
+            <language>en</language>
+            <name>pm_console_table</name>
+            <plural>Tables</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2026-04-08 17:23:08</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Table</sys_name>
+            <sys_package display_value="Planned Task_v2" source="com.snc.planned_task_v2">48bf4bb6934c8710e21b313efaba103a</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Backup Global">fcb6f56f9344c310e21b313efaba10a7</sys_scope>
+            <sys_update_name>sys_documentation_pm_console_table_table_en</sys_update_name>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2026-04-08 17:23:08</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" audit="true" db_object_id="41df0f3a934c8710e21b313efaba1049" label="Portfolio Project Risk" max_length="40" name="pm_portfolio_risk" type="collection">
+        <element attributes="edge_encryption_enabled=true" label="Mitigation" max_length="4000" name="mitigation" spell_check="true" type="string"/>
+        <element attributes="omit_sys_original=true" label="Actual cost" max_length="20" name="work_cost" type="currency"/>
+        <element attributes="edge_encryption_enabled=true" display="true" label="Short description" max_length="80" name="short_description" type="string"/>
+        <element choice="3" default="javascript:current.getTableName();" hint="Teamwork to which the portfolio risk belongs" label="Task type" max_length="80" name="sys_class_name" read_only="true" read_only_option="client_script_modifiable" type="sys_class_name">
+            <choice/>
+        </element>
+        <element default="global" hint="Domain to which the portfolio risk belongs" label="Domain" max_length="32" name="sys_domain" type="domain_id"/>
+        <element attributes="omit_sys_original=true" label="Estimated cost" max_length="20" name="cost" type="currency"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" default="pending" label="State" max_length="40" name="state" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Achieved" sequence="2" value="achieved"/>
+                <element inactive_on_update="false" label="Not Achieved" sequence="3" value="not_achieved"/>
+                <element inactive_on_update="false" label="Pending" sequence="1" value="pending"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" choice="3" default="low" label="Probability" max_length="40" name="probability" type="string">
+            <choice>
+                <element inactive_on_update="false" label="High" sequence="2" value="high"/>
+                <element inactive_on_update="false" label="Moderate" sequence="3" value="moderate"/>
+                <element inactive_on_update="false" label="Low" sequence="4" value="low"/>
+                <element inactive_on_update="false" label="Absolute" sequence="1" value="absolute"/>
+            </choice>
+        </element>
+        <element attributes="encode_utf8=false" label="Actual risk" max_length="32" name="risk" reference="risk" type="reference"/>
+        <index name="index">
+            <element name="risk"/>
+        </index>
+        <index name="index2">
+            <element name="sys_class_name"/>
+        </index>
+        <index name="index3">
+            <element name="sys_domain"/>
+        </index>
+    </element>
+</database>

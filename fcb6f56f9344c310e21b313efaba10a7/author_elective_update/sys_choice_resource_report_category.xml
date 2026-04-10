@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_choice action="INSERT_OR_UPDATE" field="category" table="resource_report" version="3">
+        <sys_choice_set action="INSERT_OR_UPDATE">
+            <element>category</element>
+            <name>resource_report</name>
+            <sys_class_name>sys_choice_set</sys_class_name>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2026-04-08 17:23:56</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>category</sys_name>
+            <sys_package display_value="Resource Management" source="com.snc.resource_management">90ef0f7a934c8710e21b313efaba10b0</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Backup Global">fcb6f56f9344c310e21b313efaba10a7</sys_scope>
+            <sys_update_name>sys_choice_resource_report_category</sys_update_name>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2026-04-08 17:23:56</sys_updated_on>
+        </sys_choice_set>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>category</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Availability</label>
+            <language>en</language>
+            <name>resource_report</name>
+            <sequence>1</sequence>
+            <synonyms/>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2026-04-08 17:23:56</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2026-04-08 17:23:56</sys_updated_on>
+            <value>availability</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>category</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Allocation</label>
+            <language>en</language>
+            <name>resource_report</name>
+            <sequence>2</sequence>
+            <synonyms/>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2026-04-08 17:23:56</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2026-04-08 17:23:56</sys_updated_on>
+            <value>allocation</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>category</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Task Work</label>
+            <language>en</language>
+            <name>resource_report</name>
+            <sequence>3</sequence>
+            <synonyms/>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2026-04-08 17:23:56</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2026-04-08 17:23:56</sys_updated_on>
+            <value>task_work</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>category</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Non Task Work</label>
+            <language>en</language>
+            <name>resource_report</name>
+            <sequence>4</sequence>
+            <synonyms/>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2026-04-08 17:23:56</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2026-04-08 17:23:56</sys_updated_on>
+            <value>non_task_work</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>category</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Planned Task Work</label>
+            <language>en</language>
+            <name>resource_report</name>
+            <sequence>5</sequence>
+            <synonyms/>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2026-04-08 17:23:56</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2026-04-08 17:23:56</sys_updated_on>
+            <value>planned_task_work</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>category</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Out Of Office</label>
+            <language>en</language>
+            <name>resource_report</name>
+            <sequence>6</sequence>
+            <synonyms/>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2026-04-08 17:23:56</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2026-04-08 17:23:56</sys_updated_on>
+            <value>ooo</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>category</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Demand Requested</label>
+            <language>en</language>
+            <name>resource_report</name>
+            <sequence>7</sequence>
+            <synonyms/>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2026-04-08 17:23:56</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2026-04-08 17:23:56</sys_updated_on>
+            <value>demand_requested</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>category</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Demand Unfilled</label>
+            <language>en</language>
+            <name>resource_report</name>
+            <sequence>8</sequence>
+            <synonyms/>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2026-04-08 17:23:56</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2026-04-08 17:23:56</sys_updated_on>
+            <value>demand_unfilled</value>
+        </sys_choice>
+    </sys_choice>
+</record_update>

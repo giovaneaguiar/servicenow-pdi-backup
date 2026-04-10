@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true,update_synch=true" db_object_id="debfc3f6934c8710e21b313efaba1004" extends="sys_metadata" label="Planning Console Column Advanced" max_length="40" name="pm_console_column_advanced" type="collection">
+        <element attributes="encode_utf8=false" default="global" hint="Console column advanced being overridden by the current record" label="Overrides" max_length="32" name="sys_overrides" reference="pm_console_column_advanced" type="reference"/>
+        <element default="global" hint="Domain to which the console column advanced belongs" label="Domain" max_length="32" name="sys_domain" type="domain_id"/>
+        <element label="Seeded" max_length="40" name="seeded" read_only="true" read_only_option="client_script_modifiable" type="boolean"/>
+        <element label="Include Children for Query" max_length="40" name="include_children" type="boolean"/>
+        <element attributes="base_start=true" label="Table" max_length="80" name="table" table_reference="true" type="table_name"/>
+        <element dependent="table" label="Value Of Column" max_length="80" name="value_column" type="field_name"/>
+        <element attributes="encode_utf8=false" label="Console Column" max_length="32" name="pm_console_column" reference="pm_console_column" reference_cascade_rule="delete_no_workflow" type="reference"/>
+        <element dependent="reference_table" label="Reference Column" max_length="80" name="reference_column" type="field_name"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" default="count" label="Aggregate Type" max_length="40" name="aggregate_type" type="string">
+            <choice>
+                <element inactive_on_update="false" label="COUNT" sequence="1" value="count"/>
+                <element inactive_on_update="false" label="SUM" sequence="2" value="sum"/>
+                <element inactive_on_update="false" label="MIN" sequence="3" value="min"/>
+                <element inactive_on_update="false" label="MAX" sequence="4" value="max"/>
+            </choice>
+        </element>
+        <element attributes="base_start=true" label="Reference Table" max_length="80" name="reference_table" table_reference="true" type="table_name"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" default="simple" label="Type of Column" max_length="40" name="type" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Aggregate" sequence="2" value="aggregate"/>
+                <element inactive_on_update="false" label="Simple" sequence="1" value="simple"/>
+            </choice>
+        </element>
+        <element dependent="table" label="Additional Query" max_length="65000" name="additional_query" type="template_value"/>
+        <element attributes="edge_encryption_enabled=true" hint="Mapping Column (Can be a dot walked field)" label="Column" max_length="40" name="column" type="string"/>
+        <element label="Include Additional Query" max_length="40" name="include_additional_query" type="boolean"/>
+        <index name="index">
+            <element name="pm_console_column"/>
+        </index>
+        <index name="index2">
+            <element name="sys_domain"/>
+        </index>
+        <index name="index3">
+            <element name="sys_overrides"/>
+        </index>
+    </element>
+</database>

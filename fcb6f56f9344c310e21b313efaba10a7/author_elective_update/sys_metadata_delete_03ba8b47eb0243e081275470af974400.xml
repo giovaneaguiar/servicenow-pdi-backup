@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module">
+    <sys_app_module action="DELETE">
+        <active>true</active>
+        <application display_value="Usuário Acadêmico">967544b79367e610e21b313efaba10c9</application>
+        <assessment/>
+        <device_type/>
+        <filter/>
+        <hint/>
+        <homepage/>
+        <image/>
+        <link_type>LIST</link_type>
+        <map_page/>
+        <mobile_title>Usuário Acadêmicos</mobile_title>
+        <mobile_view_name>Mobile</mobile_view_name>
+        <name>u_usu_rio_acad_mico</name>
+        <order/>
+        <override_menu_roles>false</override_menu_roles>
+        <query/>
+        <report/>
+        <require_confirmation>true</require_confirmation>
+        <roles>u_usu_rio_acad_mico_user</roles>
+        <sys_class_name>sys_app_module</sys_class_name>
+        <sys_created_by>giovane.aguiar</sys_created_by>
+        <sys_created_on>2025-08-30 12:30:52</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>527544b79367e610e21b313efaba10ce</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Usuário Acadêmicos</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Global" source="global">global</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Global">global</sys_scope>
+        <sys_update_name>sys_app_module_527544b79367e610e21b313efaba10ce</sys_update_name>
+        <sys_updated_by>giovane.aguiar</sys_updated_by>
+        <sys_updated_on>2025-08-30 12:30:52</sys_updated_on>
+        <timeline_page/>
+        <title>Usuário Acadêmicos</title>
+        <uncancelable>false</uncancelable>
+        <view_name/>
+        <window_name/>
+    </sys_app_module>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Global">global</application>
+        <file_path/>
+        <instance_id>81b2fd743ba82e54986d048aa4e45ad4</instance_id>
+        <instance_name>dev309903</instance_name>
+        <name>sys_app_module_527544b79367e610e21b313efaba10ce</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module"><sys_app_module action="INSERT_OR_UPDATE"><active>true</active><application display_value="Usuário Acadêmico">967544b79367e610e21b313efaba10c9</application><assessment/><device_type/><filter/><hint/><homepage/><image/><link_type>LIST</link_type><map_page/><mobile_title>Usuário Acadêmicos</mobile_title><mobile_view_name>Mobile</mobile_view_name><name>u_usu_rio_acad_mico</name><order/><override_menu_roles>false</override_menu_roles><query/><report/><require_confirmation>true</require_confirmation><roles>u_usu_rio_acad_mico_user</roles><sys_class_name>sys_app_module</sys_class_name><sys_created_by>giovane.aguiar</sys_created_by><sys_created_on>2025-08-30 12:30:52</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>527544b79367e610e21b313efaba10ce</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Usuário Acadêmicos</sys_name><sys_overrides/><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_app_module_527544b79367e610e21b313efaba10ce</sys_update_name><sys_updated_by>giovane.aguiar</sys_updated_by><sys_updated_on>2025-08-30 12:30:52</sys_updated_on><timeline_page/><title>Usuário Acadêmicos</title><uncancelable>false</uncancelable><view_name/><window_name/></sys_app_module></record_update>]]></payload>
+        <payload_hash>-449143356</payload_hash>
+        <record_name>Usuário Acadêmicos</record_name>
+        <reverted_from/>
+        <source>7ca39aecc891221055906c7518aa2d62</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>giovane.aguiar</sys_created_by>
+        <sys_created_on>2025-08-30 12:30:53</sys_created_on>
+        <sys_id>d27544b79367e610e21b313efaba10d2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>198faf58c920000001</sys_recorded_at>
+        <sys_updated_by>giovane.aguiar</sys_updated_by>
+        <sys_updated_on>2025-08-30 12:30:53</sys_updated_on>
+        <type>Module</type>
+        <update_guid>967544b76967e6102401e4b7e824d8d1</update_guid>
+        <update_guid_history>967544b76967e6102401e4b7e824d8d1:-449143356</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Usuário Acadêmicos">7b95c8b79367e610e21b313efaba101c</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>giovane.aguiar</sys_created_by>
+        <sys_created_on>2025-08-30 12:31:32</sys_created_on>
+        <sys_db_object display_value="" name="sys_app_module">sys_app_module</sys_db_object>
+        <sys_id>03ba8b47eb0243e081275470af974400</sys_id>
+        <sys_metadata>527544b79367e610e21b313efaba10ce</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Usuário Acadêmicos</sys_name>
+        <sys_package display_value="Global" source="global">global</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Backup Global">fcb6f56f9344c310e21b313efaba10a7</sys_scope>
+        <sys_scope_delete display_value="">3a08cd4d4e9544da90041791f25d2984</sys_scope_delete>
+        <sys_update_name>sys_metadata_delete_03ba8b47eb0243e081275470af974400</sys_update_name>
+        <sys_update_version display_value="sys_app_module_527544b79367e610e21b313efaba10ce">d27544b79367e610e21b313efaba10d2</sys_update_version>
+        <sys_updated_by>giovane.aguiar</sys_updated_by>
+        <sys_updated_on>2025-08-30 12:31:32</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

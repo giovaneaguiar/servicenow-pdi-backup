@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="12a54cb79367e610e21b313efaba1051" label="Usuário Acadêmico" max_length="40" name="u_usuario_academico" type="collection">
+        <element label="Tipo de Ingresso" max_length="100" name="u_tipo_ingresso" type="string"/>
+        <element label="Matrícula" max_length="200" name="u_matricula" type="string"/>
+        <element display="true" label="User" max_length="32" name="u_user" reference="sys_user" type="reference"/>
+        <element label="Semestre de Ingresso" max_length="100" name="u_semestre_ingresso" type="string"/>
+        <element label="Situação" max_length="100" name="u_situacao" type="string"/>
+        <element label="Período Letivo" max_length="200" name="u_periodo_letivo" type="string"/>
+        <element label="IRA" max_length="15" name="u_ira" type="decimal"/>
+        <element label="Curso" max_length="200" name="u_curso" type="string"/>
+        <index name="index">
+            <element name="u_user"/>
+        </index>
+    </element>
+</database>

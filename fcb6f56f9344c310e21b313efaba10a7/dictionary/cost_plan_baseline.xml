@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="f31057be934c8710e21b313efaba105c" extends="baseline_core" label="Cost Plan Baseline" max_length="40" name="cost_plan_baseline" type="collection">
+        <element default="0" label="Unit cost" max_length="15" name="unit_cost" read_only="true" read_only_option="strict_read_only" type="decimal"/>
+        <element default="1" label="Quantity" max_length="40" name="quantity" read_only="true" read_only_option="strict_read_only" type="integer"/>
+        <element attributes="encode_utf8=false,readonly_clickthrough=true" label="Product model" max_length="32" name="product_model" read_only="true" read_only_option="strict_read_only" reference="cmdb_model" type="reference"/>
+        <element default="0" label="Cost in functional currency" max_length="15" name="cost_default_currency" read_only="true" read_only_option="strict_read_only" type="decimal"/>
+        <element default="0" hint="Estimate to completion in default currency" label="Estimate to completion" max_length="15" name="etc_cost_default_currency" read_only="true" read_only_option="strict_read_only" type="decimal"/>
+        <element default="0" hint="Forecast in default currency" label="Estimate at completion" max_length="15" name="forecast_cost_default_currency" read_only="true" read_only_option="strict_read_only" type="decimal"/>
+        <element attributes="edge_encryption_enabled=true" display="true" label="Name" max_length="130" name="name" read_only="true" read_only_option="strict_read_only" type="string"/>
+        <element attributes="encode_utf8=false" label="End fiscal period" max_length="32" name="end_fiscal_period" read_only="true" read_only_option="strict_read_only" reference="fiscal_period" type="reference"/>
+        <element label="Recurring" max_length="40" name="recurring" read_only="true" read_only_option="strict_read_only" type="boolean"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" default="capex" hint="Type of expense" label="Expense type" max_length="40" name="expense_type" read_only="true" read_only_option="strict_read_only" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Opex" sequence="2" value="opex"/>
+                <element inactive_on_update="false" label="Capex" sequence="1" value="capex"/>
+            </choice>
+        </element>
+        <element default="0" label="Total planned cost" max_length="15" name="cost_local_currency" read_only="true" read_only_option="strict_read_only" type="decimal"/>
+        <element attributes="encode_utf8=false,readonly_clickthrough=true" label="Cost type" max_length="32" name="resource_type" read_only="true" read_only_option="strict_read_only" reference="resource_type_definition" type="reference"/>
+        <element attributes="encode_utf8=false" label="Start fiscal period" max_length="32" name="start_fiscal_period" read_only="true" read_only_option="strict_read_only" reference="fiscal_period" type="reference"/>
+        <element attributes="encode_utf8=false" label="Entered currency" max_length="32" name="entered_currency" read_only="true" read_only_option="strict_read_only" reference="fx_currency" reference_qual="active=true" type="reference"/>
+        <element attributes="encode_utf8=false,readonly_clickthrough=true" label="Resource plan" max_length="32" name="resource_plan" read_only="true" read_only_option="strict_read_only" reference="resource_plan" type="reference"/>
+        <element attributes="encode_utf8=false" label="Functional currency" max_length="32" name="functional_currency" read_only="true" read_only_option="strict_read_only" reference="fx_currency" reference_qual="active=true" type="reference"/>
+        <element attributes="encode_utf8=false,readonly_clickthrough=true" label="Cost Plan Origin" max_length="32" name="cost_plan" read_only="true" read_only_option="strict_read_only" reference="cost_plan" type="reference"/>
+        <element attributes="encode_utf8=false" label="Financial Baseline" max_length="32" name="planned_task_baseline" read_only="true" read_only_option="strict_read_only" reference="planned_task_baseline" reference_cascade_rule="delete" type="reference"/>
+        <index name="index">
+            <element name="cost_plan"/>
+        </index>
+        <index name="index2">
+            <element name="end_fiscal_period"/>
+        </index>
+        <index name="index3">
+            <element name="entered_currency"/>
+        </index>
+        <index name="index4">
+            <element name="functional_currency"/>
+        </index>
+        <index name="index5">
+            <element name="planned_task_baseline"/>
+        </index>
+        <index name="index6">
+            <element name="product_model"/>
+        </index>
+        <index name="index7">
+            <element name="resource_plan"/>
+        </index>
+        <index name="index8">
+            <element name="resource_type"/>
+        </index>
+        <index name="index9">
+            <element name="start_fiscal_period"/>
+        </index>
+    </element>
+</database>

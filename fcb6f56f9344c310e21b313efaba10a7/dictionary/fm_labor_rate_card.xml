@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="f8cf4ff6934c8710e21b313efaba100c" extends="fm_rate_card" label="Labor Rate Card" max_length="40" name="fm_labor_rate_card" type="collection">
+        <element attributes="encode_utf8=false" hint="Allows different rates for the same user" label="Rate type" max_length="32" name="rate_type" reference="rate_type" reference_qual="active=true" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" hint="used if you need to reference a code from your financial system, for reference use only" label="Rate code" max_length="40" name="rate_code" type="string"/>
+        <element attributes="omit_sys_original=true" hint="hourly rate" label="Hourly rate" max_length="20" name="hourly_rate" type="currency"/>
+        <index name="index">
+            <element name="rate_type"/>
+        </index>
+    </element>
+</database>

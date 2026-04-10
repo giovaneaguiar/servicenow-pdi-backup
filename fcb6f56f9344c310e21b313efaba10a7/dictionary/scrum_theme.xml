@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" audit="true" db_object_id="d190533a938c8710e21b313efaba10c6" label="Theme" max_length="40" name="scrum_theme" type="collection">
+        <element attributes="edge_encryption_enabled=true" default="javascript:getNextObjNumberPadded();" hint="Uniquely identifies a theme" label="Number" max_length="40" name="number" type="string"/>
+        <element attributes="edge_encryption_enabled=true" hint="Allows for a short description of a theme" label="Short description" mandatory="true" max_length="80" name="short_description" type="string"/>
+        <element default="global" hint="Domain to which the theme belongs" label="Domain" max_length="32" name="sys_domain" type="domain_id"/>
+        <element attributes="edge_encryption_enabled=true" hint="Identifies the theme" label="Name" mandatory="true" max_length="40" name="name" type="string"/>
+        <element attributes="edge_encryption_enabled=true" hint="Allows for a detailed description of a theme" label="Description" max_length="4000" name="description" type="string"/>
+        <element default="javascript:current.getTableName();" hint="Holds the name of the table" label="Sys class name" max_length="40" name="sys_class_name" type="sys_class_name"/>
+        <index name="index">
+            <element name="sys_class_name"/>
+        </index>
+        <index name="index2">
+            <element name="sys_domain"/>
+        </index>
+    </element>
+</database>

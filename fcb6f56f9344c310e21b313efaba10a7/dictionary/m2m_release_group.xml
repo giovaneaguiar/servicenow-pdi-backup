@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="2290573a938c8710e21b313efaba1032" label="Release assignment group" max_length="40" name="m2m_release_group" type="collection">
+        <element default="javascript:current.getTableName();" hint="Holds the name of the table" label="Sys class name" max_length="40" name="sys_class_name" type="sys_class_name"/>
+        <element default="0" hint="Capacity of group" label="Group capacity" max_length="40" name="group_capacity" type="integer"/>
+        <element attributes="encode_utf8=false" hint="Sprint upto which work would complete" label="End sprint" max_length="32" name="end_sprint" reference="rm_sprint" reference_floats="true" reference_qual="javascript:'sys_idIN'+ScrumSecurityManager.getReleaseGroupAssignmentDotSprints(current).join(',')" type="reference"/>
+        <element attributes="encode_utf8=false,tree_picker=true" hint="The Assignment Group associated with this Release" label="Assignment group" max_length="32" name="group" reference="sys_user_group" reference_qual="typeLIKE1bff3b1493030200ea933007f67ffb6d^EQ" type="reference"/>
+        <element attributes="encode_utf8=false" hint="Sprint from which work would start" label="Start sprint" max_length="32" name="start_sprint" reference="rm_sprint" reference_floats="true" reference_qual="javascript:'sys_idIN'+ScrumSecurityManager.getReleaseGroupAssignmentDotSprints(current).join(',')" type="reference"/>
+        <element default="global" hint="Domain to which the m2m_release_group belongs" label="Domain" max_length="32" name="sys_domain" type="domain_id"/>
+        <element attributes="encode_utf8=false" hint="The Release associated with this Assignment Group" label="Release" max_length="32" name="release" reference="rm_release_scrum" type="reference"/>
+        <element default="0" hint="Points of all members in team" label="Points" max_length="40" name="points" read_only="true" read_only_option="strict_read_only" type="integer"/>
+        <index name="index">
+            <element name="end_sprint"/>
+        </index>
+        <index name="index2">
+            <element name="group"/>
+        </index>
+        <index name="index3">
+            <element name="release"/>
+        </index>
+        <index name="index4">
+            <element name="start_sprint"/>
+        </index>
+        <index name="index5">
+            <element name="sys_class_name"/>
+        </index>
+        <index name="index6">
+            <element name="sys_domain"/>
+        </index>
+    </element>
+</database>

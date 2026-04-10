@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="72bf47f6934c8710e21b313efaba10b8" label="Distribution Units" max_length="40" name="fm_distribution_units" type="collection">
+        <element attributes="encode_utf8=false" label="Rate card" max_length="32" name="rate_card" reference="fm_ci_rate_card" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" hint="what does a unit represent, for informational purposes only" label="Unit type" max_length="40" name="unit_type" type="string"/>
+        <element hint="number of units to associate to CIs linked to this rate card" label="Units" max_length="40" name="units" type="integer"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" hint="type of distribution cost to handle" label="Type" mandatory="true" max_length="40" name="type" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Power" value="power"/>
+                <element inactive_on_update="false" label="Support" value="support"/>
+                <element inactive_on_update="false" label="Bandwidth" value="bandwidth"/>
+            </choice>
+        </element>
+        <index name="index">
+            <element name="rate_card"/>
+        </index>
+    </element>
+</database>

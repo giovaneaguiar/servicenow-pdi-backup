@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true,update_synch=true" db_object_id="3fcf073a934c8710e21b313efaba10fe" extends="workbench_config" label="Personalize Workbench" max_length="40" name="workbench_config_user" type="collection">
+        <element attributes="encode_utf8=false" hint="The ID of the Personalized Workbench" label="Workbench" max_length="32" name="workbench" reference="workbench_config" type="reference"/>
+        <element attributes="encode_utf8=false" hint="User the personalization belongs to" label="User" max_length="32" name="user" reference="sys_user" type="reference"/>
+        <index name="index">
+            <element name="user"/>
+        </index>
+        <index name="index2">
+            <element name="workbench"/>
+        </index>
+    </element>
+</database>

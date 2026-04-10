@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="b3ffcffa934c8710e21b313efaba1000" label="Plan Item Execution" max_length="40" name="itfm_plan_item_execution" type="collection">
+        <element attributes="encode_utf8=false" label="Plan Item" mandatory="true" max_length="32" name="plan_item" reference="itfm_plan_item" type="reference"/>
+        <element default="0" hint="Unit Cost in Local Currency" label="Unit Cost in Local Currency" max_length="15" name="unit_cost_local" type="decimal"/>
+        <element attributes="edge_encryption_enabled=true" hint="Actual Execution Start Date" label="Actual Execution Start Date" max_length="40" name="actual_execution_date" type="glide_date"/>
+        <element attributes="edge_encryption_enabled=true" hint="Planned Execution Start Date" label="Planned Execution Start Date" max_length="40" name="planned_execution_date" type="glide_date"/>
+        <element default="100" hint="Percent" label="Percentage" max_length="15" name="percent" type="decimal"/>
+        <element default="0" hint="Item Cost in Local Currency" label="Item Cost in Local Currency" max_length="15" name="item_cost_local" read_only="true" read_only_option="client_script_modifiable" type="decimal"/>
+        <element attributes="edge_encryption_enabled=true" hint="Actual Execution End Date" label="Actual Execution End Date" max_length="40" name="actual_execution_end_date" type="glide_date"/>
+        <element hint="Prorated costs must be added here" label="Is Prorated" max_length="40" name="is_prorated" type="boolean"/>
+        <element attributes="edge_encryption_enabled=true" hint="Planned Execution End Date" label="Planned Execution End Date" max_length="40" name="planned_execution_end_date" type="glide_date"/>
+        <element hint="Monthly costs must be added here" label="Is Monthly" max_length="40" name="is_monthly" type="boolean"/>
+        <element default="1" hint="Quantity" label="Quantity" max_length="15" name="quantity" type="decimal"/>
+        <index name="index">
+            <element name="plan_item"/>
+        </index>
+    </element>
+</database>

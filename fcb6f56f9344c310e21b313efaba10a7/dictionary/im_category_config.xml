@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="43005f3e934c8710e21b313efaba105e" label="Idea Category Configuration" max_length="40" name="im_category_config" type="collection">
+        <element attributes="base_start=true" hint="Table to derive the categories from" label="Category table" max_length="80" name="category_table" type="table_name"/>
+        <element attributes="encode_utf8=false" hint="Module of the category" label="Module" max_length="32" name="module" reference="im_module" type="reference"/>
+        <element default="global" hint="Domain to which the idea category configuration belongs" label="Domain" max_length="32" name="sys_domain" type="domain_id"/>
+        <element attributes="allow_null=true" dependent="category_table" hint="Table field to derive parent category" label="Parent Field" max_length="80" name="parent_field" type="field_name"/>
+        <element attributes="allow_order=true" dependent="category_table" hint="Filter condition for deriving categories" label="Filter" max_length="4000" name="category_filter" type="conditions"/>
+        <element dependent="category_table" hint="Table field to derive category" label="Category Field" max_length="80" name="category_display_field" type="field_name"/>
+        <index name="index">
+            <element name="module"/>
+        </index>
+        <index name="index2">
+            <element name="sys_domain"/>
+        </index>
+    </element>
+</database>

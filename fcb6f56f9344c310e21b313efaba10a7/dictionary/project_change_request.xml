@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" audit="true" db_object_id="87df877a934c8710e21b313efaba1080" extends="task" label="Request Change" max_length="40" name="project_change_request" type="collection">
+        <element attributes="edge_encryption_enabled=true" label="Business Justification" max_length="4000" name="business_justification" type="string"/>
+        <element attributes="encode_utf8=false" label="Original parent" max_length="32" name="original_parent" read_only="true" read_only_option="client_script_modifiable" reference="task" type="reference"/>
+        <element default="true" label="Show on project status report" max_length="40" name="show_on_status_report" type="boolean"/>
+        <element attributes="omit_sys_original=true" label="Estimated Cost" max_length="20" name="estimated_cost" type="currency"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" default="resource" label="Category" max_length="40" name="category" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Schedule" sequence="3" value="schedule"/>
+                <element inactive_on_update="false" label="Cost" sequence="4" value="cost"/>
+                <element inactive_on_update="false" label="Resource" sequence="1" value="resource"/>
+                <element inactive_on_update="false" label="Scope" sequence="2" value="scope"/>
+            </choice>
+        </element>
+    </element>
+</database>

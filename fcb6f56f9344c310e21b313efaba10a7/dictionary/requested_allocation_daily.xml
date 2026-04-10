@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="e6ef07ba934c8710e21b313efaba1051" label="Requested Allocation Daily" max_length="40" name="requested_allocation_daily" type="collection">
+        <element label="Conversion rate" max_length="40" name="conversion_rate" read_only="true" read_only_option="client_script_modifiable" type="float"/>
+        <element label="Hours" max_length="15" name="hours" type="decimal"/>
+        <element attributes="edge_encryption_enabled=true" label="Requested date" mandatory="true" max_length="40" name="requested_date" type="glide_date"/>
+        <element label="Hourly rate" max_length="15" name="hourly_rate" read_only="true" read_only_option="client_script_modifiable" type="decimal"/>
+        <element label="% Capacity" max_length="15" name="percent_capacity" type="decimal"/>
+        <element default="global" hint="Domain to which the requested_allocation_daily belongs" label="Domain" max_length="32" name="sys_domain" type="domain_id"/>
+        <element attributes="encode_utf8=false" label="Cost rate line" max_length="32" name="cost_rate_line" read_only="true" read_only_option="client_script_modifiable" reference="rate_model_line" type="reference"/>
+        <element label="Person Days" max_length="15" name="man_days" type="decimal"/>
+        <element label="FTE" max_length="15" name="fte" type="decimal"/>
+        <element attributes="encode_utf8=false" label="Requested allocation" mandatory="true" max_length="32" name="requested_allocation" read_only="true" read_only_option="client_script_modifiable" reference="requested_allocation" reference_cascade_rule="delete_no_workflow" type="reference"/>
+        <element attributes="omit_sys_original=true" label="Cost" max_length="20" name="cost" read_only="true" read_only_option="client_script_modifiable" type="currency"/>
+        <index name="index">
+            <element name="cost_rate_line"/>
+        </index>
+        <index name="index2">
+            <element name="requested_allocation"/>
+        </index>
+        <index name="index3">
+            <element name="sys_domain"/>
+        </index>
+    </element>
+</database>

@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="32ef47ba934c8710e21b313efaba100b" label="Resource Plan" max_length="40" name="resource_plan" type="collection">
+        <element attributes="field_decorations=rollup_calc_field_decoration" default="0" label="Confirmed / Allocated hours" max_length="15" name="allocated_hours" read_only="true" read_only_option="client_script_modifiable" type="decimal"/>
+        <element attributes="omit_sys_original=true" label="Resource rate" max_length="20" name="resource_rate" type="currency"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" hint="Resource Plan's Extension status" label="Extension" max_length="40" name="extension" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Requested" sequence="1" value="requested"/>
+                <element inactive_on_update="false" label="Allocated" sequence="2" value="completed"/>
+            </choice>
+        </element>
+        <element hint="Is Resource Plan roll up from allocations" label="Roll up from allocations" max_length="40" name="is_roll_up_from_allocations" read_only="true" read_only_option="client_script_modifiable" type="boolean"/>
+        <element calculation="{(current.allocated_hours/current.planned_hours)*100}" default="0" hint="Percentage of Hours Allocated" label="% Plan" max_length="15" name="percent_allocated" read_only="true" read_only_option="client_script_modifiable" type="percent_complete" virtual="true"/>
+        <element attributes="encode_utf8=false" label="Program" max_length="32" name="program" read_only="true" read_only_option="client_script_modifiable" reference="pm_program" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" label="Name" max_length="130" name="short_description" type="string"/>
+        <element label="% Capacity" max_length="15" name="percent_capacity" type="decimal"/>
+        <element attributes="edge_encryption_enabled=true" label="End date" max_length="40" name="end_date" type="glide_date"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" default="group" hint="type of resource for the plan" label="Resource type" max_length="40" name="resource_type" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Role" sequence="3" value="role"/>
+                <element inactive_on_update="false" label="Group" sequence="1" value="group"/>
+                <element inactive_on_update="false" label="User" sequence="2" value="user"/>
+                <element inactive_on_update="false" label="Attribute" sequence="4" value="attribute"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" label="Extension Request Type" max_length="40" name="extension_request_type" read_only="true" read_only_option="client_script_modifiable" type="string"/>
+        <element label="Planned hours" max_length="15" name="planned_hours" type="decimal"/>
+        <element label="Rate override" max_length="40" name="rate_override" type="boolean"/>
+        <element attributes="encode_utf8=false" label="Task" max_length="32" name="task" reference="task" reference_cascade_rule="delete" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" label="Notes" max_length="4000" name="notes" spell_check="true" type="journal_input"/>
+        <element default="global" hint="Domain to which the resource_plan belongs" label="Domain" max_length="32" name="sys_domain" type="domain_id"/>
+        <element default="0" label="Actual hours" max_length="15" name="actual_hours" read_only="true" read_only_option="client_script_modifiable" type="decimal"/>
+        <element attributes="no_add_me=true,no_email=true,no_sort=true,slushbucket_ref_no_expand=true" hint="Confirmed/Allocated users" label="Confirmed / Allocated users" max_length="1024" name="allocated_members_list" read_only="true" read_only_option="instance_configured" reference="sys_user" type="glide_list"/>
+        <element attributes="encode_utf8=false" label="Portfolio" max_length="32" name="portfolio" read_only="true" read_only_option="client_script_modifiable" reference="pm_portfolio" type="reference"/>
+        <element attributes="encode_utf8=false" label="Rate model" max_length="32" name="rate_model" reference="rate_model" reference_qual="javascript:'active=true'" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:getNextObjNumberPadded();" display="true" label="Number" max_length="40" name="number" type="string"/>
+        <element label="Person days" max_length="15" name="man_days" type="decimal"/>
+        <element attributes="edge_encryption_enabled=true" label="Start date" max_length="40" name="start_date" type="glide_date"/>
+        <element attributes="omit_sys_original=true" label="Confirmed / Allocated cost" max_length="20" name="allocated_cost" read_only="true" read_only_option="client_script_modifiable" type="currency"/>
+        <element label="Extension value" max_length="15" name="extension_value" read_only="true" read_only_option="client_script_modifiable" type="decimal"/>
+        <element attributes="encode_utf8=false" hint="The resource plan planned hours and requested allocations are calculated using this schedule" label="Planned schedule" max_length="32" name="planned_schedule" read_only="true" read_only_option="client_script_modifiable" reference="cmn_schedule" type="reference"/>
+        <element attributes="omit_sys_original=true" label="Actual cost" max_length="20" name="actual_cost" read_only="true" read_only_option="client_script_modifiable" type="currency"/>
+        <element dependent="notes" hint="Notes History" label="Notes History" max_length="4000" name="notes_list" type="journal_list"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" default="ktlo" hint="Type of operational work" label="Operational work type" max_length="40" name="operational_work_type" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Phone call" sequence="9" value="call"/>
+                <element inactive_on_update="false" label="KTLO" sequence="1" value="ktlo"/>
+                <element inactive_on_update="false" label="Out of office" sequence="5" value="ooo"/>
+                <element inactive_on_update="false" label="Admin" sequence="2" value="admin"/>
+                <element inactive_on_update="false" label="External labor" sequence="6" value="external_labor"/>
+                <element inactive_on_update="false" label="Meeting" sequence="3" value="meeting"/>
+                <element inactive_on_update="false" label="Time off" sequence="7" value="time_off"/>
+                <element inactive_on_update="false" label="Training" sequence="4" value="training"/>
+                <element inactive_on_update="false" label="Appointment" sequence="8" value="appointment"/>
+            </choice>
+        </element>
+        <element attributes="no_sort=true,slushbucket_ref_no_expand=true" label="Skills" max_length="1024" name="skills" reference="cmn_skill" type="glide_list"/>
+        <element label="FTE" max_length="15" name="fte" type="decimal"/>
+        <element choice="3" default="1" label="State" max_length="40" name="state" read_only="true" read_only_option="client_script_modifiable" type="integer">
+            <choice>
+                <element inactive_on_update="false" label="Completion in progress" value="13"/>
+                <element inactive_on_update="false" label="Rejected" sequence="4" value="4"/>
+                <element inactive_on_update="false" label="Confirmation in progress" value="12"/>
+                <element inactive_on_update="false" label="Cancel in progress" value="10"/>
+                <element inactive_on_update="false" label="Planning" sequence="1" value="1"/>
+                <element inactive_on_update="false" label="Change" sequence="5" value="5"/>
+                <element inactive_on_update="false" label="Requested" sequence="2" value="2"/>
+                <element inactive_on_update="false" label="Work In progress" sequence="6" value="6"/>
+                <element inactive_on_update="false" label="Allocation in progress" value="9"/>
+                <element inactive_on_update="false" label="Canceled" sequence="8" value="8"/>
+                <element inactive_on_update="false" label="Allocated" sequence="3" value="3"/>
+                <element inactive_on_update="false" label="Confirmed" value="11"/>
+                <element inactive_on_update="false" label="Completed" sequence="7" value="7"/>
+            </choice>
+        </element>
+        <element label="Assigned hours" max_length="15" name="assigned_hours" type="decimal"/>
+        <element attributes="edge_encryption_enabled=true" label="Extension start date" max_length="40" name="extension_start_date" read_only="true" read_only_option="client_script_modifiable" type="glide_date"/>
+        <element label="State change from allocation workbench" max_length="40" name="state_change_from_raw" read_only="true" read_only_option="client_script_modifiable" type="boolean"/>
+        <element attributes="omit_sys_original=true" label="Assigned cost" max_length="20" name="assigned_cost" read_only="true" read_only_option="client_script_modifiable" type="currency"/>
+        <element attributes="encode_utf8=false" label="Top task" max_length="32" name="top_task" read_only="true" read_only_option="client_script_modifiable" reference="planned_task" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" default="task" hint="Type of plan" label="Plan type" max_length="40" name="plan_type" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Operational work" sequence="2" value="operational_work"/>
+                <element inactive_on_update="false" label="Task" sequence="1" value="task"/>
+            </choice>
+        </element>
+        <index name="index">
+            <element name="program"/>
+        </index>
+        <index name="index2">
+            <element name="top_task"/>
+        </index>
+        <index name="index3">
+            <element name="planned_schedule"/>
+        </index>
+        <index name="index4">
+            <element name="rate_model"/>
+        </index>
+        <index name="index5">
+            <element name="sys_domain"/>
+        </index>
+        <index name="index6">
+            <element name="task"/>
+        </index>
+        <index name="index7">
+            <element name="portfolio"/>
+        </index>
+    </element>
+</database>

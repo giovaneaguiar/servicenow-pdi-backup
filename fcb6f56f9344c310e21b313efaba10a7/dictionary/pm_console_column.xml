@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true,update_synch=true" db_object_id="06bf83f6934c8710e21b313efaba101d" extends="sys_metadata" label="Planning Console Column" max_length="40" name="pm_console_column" type="collection">
+        <element attributes="allow_public=true,base_start=true,allow_public=true" label="Table" max_length="80" name="table" table_reference="true" type="table_name"/>
+        <element attributes="encode_utf8=false" default="global" hint="Console column being overridden by the current record" label="Overrides" max_length="32" name="sys_overrides" reference="pm_console_column" type="reference"/>
+        <element default="global" hint="Domain to which the console column belongs" label="Domain" max_length="32" name="sys_domain" type="domain_id"/>
+        <element label="Advanced" max_length="40" name="advanced" type="boolean"/>
+        <element label="Editable in Defered Save" max_length="40" name="editable_in_defered_save" type="boolean"/>
+        <element attributes="encode_utf8=false" label="Display Column" mandatory="true" max_length="32" name="pm_console_display_column" reference="pm_console_display_column" reference_cascade_rule="delete_no_workflow" type="reference"/>
+        <element label="Editable" max_length="40" name="editable" type="boolean"/>
+        <element label="Seeded" max_length="40" name="seeded" read_only="true" read_only_option="client_script_modifiable" type="boolean"/>
+        <element label="Document id type" max_length="40" name="docid_type" type="boolean"/>
+        <index name="index">
+            <element name="pm_console_display_column"/>
+        </index>
+        <index name="index2">
+            <element name="sys_domain"/>
+        </index>
+        <index name="index3">
+            <element name="sys_overrides"/>
+        </index>
+    </element>
+</database>

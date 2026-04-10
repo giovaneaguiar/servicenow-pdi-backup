@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true,live_feed=true" db_object_id="8aff07fa934c8710e21b313efaba10a7" label="Plan Item" max_length="40" name="itfm_plan_item" type="collection">
+        <element attributes="encode_utf8=false" label="Portfolio" max_length="32" name="portfolio" reference="pm_portfolio" type="reference"/>
+        <element dependent="related_table" label="Related Record" max_length="32" name="related_id" type="document_id"/>
+        <element default="0" hint="Last Forecasted Plan Amount" label="Last Forecasted Plan Amount" max_length="15" name="promoted_amount_plan" type="decimal"/>
+        <element attributes="encode_utf8=false" label="Original Plan item" max_length="32" name="orig_plan_item" read_only="true" read_only_option="strict_read_only" reference="itfm_plan_item" type="reference"/>
+        <element attributes="encode_utf8=false" label="Department" max_length="32" name="department" reference="cmn_department" type="reference"/>
+        <element hint="Will be checked if the item is created by during Actuals generation" label="Generated from Actuals" max_length="40" name="generated_from_actuals" type="boolean"/>
+        <element choice="1" hint="Plan Item Type" label="Plan Item Type" max_length="40" name="plan_item_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Labor" sequence="1" value="labor"/>
+                <element inactive_on_update="false" label="Catalog Item" sequence="5" value="catalog_item"/>
+                <element inactive_on_update="false" label="External Labor" sequence="2" value="external_labor"/>
+                <element inactive_on_update="false" label="Contract" sequence="6" value="contract"/>
+                <element inactive_on_update="false" label="Software / Hardware" sequence="3" value="cmdb_ci"/>
+                <element inactive_on_update="false" label="Asset" sequence="4" value="asset"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" hint="Override Note" label="Override Note" max_length="2000" name="override_note" type="string"/>
+        <element attributes="encode_utf8=false" label="Resource Plan" max_length="32" name="resource_plan" reference="resource_plan" type="reference"/>
+        <element default="0" hint="Budget" label="Budget" max_length="15" name="budgeted_amount_global" type="decimal"/>
+        <element attributes="encode_utf8=false,readonly_clickthrough=true,ref_ac_columns=account_number,ref_ac_columns_search=true,ref_ac_order_by=account_number,ref_auto_completer=AJAXTableCompleter" label="Account Number" mandatory="true" max_length="32" name="account_number" reference="itfm_gl_accounts" type="reference"/>
+        <element attributes="encode_utf8=false" label="Business Service" max_length="32" name="business_service" reference="cmdb_ci_service" type="reference"/>
+        <element attributes="base_start=true" label="Source table" max_length="80" name="source_table" type="table_name"/>
+        <element default="0" hint="Cost in Global Currency" label="Cost" max_length="15" name="cost_global" type="decimal"/>
+        <element attributes="edge_encryption_enabled=true" hint="Note" label="Note" max_length="2000" name="note" type="string"/>
+        <element attributes="encode_utf8=false" label="Demand" max_length="32" name="demand" reference="dmn_demand" type="reference"/>
+        <element attributes="encode_utf8=false" label="Cost Center" max_length="32" name="cost_center" reference="cmn_cost_center" type="reference"/>
+        <element default="0" hint="Cost" label="Cost in Local Currency" max_length="15" name="cost" type="decimal"/>
+        <element attributes="encode_utf8=false" label="Business Unit" max_length="32" name="business_unit" reference="business_unit" type="reference"/>
+        <element attributes="base_start=true" label="Related Table" max_length="80" name="related_table" type="table_name"/>
+        <element default="0" hint="Budgeted Plan Amount" label="Budgeted Plan Amount" max_length="15" name="budgeted_amount_plan" type="decimal"/>
+        <element attributes="encode_utf8=false" label="Plan version" max_length="32" name="plan_version" read_only="true" read_only_option="strict_read_only" reference="itfm_plan_versions" type="reference"/>
+        <element attributes="encode_utf8=false" label="Location" max_length="32" name="location" reference="cmn_location" type="reference"/>
+        <element attributes="encode_utf8=false" label="Asset" max_length="32" name="asset" reference="alm_asset" type="reference"/>
+        <element attributes="encode_utf8=false" label="Local Currency" mandatory="true" max_length="32" name="currency" reference="fx_currency" reference_qual="active=true" type="reference"/>
+        <element attributes="encode_utf8=false" label="Product Model" max_length="32" name="product_model" reference="cmdb_model" type="reference"/>
+        <element attributes="encode_utf8=false" label="External Labor" max_length="32" name="external_labor" reference="sys_user" type="reference"/>
+        <element default="0" hint="Last Forecasted Amount" label="Last Forecasted Amount" max_length="15" name="promoted_amount" type="decimal"/>
+        <element attributes="edge_encryption_enabled=true" hint="End Date" label="End Date" max_length="40" name="end_date" type="glide_date"/>
+        <element attributes="edge_encryption_enabled=true" default="0" label="Record Handle" max_length="80" name="record_handle" type="string"/>
+        <element default="0" hint="Budget Amount" label="Budget Amount" max_length="15" name="budgeted_amount" type="decimal"/>
+        <element attributes="encode_utf8=false" label="Project" max_length="32" name="pm_project" reference="pm_project" type="reference"/>
+        <element attributes="encode_utf8=false" label="Catalog Item" max_length="32" name="catalog_item" reference="sc_cat_item" type="reference"/>
+        <element attributes="encode_utf8=false" label="Configuration Item" max_length="32" name="cmdb_ci" reference="cmdb_ci" type="reference"/>
+        <element attributes="encode_utf8=false" label="Override Category" max_length="32" name="override_category" reference="itfm_budget_override_categories" type="reference"/>
+        <element attributes="encode_utf8=false" label="Contract" max_length="32" name="contract" reference="ast_contract" type="reference"/>
+        <element default="0" hint="Amount" label="Amount" max_length="15" name="promoted_amount_global" type="decimal"/>
+        <element attributes="encode_utf8=false,readonly_clickthrough=true" label="Plan" max_length="32" name="plan" read_only="true" read_only_option="strict_read_only" reference="itfm_plan_core" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" hint="Start Date" label="Start Date" max_length="40" name="start_date" type="glide_date"/>
+        <element attributes="encode_utf8=false" label="IT Shared Service" max_length="32" name="shared_service" reference="itfm_shared_service" type="reference"/>
+        <element dependent="source_table" label="Referencing Record" max_length="32" name="referencing_record" type="document_id"/>
+        <element default="0" hint="Cost in Plan Currency" label="Cost in Plan Currency" max_length="15" name="cost_plan" type="decimal"/>
+        <element attributes="encode_utf8=false" label="Portfolio Task" max_length="32" name="portfolio_task" reference="task" type="reference"/>
+        <element attributes="encode_utf8=false" label="Labor" max_length="32" name="labor" reference="sys_user" type="reference"/>
+        <element default="0" hint="Actuals Amount" label="Actuals" max_length="15" name="actuals_amount" type="decimal"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:getNextObjNumberPadded();" display="true" label="Name" mandatory="true" max_length="128" name="name" type="string"/>
+        <element attributes="encode_utf8=false" label="Vendor" max_length="32" name="vendor" reference="core_company" reference_qual="vendor=true^EQ" type="reference"/>
+        <element choice="3" default="javascript:current.getTableName();" label="Class" max_length="80" name="sys_class_name" type="sys_class_name">
+            <choice/>
+        </element>
+        <index name="index">
+            <element name="account_number"/>
+        </index>
+        <index name="index2">
+            <element name="asset"/>
+        </index>
+        <index name="index3">
+            <element name="business_service"/>
+        </index>
+        <index name="index4">
+            <element name="business_unit"/>
+        </index>
+        <index name="index5">
+            <element name="catalog_item"/>
+        </index>
+        <index name="index6">
+            <element name="cmdb_ci"/>
+        </index>
+        <index name="index7">
+            <element name="contract"/>
+        </index>
+        <index name="index8">
+            <element name="cost_center"/>
+        </index>
+        <index name="index9">
+            <element name="currency"/>
+        </index>
+        <index name="index10">
+            <element name="demand"/>
+        </index>
+        <index name="index11">
+            <element name="department"/>
+        </index>
+        <index name="index12">
+            <element name="external_labor"/>
+        </index>
+        <index name="index13">
+            <element name="labor"/>
+        </index>
+        <index name="index14">
+            <element name="location"/>
+        </index>
+        <index name="index15">
+            <element name="orig_plan_item"/>
+        </index>
+        <index name="index16">
+            <element name="override_category"/>
+        </index>
+        <index name="index17">
+            <element name="plan"/>
+        </index>
+        <index name="index18">
+            <element name="plan_version"/>
+        </index>
+        <index name="index19">
+            <element name="pm_project"/>
+        </index>
+        <index name="index20">
+            <element name="portfolio"/>
+        </index>
+        <index name="index21">
+            <element name="portfolio_task"/>
+        </index>
+        <index name="index22">
+            <element name="product_model"/>
+        </index>
+        <index name="index23">
+            <element name="referencing_record"/>
+        </index>
+        <index name="index24">
+            <element name="related_id"/>
+        </index>
+        <index name="index25">
+            <element name="resource_plan"/>
+        </index>
+        <index name="index26">
+            <element name="shared_service"/>
+        </index>
+        <index name="index27">
+            <element name="sys_class_name"/>
+        </index>
+        <index name="index28">
+            <element name="vendor"/>
+        </index>
+    </element>
+</database>

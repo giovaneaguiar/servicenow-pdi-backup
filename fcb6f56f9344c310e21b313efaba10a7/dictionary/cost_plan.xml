@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" audit="true" db_object_id="321013be934c8710e21b313efaba1090" label="Cost Plan" max_length="40" name="cost_plan" type="collection">
+        <element attributes="encode_utf8=false" label="Start fiscal period" mandatory="true" max_length="32" name="start_fiscal_period" reference="fiscal_period" reference_qual="javascript:'fiscal_type='+new FinancialsForPPM().getBreakdownUnit();" type="reference"/>
+        <element attributes="encode_utf8=false" label="Program" max_length="32" name="program" reference="pm_program" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" display="true" label="Name" mandatory="true" max_length="130" name="name" type="string"/>
+        <element default="1" label="Quantity" max_length="40" name="quantity" type="integer"/>
+        <element default="0" label="Cost in functional currency" max_length="15" name="cost_default_currency" read_only="true" read_only_option="strict_read_only" type="decimal"/>
+        <element default="0" label="Unit cost" max_length="15" name="unit_cost" type="decimal"/>
+        <element attributes="encode_utf8=false" label="Top task" max_length="32" name="top_task" read_only="true" read_only_option="strict_read_only" reference="task" type="reference"/>
+        <element hint="System generated cost plan to account expenses" label="miscellaneous" max_length="40" name="system_default" read_only="true" read_only_option="strict_read_only" type="boolean"/>
+        <element label="Recurring" max_length="40" name="recurring" type="boolean"/>
+        <element attributes="encode_utf8=false" default="javascript:new SNC.FMCurrency().getGlobalCurrencyCode()" label="Functional currency" max_length="32" name="functional_currency" read_only="true" read_only_option="strict_read_only" reference="fx_currency" reference_qual="active=true" type="reference"/>
+        <element attributes="encode_utf8=false" default="javascript:new global.ProjectCurrencyUtil().getDefaultEnteredCurrency()" label="Entered currency" mandatory="true" max_length="32" name="currency" reference="fx_currency" reference_qual="active=true" type="reference"/>
+        <element default="global" hint="Domain to which the plan belongs" label="Domain" max_length="32" name="sys_domain" type="domain_id"/>
+        <element attributes="encode_utf8=false" label="Resource plan" max_length="32" name="resource_plan" reference="resource_plan" reference_cascade_rule="delete" type="reference"/>
+        <element default="0" hint="Total actual cost in default currency" label="Total actual cost" max_length="15" name="actual_cost_default_currency" read_only="true" read_only_option="strict_read_only" type="decimal"/>
+        <element attributes="encode_utf8=false" label="Product model" max_length="32" name="product_model" reference="cmdb_model" type="reference"/>
+        <element default="0" hint="Estimate to completion in default currency" label="Estimate to completion" max_length="15" name="etc_cost_default_currency" read_only="true" read_only_option="strict_read_only" type="decimal"/>
+        <element attributes="encode_utf8=false" label="End fiscal period" mandatory="true" max_length="32" name="end_fiscal_period" reference="fiscal_period" reference_qual="javascript:'fiscal_type='+new FinancialsForPPM().getBreakdownUnit();" type="reference"/>
+        <element attributes="encode_utf8=false" label="Portfolio" max_length="32" name="portfolio" reference="pm_portfolio" type="reference"/>
+        <index name="index">
+            <element name="currency"/>
+        </index>
+        <index name="index2">
+            <element name="end_fiscal_period"/>
+        </index>
+        <index name="index3">
+            <element name="functional_currency"/>
+        </index>
+        <index name="index4">
+            <element name="portfolio"/>
+        </index>
+        <index name="index5">
+            <element name="product_model"/>
+        </index>
+        <index name="index6">
+            <element name="program"/>
+        </index>
+        <index name="index7">
+            <element name="resource_plan"/>
+        </index>
+        <index name="index8">
+            <element name="start_fiscal_period"/>
+        </index>
+        <index name="index9">
+            <element name="sys_domain"/>
+        </index>
+        <index name="index10">
+            <element name="top_task"/>
+        </index>
+    </element>
+</database>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" audit="true" db_object_id="031093be934c8710e21b313efaba104f" extends="sys_import_set_row" label="Cost Plan Import Set" max_length="40" name="imp_cost_plan" type="collection">
+        <element default="0" label="Cost in functional currency" max_length="15" name="u_cost_in_functional_currency" read_only="true" read_only_option="strict_read_only" type="decimal"/>
+        <element default="1" label="Quantity" max_length="40" name="u_quantity" type="integer"/>
+        <element default="0" label="Unit cost" max_length="15" name="u_unit_cost" type="decimal"/>
+        <element label="Recurring" max_length="40" name="u_recurring" type="boolean"/>
+        <element attributes="edge_encryption_enabled=true" display="true" label="Name" mandatory="true" max_length="130" name="u_name" type="string"/>
+        <element attributes="encode_utf8=false" default="javascript:new SNC.FMCurrency().getGlobalCurrencyCode()" label="Functional currency" max_length="32" name="u_functional_currency" read_only="true" read_only_option="strict_read_only" reference="fx_currency" reference_qual="active=true" type="reference"/>
+        <element default="0" label="Total planned Cost" max_length="15" name="u_total_planned_cost" read_only="true" read_only_option="strict_read_only" type="decimal"/>
+        <element attributes="encode_utf8=false" label="Project/Demand" max_length="32" name="u_project_demand" read_only="true" read_only_option="strict_read_only" reference="task" reference_cascade_rule="delete" type="reference"/>
+        <element default="0" hint="Total actual cost in default currency" label="Total actual cost" max_length="15" name="u_total_actual_cost" read_only="true" read_only_option="strict_read_only" type="decimal"/>
+        <element attributes="encode_utf8=false" label="Product model" max_length="32" name="u_product_model" reference="cmdb_model" type="reference"/>
+        <element attributes="encode_utf8=false" default="javascript:new SNC.FMCurrency().getGlobalCurrencyCode()" label="Entered currency" mandatory="true" max_length="32" name="u_entered_currency" reference="fx_currency" reference_qual="active=true" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" default="capex" hint="Type of expense" label="Type of expense" mandatory="true" max_length="40" name="u_type_of_expense" read_only="true" read_only_option="strict_read_only" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Capex" sequence="1" value="capex"/>
+                <element inactive_on_update="false" label="Opex" sequence="2" value="opex"/>
+            </choice>
+        </element>
+        <element attributes="encode_utf8=false" label="End fiscal period" mandatory="true" max_length="32" name="u_end_fiscal_period" reference="fiscal_period" reference_qual="javascript:'fiscal_type='+new FinancialsForPPM().getBreakdownUnit();" type="reference"/>
+        <element attributes="encode_utf8=false" label="Start fiscal period" mandatory="true" max_length="32" name="u_start_fiscal_period" reference="fiscal_period" reference_qual="javascript:'fiscal_type='+new FinancialsForPPM().getBreakdownUnit();" type="reference"/>
+        <element attributes="encode_utf8=false" label="Resource plan" max_length="32" name="u_resource_plan" reference="resource_plan" reference_cascade_rule="delete" type="reference"/>
+        <element default="0" hint="Estimate to completion in default currency" label="Estimate to completion" max_length="15" name="u_estimate_to_completion" read_only="true" read_only_option="strict_read_only" type="decimal"/>
+        <element default="0" hint="Forecast in default currency" label="Estimate at completion" max_length="15" name="u_estimate_at_completion" read_only="true" read_only_option="strict_read_only" type="decimal"/>
+        <element default="global" hint="Domain to which the plan belongs" label="Domain" max_length="32" name="u_sys_domain" type="domain_id"/>
+        <element attributes="encode_utf8=false" label="Portfolio" max_length="32" name="u_portfolio" reference="pm_portfolio" type="reference"/>
+        <element attributes="encode_utf8=false" label="Cost type" mandatory="true" max_length="32" name="u_cost_type" reference="resource_type_definition" type="reference"/>
+        <element attributes="encode_utf8=false" label="Program" max_length="32" name="u_program" reference="pm_program" type="reference"/>
+        <element attributes="encode_utf8=false" label="Top task" max_length="32" name="u_top_task" read_only="true" read_only_option="strict_read_only" reference="task" type="reference"/>
+        <index name="index">
+            <element name="u_cost_type"/>
+        </index>
+        <index name="index2">
+            <element name="u_end_fiscal_period"/>
+        </index>
+        <index name="index3">
+            <element name="u_entered_currency"/>
+        </index>
+        <index name="index4">
+            <element name="u_functional_currency"/>
+        </index>
+        <index name="index5">
+            <element name="u_portfolio"/>
+        </index>
+        <index name="index6">
+            <element name="u_product_model"/>
+        </index>
+        <index name="index7">
+            <element name="u_program"/>
+        </index>
+        <index name="index8">
+            <element name="u_project_demand"/>
+        </index>
+        <index name="index9">
+            <element name="u_resource_plan"/>
+        </index>
+        <index name="index10">
+            <element name="u_start_fiscal_period"/>
+        </index>
+        <index name="index11">
+            <element name="u_sys_domain"/>
+        </index>
+        <index name="index12">
+            <element name="u_top_task"/>
+        </index>
+    </element>
+</database>

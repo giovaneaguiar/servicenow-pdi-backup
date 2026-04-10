@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="73df8b7a934c8710e21b313efaba1011" extends="task" label="Idea" max_length="40" name="im_idea_core" type="collection">
+        <element attributes="encode_utf8=false" label="Software Model" max_length="32" name="software_model" reference="cmdb_software_product_model" reference_qual="javascript:current.model_id.sys_class_name == 'cmdb_application_product_model' ? 'application_model='+current.model_id : ''" type="reference"/>
+        <element label="Marked for delete" max_length="40" name="marked_for_delete" type="boolean"/>
+        <element default="0" hint="Aggregated score" label="Score" max_length="40" name="score" read_only="true" read_only_option="strict_read_only" type="integer"/>
+        <element attributes="encode_utf8=false" label="Model ID" max_length="32" name="model_id" reference="cmdb_model" type="reference"/>
+        <element attributes="html_sanitize=true" label="Idea Description" max_length="8000" name="idea_description" type="html"/>
+        <element default="0" hint="Views Count" label="Views" max_length="40" name="view_count" read_only="true" read_only_option="strict_read_only" type="integer"/>
+        <element attributes="encode_utf8=false" label="Module" max_length="32" name="module" reference="im_module" type="reference"/>
+        <element attributes="encode_utf8=false" hint="Task to which idea is converted to" label="Task" max_length="32" name="task" reference="task" type="reference"/>
+        <element attributes="encode_utf8=false" label="Duplicate" max_length="32" name="duplicate" reference="im_idea_core" reference_qual="javascript:'sys_id!='+current.sys_id+'^sys_class_name='+current.sys_class_name+'^module='+current.module" type="reference"/>
+        <element attributes="encode_utf8=false" default="javascript:gs.getUserID()" label="Submitted by" max_length="32" name="submitter" reference="sys_user" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" label="Recent activity on" max_length="40" name="recent_activity_on" type="glide_date_time"/>
+    </element>
+</database>

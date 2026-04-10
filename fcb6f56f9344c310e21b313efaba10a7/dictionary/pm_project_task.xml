@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" audit="true" db_object_id="7cdf4b3a934c8710e21b313efaba10da" extends="planned_task" label="Project Task" max_length="40" name="pm_project_task" type="collection">
+        <element attributes="encode_utf8=false" label="End Sprint" max_length="32" name="end_sprint" reference="rm_sprint" reference_qual="javascript:GetSprintforTeam()" type="reference"/>
+        <element attributes="encode_utf8=false" label="Team" max_length="32" name="scrum_team" reference="scrum_pp_team" reference_qual="releaseISEMPTY^EQ" type="reference"/>
+        <element attributes="encode_utf8=false" label="Start Sprint" max_length="32" name="start_sprint" reference="rm_sprint" reference_qual="javascript:GetSprintforTeam()" type="reference"/>
+        <element hint="Rollup dates from Story's Sprint to Agile Phase" label="Rollup dates from stories" max_length="40" name="agile_rollup_dates" type="boolean"/>
+        <element attributes="first_field=sub_tree_root.short_description,second_field=sub_tree_root.number" calculation="current.sub_tree_root.short_description + '\u200B' + current.sub_tree_root.number;" label="Project" max_length="300" name="project" type="composite_field" virtual="true"/>
+    </element>
+</database>

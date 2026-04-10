@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="7c10977e934c8710e21b313efaba104e" extends="baseline_core" label="Non-monetary Benefit Plan Breakdown Baseline" max_length="40" name="nm_benefit_plan_breakdown_baseline" type="collection">
+        <element label="Entered benefit" max_length="15" name="estimated_benefit" read_only="true" read_only_option="strict_read_only" type="decimal"/>
+        <element attributes="encode_utf8=false" label="Fiscal period" max_length="32" name="fiscal_period" read_only="true" read_only_option="strict_read_only" reference="fiscal_period" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" default="requirement" label="Breakdown type" max_length="40" name="breakdown_type" read_only="true" read_only_option="strict_read_only" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Requirement" sequence="1" value="requirement"/>
+                <element inactive_on_update="false" label="Task" sequence="2" value="task"/>
+                <element inactive_on_update="false" label="Program" sequence="3" value="program"/>
+            </choice>
+        </element>
+        <element label="Actual benefit" max_length="15" name="actual_benefit" read_only="true" read_only_option="strict_read_only" type="decimal"/>
+        <element attributes="encode_utf8=false,readonly_clickthrough=true" label="Non-monetary Benefit Plan Breakdown Origin" max_length="32" name="nm_benefit_plan_breakdown" read_only="true" read_only_option="strict_read_only" reference="nm_benefit_plan_breakdown" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" choice_field="measure" choice_table="benefit_plan" label="Measure" max_length="40" name="measure" read_only="true" read_only_option="strict_read_only" type="string">
+            <choice/>
+        </element>
+        <index name="index">
+            <element name="fiscal_period"/>
+        </index>
+        <index name="index2">
+            <element name="nm_benefit_plan_breakdown"/>
+        </index>
+    </element>
+</database>

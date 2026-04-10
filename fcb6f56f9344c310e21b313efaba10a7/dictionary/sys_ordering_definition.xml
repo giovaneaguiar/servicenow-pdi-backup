@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true,update_synch=true" audit="true" db_object_id="b890133a938c8710e21b313efaba1005" extends="sys_metadata" label="Ranking Definition" max_length="40" name="sys_ordering_definition" type="collection">
+        <element attributes="base_start=true" hint="The sorted table" label="Record table" mandatory="true" max_length="80" name="record_table" table_reference="true" type="table_name"/>
+        <element attributes="edge_encryption_enabled=true" hint="Identifies the ranking definition" label="Name" mandatory="true" max_length="40" name="name" type="string"/>
+        <element attributes="encode_utf8=false" hint="The context menu item for sorting by ascending rank" label="Context menu item" max_length="32" name="context_menu_asc" read_only="true" read_only_option="instance_configured" reference="sys_ui_context_menu" reference_floats="true" type="reference"/>
+        <element attributes="base_start=true" hint="The relationship table that has a column that references the same record as the context column" label="Relationship table" max_length="80" name="relationship_table" table_reference="true" type="table_name"/>
+        <element attributes="types=order_index" dependent="record_table" hint="The rank index column" label="Index column" max_length="80" name="index_column" read_only="true" read_only_option="instance_configured" type="field_name"/>
+        <element attributes="encode_utf8=false" hint="The rank UI action" label="Rank ui action" max_length="32" name="ui_action" read_only="true" read_only_option="instance_configured" reference="sys_ui_action" reference_floats="true" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" hint="Optional render attributes" label="Attributes" max_length="1000" name="attributes" type="string"/>
+        <element attributes="types=reference" dependent="record_table" hint="The context column" label="Context column" mandatory="true" max_length="80" name="context_column" type="field_name"/>
+        <index name="index">
+            <element name="context_menu_asc"/>
+        </index>
+        <index name="index2">
+            <element name="ui_action"/>
+        </index>
+    </element>
+</database>

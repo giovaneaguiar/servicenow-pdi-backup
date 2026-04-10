@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="78ef8f7a934c8710e21b313efaba1007" label="Resource Event" max_length="40" name="resource_event" type="collection">
+        <element default="global" hint="Domain to which the resource_event belongs" label="Domain" max_length="32" name="sys_domain" type="domain_id"/>
+        <element label="All day" max_length="40" name="all_day" type="boolean"/>
+        <element hint="The starting date for the repeating item that this item overrides" label="Overridden Start Date" max_length="40" name="override_start_date" type="integer_date"/>
+        <element attributes="edge_encryption_enabled=true" label="Notes" max_length="1000" name="notes" type="string"/>
+        <element label="Month" max_length="40" name="month" type="month_of_year"/>
+        <element attributes="repeat_type_field=repeat_type" default="1" label="Repeat every" max_length="40" name="repeat_count" type="repeat_count"/>
+        <element choice="1" label="Repeats" max_length="40" name="repeat_type" type="repeat_type">
+            <choice>
+                <element inactive_on_update="false" label="Monthly" sequence="6" value="monthly"/>
+                <element inactive_on_update="false" label="Does not repeat" value="NULL_OVERRIDE"/>
+                <element inactive_on_update="false" label="Daily" sequence="0" value="daily"/>
+                <element inactive_on_update="false" label="Weekly" sequence="5" value="weekly"/>
+            </choice>
+        </element>
+        <element attributes="time_zone_field=schedule.time_zone" label="End date time" max_length="40" name="end_date_time" type="schedule_date_time"/>
+        <element attributes="encode_utf8=false" hint="The repeating item that this item overrides, making this item a single occurrence" label="Overridden Item" max_length="32" name="parent" reference="resource_event" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" label="Name" max_length="80" name="name" type="string"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" default="doy" label="Yearly type" max_length="40" name="yearly_type" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Day of the year" value="doy"/>
+                <element inactive_on_update="false" label="Floating" value="float"/>
+            </choice>
+        </element>
+        <element attributes="encode_utf8=false" label="Schedule" max_length="32" name="schedule" reference="cmn_schedule" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" default="dom" label="Monthly type" max_length="40" name="monthly_type" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Day of the month" value="dom"/>
+                <element inactive_on_update="false" label="Day of the week" value="nth"/>
+            </choice>
+        </element>
+        <element label="Repeat until" max_length="40" name="repeat_until" type="integer_date"/>
+        <element attributes="encode_utf8=false" label="Task" max_length="32" name="task" reference="task" type="reference"/>
+        <element attributes="time_zone_field=schedule.time_zone" label="Start date time" max_length="40" name="start_date_time" type="schedule_date_time"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" default="1" label="Float day" max_length="40" name="float_day" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Sunday" sequence="1" value="1"/>
+                <element inactive_on_update="false" label="Thursday" sequence="5" value="5"/>
+                <element inactive_on_update="false" label="Monday" sequence="2" value="2"/>
+                <element inactive_on_update="false" label="Friday" sequence="6" value="6"/>
+                <element inactive_on_update="false" label="Tuesday" sequence="3" value="3"/>
+                <element inactive_on_update="false" label="Saturday" sequence="7" value="7"/>
+                <element inactive_on_update="false" label="Wednesday" sequence="4" value="4"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" choice="3" default="task" label="Type" max_length="40" name="type" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Time off" sequence="1" value="time_off"/>
+                <element inactive_on_update="false" label="Task" sequence="5" value="task"/>
+                <element inactive_on_update="false" label="Appointment" sequence="2" value="appointment"/>
+                <element inactive_on_update="false" label="Meeting" sequence="3" value="meeting"/>
+                <element inactive_on_update="false" label="Phone call" sequence="4" value="call"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" choice="3" default="1" label="Float week" max_length="40" name="float_week" type="string">
+            <choice>
+                <element inactive_on_update="false" label="3rd" value="3"/>
+                <element inactive_on_update="false" label="4th" value="4"/>
+                <element inactive_on_update="false" label="Last" value="last"/>
+                <element inactive_on_update="false" label="1st" value="1"/>
+                <element inactive_on_update="false" label="2nd" value="2"/>
+            </choice>
+        </element>
+        <element default="1" label="Repeat on" max_length="40" name="days_of_week" type="days_of_week"/>
+        <element label="Migrated" max_length="40" name="migrated" type="boolean"/>
+        <element attributes="encode_utf8=false" label="User" max_length="32" name="user" reference="sys_user" type="reference"/>
+        <index name="index">
+            <element name="parent"/>
+        </index>
+        <index name="index2">
+            <element name="schedule"/>
+        </index>
+        <index name="index3">
+            <element name="sys_domain"/>
+        </index>
+        <index name="index4">
+            <element name="task"/>
+        </index>
+        <index name="index5">
+            <element name="user"/>
+        </index>
+    </element>
+</database>

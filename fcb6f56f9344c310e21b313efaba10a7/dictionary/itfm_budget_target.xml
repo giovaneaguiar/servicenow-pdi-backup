@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="7eff4bfa934c8710e21b313efaba106d" label="Budget Targets" max_length="40" name="itfm_budget_target" type="collection">
+        <element default="0" hint="Operating Expense Target" label="Operating Target" max_length="15" name="amount" type="decimal"/>
+        <element attributes="encode_utf8=false" label="Fiscal period" mandatory="true" max_length="32" name="fiscal_period" reference="fiscal_period" reference_qual="javascript:new ITFM_Budgeting().budgetTargetFiscalPeriodCondition();" type="reference"/>
+        <element attributes="encode_utf8=false" default="javascript:new SNC.FMCurrency().getGlobalCurrencyCode()" label="Currency" max_length="32" name="currency" read_only="true" read_only_option="strict_read_only" reference="fx_currency" reference_qual="active=true" type="reference"/>
+        <element default="0" display="true" hint="Target" label="Target" max_length="15" name="total_amount" read_only="true" read_only_option="strict_read_only" type="decimal"/>
+        <element attributes="encode_utf8=false" label="Budget Key" mandatory="true" max_length="32" name="plan_key" reference="itfm_plan_key" type="reference"/>
+        <element default="0" hint="Capital Expense Target" label="Capital Target" max_length="15" name="capex_amount" type="decimal"/>
+        <index name="index">
+            <element name="currency"/>
+        </index>
+        <index name="index2">
+            <element name="fiscal_period"/>
+        </index>
+        <index name="index3">
+            <element name="plan_key"/>
+        </index>
+    </element>
+</database>

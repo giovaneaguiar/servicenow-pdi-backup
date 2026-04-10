@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="7f00537e934c8710e21b313efaba1038" label="Monetary Benefit Plan Breakdown" max_length="40" name="benefit_plan_breakdown" type="collection">
+        <element default="0" label="Actual benefit" max_length="15" name="actual_benefit" type="decimal"/>
+        <element attributes="encode_utf8=false" label="Reference rate" max_length="32" name="reference_rate" read_only="true" read_only_option="strict_read_only" reference="itfm_fx_rate" type="reference"/>
+        <element calculation="(function calculatedFieldValue(current) { return current.base_estimated_benefit - current.actual_benefit; })(current);" default="0" label="Variance" max_length="15" name="variance" read_only="true" read_only_option="strict_read_only" type="decimal" virtual="true"/>
+        <element default="0" label="Benefit in functional currency" max_length="15" name="base_estimated_benefit" read_only="true" read_only_option="strict_read_only" type="decimal"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" default="requirement" label="Breakdown type" mandatory="true" max_length="40" name="breakdown_type" read_only="true" read_only_option="strict_read_only" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Requirement" sequence="1" value="requirement"/>
+                <element inactive_on_update="false" label="Task" sequence="2" value="task"/>
+                <element inactive_on_update="false" label="Program" sequence="3" value="program"/>
+            </choice>
+        </element>
+        <element attributes="encode_utf8=false" label="Portfolio" max_length="32" name="portfolio" read_only="true" read_only_option="client_script_modifiable" reference="pm_portfolio" type="reference"/>
+        <element attributes="encode_utf8=false" label="Fiscal period" mandatory="true" max_length="32" name="fiscal_period" reference="fiscal_period" reference_qual="javascript:'fiscal_type='+new FinancialsForPPM().getBreakdownUnit();" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" label="Exchange rate date" max_length="40" name="exchange_rate_date" read_only="true" read_only_option="strict_read_only" type="glide_date"/>
+        <element attributes="encode_utf8=false" label="Benefit plan" max_length="32" name="benefit_plan" read_only="true" read_only_option="strict_read_only" reference="benefit_plan" reference_cascade_rule="delete" type="reference"/>
+        <element label="Exchange rate" max_length="40" name="exchange_rate" read_only="true" read_only_option="strict_read_only" type="float"/>
+        <element default="0" label="Entered benefit" max_length="15" name="estimated_benefit" type="decimal"/>
+        <element attributes="encode_utf8=false" label="Program" max_length="32" name="program" read_only="true" read_only_option="strict_read_only" reference="pm_program" type="reference"/>
+        <element attributes="encode_utf8=false" label="Task" max_length="32" name="task" read_only="true" read_only_option="client_script_modifiable" reference="task" reference_cascade_rule="delete" type="reference"/>
+        <element attributes="encode_utf8=false" label="Entered currency" max_length="32" name="entered_currency" read_only="true" read_only_option="client_script_modifiable" reference="fx_currency" reference_qual="active=true" type="reference"/>
+        <element default="global" hint="Domain to which the breakdown belongs" label="Domain" max_length="32" name="sys_domain" type="domain_id"/>
+        <index name="index">
+            <element name="benefit_plan"/>
+        </index>
+        <index name="index2">
+            <element name="entered_currency"/>
+        </index>
+        <index name="index3">
+            <element name="fiscal_period"/>
+        </index>
+        <index name="index4">
+            <element name="portfolio"/>
+        </index>
+        <index name="index5">
+            <element name="program"/>
+        </index>
+        <index name="index6">
+            <element name="reference_rate"/>
+        </index>
+        <index name="index7">
+            <element name="sys_domain"/>
+        </index>
+        <index name="index8">
+            <element name="task"/>
+        </index>
+    </element>
+</database>

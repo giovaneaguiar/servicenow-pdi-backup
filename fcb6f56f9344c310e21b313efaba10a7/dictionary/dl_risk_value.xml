@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true,update_synch=true" audit="true" db_object_id="5bdfc77a934c8710e21b313efaba10d9" extends="dl_matcher" label="Risk Value Lookup" max_length="40" name="dl_risk_value" type="collection">
+        <element attributes="edge_encryption_enabled=true" choice="1" choice_field="impact" choice_table="risk" label="Impact" max_length="40" name="impact" type="string">
+            <choice/>
+        </element>
+        <element attributes="edge_encryption_enabled=true" choice="1" choice_field="risk_value" choice_table="risk" label="Risk Value" max_length="40" name="risk_value" type="string">
+            <choice/>
+        </element>
+        <element label="Risk Rank Color" max_length="40" name="risk_rank_color" type="color"/>
+        <element label="Probability Number" max_length="40" name="probability_number" type="integer"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" choice_field="probability" choice_table="risk" label="Probability" max_length="40" name="probability" type="string">
+            <choice/>
+        </element>
+    </element>
+</database>

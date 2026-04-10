@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_widget">
+    <sp_widget action="INSERT_OR_UPDATE">
+        <category>custom</category>
+        <client_script><![CDATA[api.contoller=function($scope) {
+  var c = this;
+
+  c.getStatusClass = function(status) {
+    if (!status) return '';
+    var status_clean = status.toLowerCase().replace(/ /g, '_'); // ex: "Pendente Aprovação" -> "pendente_aprovacao"
+    
+    if (status_clean.includes('aprovado')) {
+      return 'status-aprovado';
+    }
+    if (status_clean.includes('pendente')) {
+      return 'status-pendente';
+    }
+     if (status_clean.includes('rejeitado') || status_clean.includes('cancelado')) {
+      return 'status-rejeitado';
+    }
+    return ''; 
+  };
+}]]></client_script>
+        <controller_as>c</controller_as>
+        <css>.widget-minhas-solicitacoes .panel-title {
+  font-size: 1.8em;
+  color: #3f51b5;
+  font-weight: 600;
+  margin-top: 16px;
+  margin-bottom: 16px;
+
+}
+
+.widget-minhas-solicitacoes .panel-heading {
+  border-bottom: 2px solid #f0f0f0;
+  display: flex;
+  justify-content: center;
+}
+
+.widget-minhas-solicitacoes .no-requests {
+  padding: 20px 0;
+  font-size: 1.1em;
+}
+
+.widget-minhas-solicitacoes .list-group {
+  padding: 0;
+}
+
+.widget-minhas-solicitacoes .list-group-item {
+  padding: 0;
+  border: 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+.widget-minhas-solicitacoes .list-group-item:last-child {
+  border-bottom: 0;
+}
+
+.widget-minhas-solicitacoes .request-item {
+  display: block;
+  padding: 15px;
+  color: #333;
+  text-decoration: none;
+  position: relative;
+  transition: background-color 0.2s;
+  border-bottom: 1.5px solid #e6e8ea;
+}
+
+.widget-minhas-solicitacoes .request-item:hover {
+  background-color: #f9f9f9;
+  text-decoration: none;
+}
+
+.widget-minhas-solicitacoes .request-number {
+  font-weight: bold;
+  font-size: 1.1em;
+}
+
+.widget-minhas-solicitacoes .request-title {
+  font-size: 0.95em;
+  color: #777;
+}
+
+.widget-minhas-solicitacoes .status-badge {
+  float: right;
+  display: inline-block;
+  padding: 4px 10px;
+  font-size: 11px;
+  font-weight: bold;
+  color: #fff;
+  background-color: #777; 
+  border-radius: 15px;
+  margin-top: 5px;
+  text-transform: uppercase;
+}
+
+
+.widget-minhas-solicitacoes .status-aprovado {
+  background-color: #5cb85c; 
+}
+.widget-minhas-solicitacoes .status-pendente {
+  background-color: #f0ad4e; 
+}
+.widget-minhas-solicitacoes .status-rejeitado {
+  background-color: #d9534f; 
+}
+
+.widget-minhas-solicitacoes .panel-footer {
+  font-size: 0.9em;
+  background-color: #fdfdfd;
+}</css>
+        <data_table>sp_instance</data_table>
+        <demo_data/>
+        <description/>
+        <docs/>
+        <field_list/>
+        <has_preview>false</has_preview>
+        <id>ic_minhas_solicitacoes</id>
+        <internal>false</internal>
+        <link><![CDATA[function link(scope, element, attrs, controller) {
+  
+}]]></link>
+        <name>IC - Minhas Solicitações</name>
+        <option_schema/>
+        <public>false</public>
+        <roles/>
+        <script><![CDATA[(function() {
+    data.requests = [];
+    data.detailPageId = 'ic_request_view';
+
+    var grProjects = new GlideRecordSecure('u_projeto_ic');
+    
+   
+    grProjects.addQuery('u_orientador', gs.getUserID()); 
+    
+    grProjects.orderByDesc('sys_created_on');
+    grProjects.setLimit(10);
+    grProjects.query();
+
+    while (grProjects.next()) {
+        var item = {};
+        item.sys_id = grProjects.getUniqueValue();
+        item.number = grProjects.getDisplayValue('u_number');
+        item.title = grProjects.getDisplayValue('u_titulo_projeto');
+        item.status = grProjects.getDisplayValue('u_status');
+        data.requests.push(item);
+    }
+})();]]></script>
+        <servicenow>false</servicenow>
+        <sys_class_name>sp_widget</sys_class_name>
+        <sys_created_by>giovane.aguiar</sys_created_by>
+        <sys_created_on>2025-11-09 02:04:20</sys_created_on>
+        <sys_id>b9ee535693493a10e21b313efaba1043</sys_id>
+        <sys_mod_count>15</sys_mod_count>
+        <sys_name>IC - Minhas Solicitações</sys_name>
+        <sys_package display_value="Global" source="global">global</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Backup Global">fcb6f56f9344c310e21b313efaba10a7</sys_scope>
+        <sys_update_name>sp_widget_b9ee535693493a10e21b313efaba1043</sys_update_name>
+        <sys_updated_by>giovane.aguiar</sys_updated_by>
+        <sys_updated_on>2026-03-30 20:03:57</sys_updated_on>
+        <template><![CDATA[<div class="panel panel-default widget-minhas-solicitacoes">
+  <div class="panel-heading">
+    <h3 class="panel-title section-title">Minhas Solicitações de IC</h3>
+  </div>
+  <div class="panel-body">
+    <div ng-if="data.requests.length === 0" class="text-center text-muted no-requests">
+      <p>Você ainda não possui solicitações de projeto.</p>
+    </div>
+    
+    <ul class="list-group" ng-if="data.requests.length > 0">
+      <li class="list-group-item" ng-repeat="item in data.requests">
+        <a ng-href="?id={{data.detailPageId}}&table=u_projeto_ic&sys_id={{item.sys_id}}" class="request-item">
+          <span class="status-badge" ng-class="c.getStatusClass(item.status)">{{item.status}}</span>
+          <div class="request-number">{{item.number}}</div>
+          <div class="request-title">{{item.title}}</div>
+        </a>
+      </li>
+    </ul>
+  </div>
+</div>]]></template>
+    </sp_widget>
+    <sys_es_latest_script action="INSERT_OR_UPDATE">
+        <id>b9ee535693493a10e21b313efaba1043</id>
+        <sys_created_by>giovane.aguiar</sys_created_by>
+        <sys_created_on>2025-11-09 02:04:19</sys_created_on>
+        <sys_id>98fe175693493a10e21b313efaba103c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>giovane.aguiar</sys_updated_by>
+        <sys_updated_on>2025-11-09 02:04:19</sys_updated_on>
+        <table>sp_widget</table>
+        <use_es_latest>true</use_es_latest>
+    </sys_es_latest_script>
+</record_update>

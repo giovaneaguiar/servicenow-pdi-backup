@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="a5ff83fa934c8710e21b313efaba10b4" label="Plan Yearly Details" max_length="40" name="itfm_plan_year_details" type="collection">
+        <element attributes="encode_utf8=false" hint="Planner" label="Planner" mandatory="true" max_length="32" name="planner" reference="itfm_planner" type="reference"/>
+        <element default="0" hint="Last Budgeted Amount" label="Last Budgeted Amount" max_length="15" name="budget_amount" read_only="true" read_only_option="strict_read_only" type="decimal"/>
+        <element default="0" hint="Budget Amount Global Currency" label="Budget" max_length="15" name="budget_amount_global" read_only="true" read_only_option="strict_read_only" type="decimal"/>
+        <element default="0" hint="Actuals Amount" label="Actuals Capex Amount" max_length="15" name="actuals_capex_amount" read_only="true" read_only_option="strict_read_only" type="decimal"/>
+        <element attributes="encode_utf8=false" hint="Forecast Version" label="Forecast Version" max_length="32" name="forecast_version" read_only="true" read_only_option="strict_read_only" reference="itfm_plan_versions" type="reference"/>
+        <element default="0" hint="Capital Plan Amount" label="Capital Plan Amount" max_length="15" name="capex_plan_amount" read_only="true" read_only_option="strict_read_only" type="decimal"/>
+        <element attributes="encode_utf8=false" label="Plan" mandatory="true" max_length="32" name="plan" reference="itfm_plan_core" type="reference"/>
+        <element default="0" hint="Last Forecast" label="Last Forecast" max_length="15" name="forecast_amount" read_only="true" read_only_option="strict_read_only" type="decimal"/>
+        <element default="0" hint="Operating Plan Amount" label="Operating Plan Amount" max_length="15" name="opex_plan_amount" read_only="true" read_only_option="strict_read_only" type="decimal"/>
+        <element attributes="no_sort=true,slushbucket_ref_no_expand=true" hint="List of Associated Tasks" label="Associated Tasks" max_length="1024" name="budget_task_list" reference="itfm_budget_task" type="glide_list"/>
+        <element attributes="encode_utf8=false" label="Last Open Budget Task" max_length="32" name="budget_task" reference="itfm_budget_task" type="reference"/>
+        <element default="0" hint="Actuals Amount" label="Actuals Opex Amount" max_length="15" name="actuals_opex_amount" read_only="true" read_only_option="strict_read_only" type="decimal"/>
+        <element attributes="edge_encryption_enabled=true" hint="Last Budgeted Date" label="Last Budgeted" max_length="40" name="last_budgeted_date" read_only="true" read_only_option="strict_read_only" type="glide_date_time"/>
+        <element default="0" hint="Plan Amount" label="Plan Amount" max_length="15" name="plan_amount" read_only="true" read_only_option="strict_read_only" type="decimal"/>
+        <element attributes="encode_utf8=false" hint="Last Promoted By" label="Last Promoted By" max_length="32" name="last_promoted_by" read_only="true" read_only_option="strict_read_only" reference="sys_user" type="reference"/>
+        <element attributes="encode_utf8=false" hint="Budget Target" label="Budget Target" max_length="32" name="target" reference="itfm_budget_target" type="reference"/>
+        <element attributes="encode_utf8=false" label="Period" mandatory="true" max_length="32" name="fiscal_period" reference="fiscal_period" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" hint="Last Forecast Date" label="Last Forecast Date" max_length="40" name="last_forecast_date" read_only="true" read_only_option="strict_read_only" type="glide_date_time"/>
+        <element default="0" hint="Actuals Amount" label="Actuals Amount" max_length="15" name="actuals_amount" read_only="true" read_only_option="strict_read_only" type="decimal"/>
+        <element attributes="encode_utf8=false" hint="Budget Version" label="Budget Version" max_length="32" name="budgeted_version" read_only="true" read_only_option="strict_read_only" reference="itfm_plan_versions" type="reference"/>
+        <element default="0" hint="Plan Amount Global Currency" label="Planned" max_length="15" name="plan_amount_global" read_only="true" read_only_option="strict_read_only" type="decimal"/>
+        <element attributes="encode_utf8=false" hint="Last Promoted Plan Version" label="Last Promoted Plan Version" max_length="32" name="last_promoted_version" read_only="true" read_only_option="strict_read_only" reference="itfm_plan_versions" type="reference"/>
+        <index name="index">
+            <element name="budget_task"/>
+        </index>
+        <index name="index2">
+            <element name="budgeted_version"/>
+        </index>
+        <index name="index3">
+            <element name="fiscal_period"/>
+        </index>
+        <index name="index4">
+            <element name="forecast_version"/>
+        </index>
+        <index name="index5">
+            <element name="last_promoted_by"/>
+        </index>
+        <index name="index6">
+            <element name="last_promoted_version"/>
+        </index>
+        <index name="index7">
+            <element name="plan"/>
+        </index>
+        <index name="index8">
+            <element name="planner"/>
+        </index>
+        <index name="index9">
+            <element name="target"/>
+        </index>
+    </element>
+</database>

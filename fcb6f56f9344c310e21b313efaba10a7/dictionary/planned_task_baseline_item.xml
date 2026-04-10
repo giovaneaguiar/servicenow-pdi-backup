@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="b8bfcbb6934c8710e21b313efaba10d9" label="Schedule Baseline" max_length="40" name="planned_task_baseline_item" type="collection">
+        <element attributes="edge_encryption_enabled=true" hint="snapshot of planned end date value when baseline was created" label="End" max_length="40" name="end" read_only="true" read_only_option="client_script_modifiable" type="glide_date_time"/>
+        <element attributes="edge_encryption_enabled=true" hint="snapshot of planned start date value when baseline was created" label="Start" max_length="40" name="start" read_only="true" read_only_option="client_script_modifiable" type="glide_date_time"/>
+        <element attributes="encode_utf8=false" hint="task reference" label="Task" max_length="32" name="task" read_only="true" read_only_option="client_script_modifiable" reference="planned_task" reference_cascade_rule="delete" type="reference"/>
+        <element default="global" hint="Domain to which the baseline item belongs" label="Domain" max_length="32" name="sys_domain" type="domain_id"/>
+        <element attributes="encode_utf8=false" hint="baseline collection" label="Baseline" max_length="32" name="baseline" read_only="true" read_only_option="client_script_modifiable" reference="planned_task_baseline" reference_cascade_rule="delete" type="reference"/>
+        <index name="index">
+            <element name="baseline"/>
+        </index>
+        <index name="index2">
+            <element name="sys_domain"/>
+        </index>
+        <index name="index3">
+            <element name="task"/>
+        </index>
+    </element>
+</database>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="d71017be934c8710e21b313efaba1003" extends="baseline_core" label="Monetary Benefit Plan Breakdown Baseline" max_length="40" name="benefit_plan_breakdown_baseline" type="collection">
+        <element default="0" label="Entered benefit" max_length="15" name="estimated_benefit" read_only="true" read_only_option="strict_read_only" type="decimal"/>
+        <element hint="Exchange rate for Entered Currency and Functional Currency" label="Exchange Rate" max_length="15" name="exchange_rate" read_only="true" read_only_option="strict_read_only" type="decimal"/>
+        <element attributes="encode_utf8=false,readonly_clickthrough=true" label="Fiscal period" max_length="32" name="fiscal_period" read_only="true" read_only_option="strict_read_only" reference="fiscal_period" type="reference"/>
+        <element default="0" label="Actual benefit" max_length="15" name="actual_benefit" read_only="true" read_only_option="strict_read_only" type="decimal"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" default="requirement" label="Breakdown type" max_length="40" name="breakdown_type" read_only="true" read_only_option="strict_read_only" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Task" sequence="2" value="task"/>
+                <element inactive_on_update="false" label="Program" sequence="3" value="program"/>
+                <element inactive_on_update="false" label="Requirement" sequence="1" value="requirement"/>
+            </choice>
+        </element>
+        <element default="0" label="Benefit in functional currency" max_length="15" name="base_estimated_benefit" read_only="true" read_only_option="strict_read_only" type="decimal"/>
+        <element attributes="encode_utf8=false" label="Entered currency" max_length="32" name="entered_currency" read_only="true" read_only_option="strict_read_only" reference="fx_currency" reference_qual="active=true" type="reference"/>
+        <element attributes="encode_utf8=false,readonly_clickthrough=true" label="Benefit Plan Breakdown Origin" max_length="32" name="benefit_plan_breakdown" read_only="true" read_only_option="strict_read_only" reference="benefit_plan_breakdown" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" label="Exchange Rate Date" max_length="40" name="exchange_rate_date" read_only="true" read_only_option="strict_read_only" type="glide_date"/>
+        <element attributes="encode_utf8=false,readonly_clickthrough=true" label="Financial Baseline" max_length="32" name="planned_task_baseline" read_only="true" read_only_option="strict_read_only" reference="planned_task_baseline" reference_cascade_rule="delete" type="reference"/>
+        <index name="index">
+            <element name="benefit_plan_breakdown"/>
+        </index>
+        <index name="index2">
+            <element name="entered_currency"/>
+        </index>
+        <index name="index3">
+            <element name="fiscal_period"/>
+        </index>
+        <index name="index4">
+            <element name="planned_task_baseline"/>
+        </index>
+    </element>
+</database>

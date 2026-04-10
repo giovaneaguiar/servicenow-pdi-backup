@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="5fbfc7f6934c8710e21b313efaba10eb" extends="fm_rate_card" label="Rate Card" max_length="40" name="fm_recurring_rate_card" type="collection">
+        <element attributes="edge_encryption_enabled=true" hint="for recurring costs, when should we stop processing" label="End date" max_length="40" name="end_date" type="glide_date"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Value" max_length="40" name="distribution_value" type="string">
+            <choice/>
+        </element>
+        <element attributes="edge_encryption_enabled=true" default="javascript:if(!(typeof parent == 'undefined')){parent.starts};else{gs.now();}" hint="date the cost was incurred or when recurring costs start" label="Start date" mandatory="true" max_length="40" name="start_date" type="glide_date"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Distribute cost" max_length="40" name="distribute_cost" type="string">
+            <choice/>
+        </element>
+        <element attributes="edge_encryption_enabled=true" choice="3" default="monthly" hint="how often does this cost repeat" label="Interval" max_length="40" name="interval" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Annually" sequence="7" value="yearly"/>
+                <element inactive_on_update="false" label="Every 2 Weeks" sequence="2" value="weekly2"/>
+                <element inactive_on_update="false" label="Semi-Annually" sequence="6" value="semiannual"/>
+                <element inactive_on_update="false" label="Monthly" sequence="3" value="monthly"/>
+                <element inactive_on_update="false" label="Weekly" sequence="1" value="weekly"/>
+                <element inactive_on_update="false" label="Daily" sequence="0" value="daily"/>
+                <element inactive_on_update="false" label="Every 2 Months" sequence="4" value="monthly2"/>
+                <element inactive_on_update="false" label="Quarterly" sequence="5" value="quarterly"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" default="javascript:if(!(typeof parent == 'undefined')){parent.starts};else{gs.now();}" hint="when is this recurring cost due to be processed next, calculated by processing job" label="Next process" max_length="40" name="next_process" type="glide_date"/>
+        <element default="true" hint="is this a recurring cost" label="Recurring" max_length="40" name="recurring" type="boolean"/>
+    </element>
+</database>

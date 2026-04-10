@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="85ffcfba934c8710e21b313efaba10a3" label="Project Time Card Exception" max_length="40" name="project_timecard_exception" type="collection">
+        <element attributes="edge_encryption_enabled=true" label="Week starts on" max_length="40" name="week_starts_on" type="glide_date"/>
+        <element default="global" hint="Domain to which the project timecard exception belongs" label="Domain" max_length="32" name="sys_domain" type="domain_id"/>
+        <element attributes="encode_utf8=false" label="Project" max_length="32" name="project" reference="pm_project" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" label="State" max_length="40" name="state" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Rejected" sequence="4" value="Rejected"/>
+                <element inactive_on_update="false" label="Pending" sequence="1" value="Pending"/>
+                <element inactive_on_update="false" label="Processed" sequence="5" value="Processed"/>
+                <element inactive_on_update="false" label="Submitted" sequence="2" value="Submitted"/>
+                <element inactive_on_update="false" label="Not Submitted" sequence="6" value="Not_Submitted"/>
+                <element inactive_on_update="false" label="Approved" sequence="3" value="Approved"/>
+            </choice>
+        </element>
+        <element attributes="encode_utf8=false" label="User" max_length="32" name="user" reference="sys_user" type="reference"/>
+        <index name="index">
+            <element name="project"/>
+        </index>
+        <index name="index2">
+            <element name="sys_domain"/>
+        </index>
+        <index name="index3">
+            <element name="user"/>
+        </index>
+    </element>
+</database>

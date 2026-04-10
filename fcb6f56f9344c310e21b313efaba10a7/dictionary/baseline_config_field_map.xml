@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true,update_synch=true" db_object_id="81101b7e934c8710e21b313efaba1069" extends="sys_metadata" label="Baseline Configuration Field Map" max_length="40" name="baseline_config_field_map" type="collection">
+        <element attributes="encode_utf8=false" label="Baseline Config" max_length="32" name="baseline_config" reference="baseline_config" type="reference"/>
+        <element attributes="allow_references=false" dependent="baseline_config.baseline_table" label="Baseline Column" max_length="80" name="baseline_column" type="field_name"/>
+        <element attributes="allow_references=true" dependent="baseline_config.source_table" label="Source Column" max_length="80" name="source_column" type="field_name"/>
+        <element hint="This defines order of columns on baseline grid." label="Order" max_length="40" name="order" type="integer"/>
+        <index name="index">
+            <element name="baseline_config"/>
+        </index>
+    </element>
+</database>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true,update_synch=true" db_object_id="c4df873a934c8710e21b313efaba1074" extends="roadmap_page" label="Personalize Timeline" max_length="40" name="roadmap_user_page" type="collection">
+        <element attributes="encode_utf8=false" hint="User the personalization belongs to" label="User" max_length="32" name="user" reference="sys_user" type="reference"/>
+        <element attributes="encode_utf8=false" hint="The ID of the Personalized Timeline" label="Roadmap" max_length="32" name="roadmap" reference="roadmap_page" type="reference"/>
+        <index name="index">
+            <element name="roadmap"/>
+        </index>
+        <index name="index2">
+            <element name="user"/>
+        </index>
+    </element>
+</database>

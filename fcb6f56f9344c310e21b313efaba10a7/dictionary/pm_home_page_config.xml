@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true,update_synch=true" db_object_id="ff00137e934c8710e21b313efaba10aa" extends="sys_metadata" label="PM Home Page Configuration" max_length="40" name="pm_home_page_config" type="collection">
+        <element attributes="base_start=true" display="true" label="Table" mandatory="true" max_length="80" name="table" type="table_name"/>
+        <element dependent="table" label="Column-1" mandatory="true" max_length="80" name="column_1" type="field_name"/>
+        <element attributes="edge_encryption_enabled=true" hint="view to be displayed on details tab in PM Landing page" label="View name" max_length="40" name="view" type="string"/>
+        <element dependent="table" label="Column-3" mandatory="true" max_length="80" name="column_3" type="field_name"/>
+        <element dependent="table" label="Column-2" mandatory="true" max_length="80" name="column_2" type="field_name"/>
+    </element>
+</database>

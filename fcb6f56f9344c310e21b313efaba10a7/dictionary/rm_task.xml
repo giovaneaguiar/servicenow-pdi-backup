@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true,ignore_delete_children=true" audit="true" db_object_id="e380dbf6938c8710e21b313efaba10a4" extends="planned_task" label="Release Task" max_length="40" name="rm_task" type="collection">
+        <element attributes="edge_encryption_enabled=true" choice="1" hint="Describes the type of scrum task" label="Type" max_length="40" name="type" type="string">
+            <choice/>
+        </element>
+        <element attributes="encode_utf8=false" hint="A reference to the associated feature" label="Parent feature" max_length="32" name="parent_feature" reference="rm_feature" type="reference"/>
+    </element>
+</database>

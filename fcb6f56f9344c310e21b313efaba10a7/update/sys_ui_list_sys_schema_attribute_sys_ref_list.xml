@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_list parent="" relationship="" sys_domain="global" table="sys_schema_attribute" version="2" view="sys_ref_list">
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>label</element>
+            <list_id display_value="sys_schema_attribute" element="NULL" name="sys_schema_attribute" parent="NULL" relationship="NULL" sys_domain="global" view="5e5f8260c811221055906c7518aa2d68">1f03fb4f93040310e21b313efaba10c3</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>0</position>
+            <sum>false</sum>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2026-04-09 14:35:58</sys_created_on>
+            <sys_id>1303fb4f93040310e21b313efaba10c5</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2026-04-09 14:35:58</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element/>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <name>sys_schema_attribute</name>
+            <parent/>
+            <position/>
+            <relationship/>
+            <sum>false</sum>
+            <sys_class_name>sys_ui_list</sys_class_name>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2026-04-09 14:35:58</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>1f03fb4f93040310e21b313efaba10c3</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>sys_schema_attribute</sys_name>
+            <sys_package display_value="System (apps/system2)" source="apps/system2">723fc220c811221055906c7518aa2dc5</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Backup Global">fcb6f56f9344c310e21b313efaba10a7</sys_scope>
+            <sys_update_name>sys_ui_list_sys_schema_attribute_sys_ref_list</sys_update_name>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2026-04-09 14:35:58</sys_updated_on>
+            <sys_user/>
+            <view display_value="Reference List" name="sys_ref_list">5e5f8260c811221055906c7518aa2d68</view>
+            <view_name/>
+        </sys_ui_list>
+    </sys_ui_list>
+    <sys_claim action="INSERT_OR_UPDATE">
+        <claim_owner_scope display_value="Backup Global">fcb6f56f9344c310e21b313efaba10a7</claim_owner_scope>
+        <claim_timestamp>19d78f9b6000000001</claim_timestamp>
+        <metadata_update_name>sys_ui_list_sys_schema_attribute_sys_ref_list</metadata_update_name>
+        <previous_claim_app_version>1.0.0</previous_claim_app_version>
+        <previous_claim_name>Backup Global</previous_claim_name>
+        <previous_claim_scope>fcb6f56f9344c310e21b313efaba10a7</previous_claim_scope>
+        <sys_created_by>giovane.aguiar</sys_created_by>
+        <sys_created_on>2026-04-10 19:58:44</sys_created_on>
+        <sys_id>05868e2f9308c310e21b313efaba10c9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>giovane.aguiar</sys_updated_by>
+        <sys_updated_on>2026-04-10 19:58:44</sys_updated_on>
+    </sys_claim>
+</record_update>

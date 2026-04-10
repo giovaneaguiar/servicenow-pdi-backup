@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_choice action="INSERT_OR_UPDATE" field="time_constraint" table="planned_task" version="3">
+        <sys_choice_set action="INSERT_OR_UPDATE">
+            <element>time_constraint</element>
+            <name>planned_task</name>
+            <sys_class_name>sys_choice_set</sys_class_name>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2026-04-08 17:31:06</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>time_constraint</sys_name>
+            <sys_package display_value="Planned Task" source="com.snc.planned_task">c4bf4bb6934c8710e21b313efaba103c</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Backup Global">fcb6f56f9344c310e21b313efaba10a7</sys_scope>
+            <sys_update_name>sys_choice_planned_task_time_constraint</sys_update_name>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2026-04-08 17:31:06</sys_updated_on>
+        </sys_choice_set>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>time_constraint</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Start ASAP</label>
+            <language>en</language>
+            <name>planned_task</name>
+            <sequence>1</sequence>
+            <synonyms/>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2026-04-08 17:31:06</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2026-04-08 17:31:06</sys_updated_on>
+            <value>asap</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>time_constraint</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Start on specific date</label>
+            <language>en</language>
+            <name>planned_task</name>
+            <sequence>2</sequence>
+            <synonyms/>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2026-04-08 17:31:06</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2026-04-08 17:31:06</sys_updated_on>
+            <value>start_on</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>time_constraint</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Start no earlier than</label>
+            <language>en</language>
+            <name>planned_task</name>
+            <sequence>3</sequence>
+            <synonyms/>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2026-04-08 17:31:13</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2026-04-08 17:31:13</sys_updated_on>
+            <value>snet</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>time_constraint</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Start no later than</label>
+            <language>en</language>
+            <name>planned_task</name>
+            <sequence>4</sequence>
+            <synonyms/>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2026-04-08 17:31:14</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2026-04-08 17:31:14</sys_updated_on>
+            <value>snlt</value>
+        </sys_choice>
+    </sys_choice>
+</record_update>

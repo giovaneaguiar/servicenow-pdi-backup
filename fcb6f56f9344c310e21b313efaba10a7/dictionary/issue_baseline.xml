@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="e9109b7e934c8710e21b313efaba109b" extends="baseline_core" label="Issue Baseline" max_length="40" name="issue_baseline" read_only="true" read_only_option="client_script_modifiable" type="collection">
+        <element attributes="edge_encryption_enabled=true,ignore_filter_on_new=true,ts_weight=50" default="javascript:getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element attributes="ignore_filter_on_new=true" default="true" label="Active" max_length="40" name="active" type="boolean"/>
+        <element choice="3" default="4" hint="Sequence in which an Incident or Problem needs to be resolved, based on impact and urgency" label="Priority" max_length="40" name="priority" type="integer">
+            <choice>
+                <element inactive_on_update="false" label="1 - Critical" sequence="1" value="1"/>
+                <element inactive_on_update="false" label="5 - Planning" sequence="5" value="5"/>
+                <element inactive_on_update="false" label="2 - High" sequence="2" value="2"/>
+                <element inactive_on_update="false" label="3 - Moderate" sequence="3" value="3"/>
+                <element inactive_on_update="false" label="4 - Low" sequence="4" value="4"/>
+            </choice>
+        </element>
+        <element choice="3" default="1" label="State" max_length="40" name="state" type="integer">
+            <choice>
+                <element inactive_on_update="false" label="Open" sequence="1" value="1"/>
+                <element inactive_on_update="false" label="Closed Skipped" sequence="5" value="7"/>
+                <element inactive_on_update="false" label="Work in Progress" sequence="2" value="2"/>
+                <element inactive_on_update="false" label="Closed Complete" sequence="3" value="3"/>
+                <element inactive_on_update="false" label="Closed Incomplete" sequence="4" value="4"/>
+                <element inactive_on_update="false" label="Pending" sequence="-5" value="-5"/>
+            </choice>
+        </element>
+        <element attributes="encode_utf8=false,tree_picker=true" label="Assignment group" max_length="32" name="assignment_group" reference="sys_user_group" type="reference"/>
+        <element attributes="encode_utf8=false" dependent="assignment_group" hint="Person primarily responsible for working this task" label="Assigned to" max_length="32" name="assigned_to" reference="sys_user" reference_floats="true" reference_qual="roles=itil" type="reference"/>
+        <element attributes="edge_encryption_enabled=true,knowledge_search=true,no_truncate=true,ts_weight=10" label="Short description" max_length="160" name="short_description" type="string"/>
+        <element choice="3" default="3" hint="Measure of the business criticality of the affected service" label="Impact" max_length="40" name="impact" type="integer">
+            <choice>
+                <element inactive_on_update="false" label="1 - High" sequence="1" value="1"/>
+                <element inactive_on_update="false" label="2 - Medium" sequence="2" value="2"/>
+                <element inactive_on_update="false" label="3 - Low" sequence="3" value="3"/>
+            </choice>
+        </element>
+        <element attributes="omit_sys_original=true" label="Estimated Cost" max_length="20" name="estimated_cost" type="currency"/>
+        <element attributes="edge_encryption_enabled=true" hint="Expected date from assigned to" label="Due date" max_length="40" name="due_date" type="glide_date_time"/>
+        <index name="index">
+            <element name="assigned_to"/>
+        </index>
+        <index name="index2">
+            <element name="assignment_group"/>
+        </index>
+    </element>
+</database>

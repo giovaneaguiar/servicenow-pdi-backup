@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="score" label="Score" language="en" table="cf_aggregated_feedback">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>score</element>
+            <help/>
+            <hint>Aggregated score</hint>
+            <label>Score</label>
+            <language>en</language>
+            <name>cf_aggregated_feedback</name>
+            <plural>Scores</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2026-04-08 17:24:32</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Score</sys_name>
+            <sys_package display_value="Comments and feedback" source="com.snc.comments_and_feedback">5a009b3e934c8710e21b313efaba100e</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Backup Global">fcb6f56f9344c310e21b313efaba10a7</sys_scope>
+            <sys_update_name>sys_documentation_cf_aggregated_feedback_score_en</sys_update_name>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2026-04-08 17:24:32</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

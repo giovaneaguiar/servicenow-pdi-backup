@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_choice action="INSERT_OR_UPDATE" field="u_dia_da_semana" table="u_horario" version="3">
+        <sys_choice_set action="INSERT_OR_UPDATE">
+            <element>u_dia_da_semana</element>
+            <name>u_horario</name>
+            <sys_class_name>sys_choice_set</sys_class_name>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2025-09-03 00:01:50</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>u_dia_da_semana</sys_name>
+            <sys_package display_value="Global" source="global">global</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Backup Global">fcb6f56f9344c310e21b313efaba10a7</sys_scope>
+            <sys_update_name>sys_choice_u_horario_u_dia_da_semana</sys_update_name>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2025-09-03 00:01:50</sys_updated_on>
+        </sys_choice_set>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>u_dia_da_semana</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Domingo</label>
+            <language>en</language>
+            <name>u_horario</name>
+            <sequence/>
+            <synonyms/>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2025-09-03 00:01:50</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2025-09-03 00:01:50</sys_updated_on>
+            <value>domingo</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>u_dia_da_semana</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Quarta</label>
+            <language>en</language>
+            <name>u_horario</name>
+            <sequence/>
+            <synonyms/>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2025-09-03 00:02:15</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2025-09-03 00:02:15</sys_updated_on>
+            <value>quarta</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>u_dia_da_semana</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Quinta</label>
+            <language>en</language>
+            <name>u_horario</name>
+            <sequence/>
+            <synonyms/>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2025-09-03 00:02:21</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2025-09-03 00:02:21</sys_updated_on>
+            <value>quinta</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>u_dia_da_semana</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Sábado</label>
+            <language>en</language>
+            <name>u_horario</name>
+            <sequence/>
+            <synonyms/>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2025-09-03 00:02:36</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2025-09-03 00:02:36</sys_updated_on>
+            <value>sabado</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>u_dia_da_semana</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Segunda</label>
+            <language>en</language>
+            <name>u_horario</name>
+            <sequence/>
+            <synonyms/>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2025-09-03 00:02:00</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2025-09-03 00:02:00</sys_updated_on>
+            <value>segunda</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>u_dia_da_semana</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Sexta</label>
+            <language>en</language>
+            <name>u_horario</name>
+            <sequence/>
+            <synonyms/>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2025-09-03 00:02:29</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2025-09-03 00:02:29</sys_updated_on>
+            <value>sexta</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>u_dia_da_semana</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Terça</label>
+            <language>en</language>
+            <name>u_horario</name>
+            <sequence/>
+            <synonyms/>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2025-09-03 00:02:06</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2025-09-03 00:02:06</sys_updated_on>
+            <value>terça</value>
+        </sys_choice>
+    </sys_choice>
+</record_update>

@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="ae10df7e934c8710e21b313efaba1076" extends="baseline_core" label="Benefit Plan Baseline" max_length="40" name="benefit_plan_baseline" type="collection">
+        <element label="Benefits achieved" max_length="40" name="benefits_achieved" read_only="true" read_only_option="strict_read_only" type="boolean"/>
+        <element label="Non-monetary actual benefit" max_length="15" name="nm_actual_benefit" read_only="true" read_only_option="strict_read_only" type="decimal"/>
+        <element label="Non-monetary planned benefit" max_length="15" name="nm_total_benefit" read_only="true" read_only_option="strict_read_only" type="decimal"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" default="none" hint="The project or demand attribute that controls the benefit plan start date." label="Offset type" max_length="40" name="tracking_type" read_only="true" read_only_option="strict_read_only" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Milestone" sequence="2" value="milestone"/>
+                <element inactive_on_update="false" label="Start Date" sequence="3" value="project_start"/>
+                <element inactive_on_update="false" label="End Date" sequence="4" value="project_end"/>
+                <element inactive_on_update="false" label="None" sequence="1" value="none"/>
+            </choice>
+        </element>
+        <element label="Non-monetary entered benefit" max_length="15" name="nm_estimated_benefit" read_only="true" read_only_option="strict_read_only" type="decimal"/>
+        <element attributes="edge_encryption_enabled=true" display="true" label="Name" max_length="130" name="name" read_only="true" read_only_option="strict_read_only" type="string"/>
+        <element default="0" label="Benefit in functional currency" max_length="15" name="base_estimated_benefit" read_only="true" read_only_option="strict_read_only" type="decimal"/>
+        <element attributes="encode_utf8=false,readonly_clickthrough=true" label="Financial Baseline" max_length="32" name="planned_task_baseline" read_only="true" read_only_option="strict_read_only" reference="planned_task_baseline" reference_cascade_rule="delete" type="reference"/>
+        <element attributes="encode_utf8=false,readonly_clickthrough=true" label="Milestone" max_length="32" name="milestone" read_only="true" read_only_option="strict_read_only" reference="planned_task" type="reference"/>
+        <element attributes="encode_utf8=false,readonly_clickthrough=true" label="Benefit Plan Origin" max_length="32" name="benefit_plan_origin" read_only="true" read_only_option="strict_read_only" reference="benefit_plan" type="reference"/>
+        <element label="Recurring" max_length="40" name="recurring" read_only="true" read_only_option="strict_read_only" type="boolean"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" hint="Determines how to measure the Non-monetary benefit plan" label="Measure" mandatory="true" max_length="40" name="measure" read_only="true" read_only_option="strict_read_only" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Count" sequence="1" value="count"/>
+                <element inactive_on_update="false" label="Score" sequence="5" value="score"/>
+                <element inactive_on_update="false" label="Percentage" sequence="2" value="percentage"/>
+                <element inactive_on_update="false" label="Yes/No" sequence="6" value="boolean"/>
+                <element inactive_on_update="false" label="Hours" sequence="3" value="hours"/>
+                <element inactive_on_update="false" label="Days" sequence="4" value="days"/>
+            </choice>
+        </element>
+        <element default="0" label="Total planned benefit" max_length="15" name="total_benefit" read_only="true" read_only_option="strict_read_only" type="decimal"/>
+        <element attributes="edge_encryption_enabled=true,readonly_clickthrough=true" choice="3" default="monetary" hint="Determines the type of benefit plans" label="Benefit type" mandatory="true" max_length="40" name="benefit_type" read_only="true" read_only_option="strict_read_only" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Monetary benefits" sequence="1" value="monetary"/>
+                <element inactive_on_update="false" label="Non-monetary benefits" sequence="2" value="non_monetary"/>
+            </choice>
+        </element>
+        <element attributes="encode_utf8=false" label="Entered currency" max_length="32" name="currency" read_only="true" read_only_option="strict_read_only" reference="fx_currency" reference_qual="active=true" type="reference"/>
+        <element attributes="encode_utf8=false" default="javascript:new SNC.FMCurrency().getGlobalCurrencyCode()" label="Functional Currency" max_length="32" name="functional_currency" read_only="true" read_only_option="strict_read_only" reference="fx_currency" reference_qual="active=true" type="reference"/>
+        <element default="0" label="Entered benefit" max_length="15" name="estimated_benefit" read_only="true" read_only_option="strict_read_only" type="decimal"/>
+        <element hint="The number of periods before or after the offset type to start the benefit plan." label="Offset" max_length="40" name="offset" read_only="true" read_only_option="strict_read_only" type="integer"/>
+        <element attributes="encode_utf8=false,readonly_clickthrough=true" label="Sponsor" max_length="32" name="sponsor" read_only="true" read_only_option="strict_read_only" reference="sys_user" reference_qual="active=true^EQ" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" dependent="category" dependent_on_field="category" label="Sub category" max_length="40" name="sub_category" read_only="true" read_only_option="strict_read_only" type="string">
+            <choice>
+                <element dependent_value="soft" inactive_on_update="false" label="Productivity" sequence="3" value="productivity"/>
+                <element dependent_value="hard" inactive_on_update="false" label="Cost savings" sequence="1" value="cost_savings"/>
+                <element dependent_value="hard" inactive_on_update="false" label="Revenue" sequence="5" value="revenue"/>
+                <element dependent_value="soft" inactive_on_update="false" label="Risk reduction" sequence="4" value="risk_reduction"/>
+                <element dependent_value="hard" inactive_on_update="false" label="Customer satisfaction score" sequence="2" value="customer_satisfaction_score"/>
+                <element dependent_value="hard" inactive_on_update="false" label="Rework time reduction" sequence="6" value="rework_time_reduction"/>
+                <element dependent_value="hard" inactive_on_update="false" label="Defect rate reduction" sequence="3" value="defect_rate_reduction"/>
+                <element dependent_value="soft" inactive_on_update="false" label="Cost avoidance" sequence="1" value="cost_avoidance"/>
+                <element dependent_value="hard" inactive_on_update="false" label="Process improvement" sequence="4" value="process_improvement"/>
+                <element dependent_value="soft" inactive_on_update="false" label="Ease of use" sequence="2" value="ease_of_use"/>
+            </choice>
+        </element>
+        <element hint="The length, in periods, of the benefit plan." label="Duration in periods" max_length="40" name="duration" read_only="true" read_only_option="strict_read_only" type="integer"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" default="hard" label="Category" max_length="40" name="category" read_only="true" read_only_option="strict_read_only" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Hard" sequence="1" value="hard"/>
+                <element inactive_on_update="false" label="Soft" sequence="2" value="soft"/>
+            </choice>
+        </element>
+        <element attributes="encode_utf8=false,readonly_clickthrough=true" label="End fiscal period" max_length="32" name="end_fiscal_period" read_only="true" read_only_option="strict_read_only" reference="fiscal_period" type="reference"/>
+        <element attributes="encode_utf8=false,readonly_clickthrough=true" label="Start fiscal period" max_length="32" name="start_fiscal_period" read_only="true" read_only_option="strict_read_only" reference="fiscal_period" type="reference"/>
+        <index name="index">
+            <element name="benefit_plan_origin"/>
+        </index>
+        <index name="index2">
+            <element name="currency"/>
+        </index>
+        <index name="index3">
+            <element name="end_fiscal_period"/>
+        </index>
+        <index name="index4">
+            <element name="functional_currency"/>
+        </index>
+        <index name="index5">
+            <element name="milestone"/>
+        </index>
+        <index name="index6">
+            <element name="planned_task_baseline"/>
+        </index>
+        <index name="index7">
+            <element name="sponsor"/>
+        </index>
+        <index name="index8">
+            <element name="start_fiscal_period"/>
+        </index>
+    </element>
+</database>

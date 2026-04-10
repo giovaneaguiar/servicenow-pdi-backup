@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true,update_synch=true" db_object_id="a890dff6938c8710e21b313efaba10af" extends="sysauto_script" label="Scheduled Report Summary Generation" max_length="40" name="sysauto_summary_generator" type="collection">
+        <element attributes="encode_utf8=false" label="Summary" max_length="32" name="summary" reference="sys_report_summary" reference_cascade_rule="clear" type="reference"/>
+        <index name="index">
+            <element name="summary"/>
+        </index>
+    </element>
+</database>

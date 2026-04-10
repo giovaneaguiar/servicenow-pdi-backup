@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="table" label="Transactional table" language="en" table="itfm_plan_data_source_field_map">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>table</element>
+            <help/>
+            <hint>The transaction table the plan item column refers to</hint>
+            <label>Transactional table</label>
+            <language>en</language>
+            <name>itfm_plan_data_source_field_map</name>
+            <plural>Transactional tables</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2026-04-08 17:24:23</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Transactional table</sys_name>
+            <sys_package display_value="Financial Planning Core" source="com.snc.financial_planning">85ff03fa934c8710e21b313efaba104c</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Backup Global">fcb6f56f9344c310e21b313efaba10a7</sys_scope>
+            <sys_update_name>sys_documentation_itfm_plan_data_source_field_map_table_en</sys_update_name>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2026-04-08 17:24:23</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

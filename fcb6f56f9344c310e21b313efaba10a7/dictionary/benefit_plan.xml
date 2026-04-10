@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="1410d37e934c8710e21b313efaba10a3" label="Benefit Plan" max_length="40" name="benefit_plan" type="collection">
+        <element default="0" label="Actual benefit" max_length="15" name="actual_benefit" read_only="true" read_only_option="strict_read_only" type="decimal"/>
+        <element label="Non-monetary actual benefit" max_length="15" name="nm_actual_benefit" type="decimal"/>
+        <element attributes="encode_utf8=false" label="End fiscal period" mandatory="true" max_length="32" name="end_fiscal_period" reference="fiscal_period" reference_qual="javascript:'fiscal_type='+new FinancialsForPPM().getBreakdownUnit();" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" label="Description" max_length="4000" name="description" type="string"/>
+        <element attributes="encode_utf8=false" label="Sponsor" max_length="32" name="sponsor" reference="sys_user" reference_qual="active=true^EQ" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" default="manual" hint="Determines the generation of breakdown for Non-monetary benefit plans" label="Breakdown type" mandatory="true" max_length="40" name="breakdown_type" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Automatic" sequence="2" value="automatic"/>
+                <element inactive_on_update="false" label="Manual" sequence="3" value="manual"/>
+                <element inactive_on_update="false" label="None" sequence="1" value="none"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" hint="Work's end date used to derive start fiscal period." label="Work end date" max_length="40" name="task_end_date" read_only="true" read_only_option="client_script_modifiable" type="glide_date_time"/>
+        <element attributes="edge_encryption_enabled=true" hint="Work's start date used to derive start fiscal period." label="Work start date" max_length="40" name="task_start_date" read_only="true" read_only_option="client_script_modifiable" type="glide_date_time"/>
+        <element default="0" label="Non-monetary planned benefit" max_length="15" name="nm_total_benefit" read_only="true" read_only_option="client_script_modifiable" type="decimal"/>
+        <element attributes="encode_utf8=false" label="Start fiscal period" mandatory="true" max_length="32" name="start_fiscal_period" reference="fiscal_period" reference_qual="javascript:'fiscal_type='+new FinancialsForPPM().getBreakdownUnit();" type="reference"/>
+        <element attributes="encode_utf8=false" label="Portfolio" max_length="32" name="portfolio" read_only="true" read_only_option="strict_read_only" reference="pm_portfolio" type="reference"/>
+        <element attributes="encode_utf8=false" label="Milestone" max_length="32" name="milestone" reference="planned_task" reference_qual="javascript:'sys_idIN' + new BenefitPlan().getMilestoneIds(current.task);" type="reference"/>
+        <element label="Recurring" max_length="40" name="recurring" type="boolean"/>
+        <element default="global" hint="Domain to which the plan belongs" label="Domain" max_length="32" name="sys_domain" type="domain_id"/>
+        <element hint="The length, in periods, of the benefit plan." label="Duration in periods" mandatory="true" max_length="40" name="duration" type="integer"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" default="count" hint="Determines how to measure the Non-monetary benefit plan" label="Measure" mandatory="true" max_length="40" name="measure" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Hours" sequence="3" value="hours"/>
+                <element inactive_on_update="false" label="Days" sequence="4" value="days"/>
+                <element inactive_on_update="false" label="Count" sequence="1" value="count"/>
+                <element inactive_on_update="false" label="Score" sequence="5" value="score"/>
+                <element inactive_on_update="false" label="Percentage" sequence="2" value="percentage"/>
+                <element inactive_on_update="false" label="Yes/No" sequence="6" value="boolean"/>
+            </choice>
+        </element>
+        <element attributes="encode_utf8=false" default="javascript:new global.ProjectCurrencyUtil().getDefaultEnteredCurrency()" label="Entered currency" mandatory="true" max_length="32" name="currency" reference="fx_currency" reference_qual="active=true" type="reference"/>
+        <element default="0" label="Benefit in functional currency" max_length="15" name="base_estimated_benefit" read_only="true" read_only_option="strict_read_only" type="decimal"/>
+        <element default="0" label="Non-monetary entered benefit" max_length="15" name="nm_estimated_benefit" type="decimal"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" dependent="category" dependent_on_field="category" label="Sub category" max_length="40" name="sub_category" type="string">
+            <choice>
+                <element dependent_value="soft" inactive_on_update="false" label="Productivity" sequence="3" value="productivity"/>
+                <element dependent_value="hard" inactive_on_update="false" label="Cost savings" sequence="1" value="cost_savings"/>
+                <element dependent_value="hard" inactive_on_update="false" label="Revenue" sequence="5" value="revenue"/>
+                <element dependent_value="soft" inactive_on_update="false" label="Risk reduction" sequence="4" value="risk_reduction"/>
+                <element dependent_value="hard" inactive_on_update="false" label="Customer satisfaction score" sequence="2" value="customer_satisfaction_score"/>
+                <element dependent_value="hard" inactive_on_update="false" label="Rework time reduction" sequence="6" value="rework_time_reduction"/>
+                <element dependent_value="hard" inactive_on_update="false" label="Defect rate reduction" sequence="3" value="defect_rate_reduction"/>
+                <element dependent_value="soft" inactive_on_update="false" label="Cost avoidance" sequence="1" value="cost_avoidance"/>
+                <element dependent_value="hard" inactive_on_update="false" label="Process improvement" sequence="4" value="process_improvement"/>
+                <element dependent_value="soft" inactive_on_update="false" label="Ease of use" sequence="2" value="ease_of_use"/>
+            </choice>
+        </element>
+        <element attributes="encode_utf8=false" label="Top task" max_length="32" name="top_task" read_only="true" read_only_option="strict_read_only" reference="task" type="reference"/>
+        <element attributes="encode_utf8=false,readonly_clickthrough=true" label="Associated benefit" max_length="32" name="associated_benefit" reference="benefit_plan" reference_cascade_rule="clear" reference_qual="javascript:new BenefitPlan(current).getValidAssociatedBenefits();" type="reference"/>
+        <element attributes="encode_utf8=false" label="Program" max_length="32" name="program" read_only="true" read_only_option="strict_read_only" reference="pm_program" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" default="sum" hint="Determines the type of aggregation to rollup the benefits from breakdown" label="Aggregation mode" mandatory="true" max_length="40" name="aggregation_mode" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Most recent" sequence="3" value="reference"/>
+                <element inactive_on_update="false" label="Max" sequence="4" value="max"/>
+                <element inactive_on_update="false" label="Sum" sequence="1" value="sum"/>
+                <element inactive_on_update="false" label="Min" sequence="5" value="min"/>
+                <element inactive_on_update="false" label="Average" sequence="2" value="average"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" hint="Milestone's start date used to derive start fiscal period." label="Milestone start date" max_length="40" name="milestone_start_date" read_only="true" read_only_option="client_script_modifiable" type="glide_date_time"/>
+        <element hint="The number of periods before or after the offset type to start the benefit plan." label="Offset" mandatory="true" max_length="40" name="offset" type="integer"/>
+        <element label="Benefits achieved" max_length="40" name="benefits_achieved" type="boolean"/>
+        <element attributes="edge_encryption_enabled=true" display="true" label="Name" mandatory="true" max_length="130" name="name" type="string"/>
+        <element attributes="encode_utf8=false" default="javascript:new SNC.FMCurrency().getGlobalCurrencyCode()" label="Functional currency" max_length="32" name="functional_currency" read_only="true" read_only_option="strict_read_only" reference="fx_currency" reference_qual="active=true" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" default="monetary" hint="Determines the type of benefit plans" label="Benefit type" mandatory="true" max_length="40" name="benefit_type" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Monetary benefits" sequence="1" value="monetary"/>
+                <element inactive_on_update="false" label="Non-monetary benefits" sequence="2" value="non_monetary"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" choice="3" default="hard" label="Category" max_length="40" name="category" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Soft" sequence="2" value="soft"/>
+                <element inactive_on_update="false" label="Hard" sequence="1" value="hard"/>
+            </choice>
+        </element>
+        <index name="index">
+            <element name="associated_benefit"/>
+        </index>
+        <index name="index2">
+            <element name="currency"/>
+        </index>
+        <index name="index3">
+            <element name="end_fiscal_period"/>
+        </index>
+        <index name="index4">
+            <element name="functional_currency"/>
+        </index>
+        <index name="index5">
+            <element name="milestone"/>
+        </index>
+        <index name="index6">
+            <element name="portfolio"/>
+        </index>
+        <index name="index7">
+            <element name="program"/>
+        </index>
+        <index name="index8">
+            <element name="sponsor"/>
+        </index>
+        <index name="index9">
+            <element name="start_fiscal_period"/>
+        </index>
+        <index name="index10">
+            <element name="sys_domain"/>
+        </index>
+        <index name="index11">
+            <element name="top_task"/>
+        </index>
+    </element>
+</database>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="allow_data_replicate=true,forcePrimaryKeyOrdering=true,ih_process_sync_enabled=true,iterativeDelete=true,metadata_link_exempt=true" db_object_id="134f0e20c811221055906c7518aa2d3d" label="Group Member" max_length="40" name="sys_user_grmember" type="collection">
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Scrum role" max_length="40" name="scrum_role" type="string">
+            <choice>
+                <element inactive_on_update="false" label="QA" sequence="4" value="qa"/>
+                <element inactive_on_update="false" label="Product owner" sequence="1" value="product_owner"/>
+                <element inactive_on_update="false" label="Information developer" sequence="5" value="information_developer"/>
+                <element inactive_on_update="false" label="Scrum master" sequence="2" value="scrum_master"/>
+                <element inactive_on_update="false" label="Support" sequence="6" value="support"/>
+                <element inactive_on_update="false" label="Developer" sequence="3" value="developer"/>
+            </choice>
+        </element>
+        <element default="0" label="Average points per sprint" max_length="40" name="points" type="integer"/>
+    </element>
+</database>

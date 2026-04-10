@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_instance">
+    <sp_instance action="DELETE">
+        <active>true</active>
+        <class_name/>
+        <color>default</color>
+        <css/>
+        <glyph/>
+        <id/>
+        <order>1</order>
+        <roles/>
+        <short_description/>
+        <size>md</size>
+        <sp_column display_value="1">de6e135693493a10e21b313efaba1075</sp_column>
+        <sp_widget display_value="IC - Abrir Nova Solicitação">b48d1bd293493a10e21b313efaba10bc</sp_widget>
+        <sys_class_name>sp_instance</sys_class_name>
+        <sys_created_by>giovane.aguiar</sys_created_by>
+        <sys_created_on>2025-11-09 02:02:02</sys_created_on>
+        <sys_id>036edf1693493a10e21b313efaba1043</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Global" source="global">global</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Global">global</sys_scope>
+        <sys_update_name>sp_instance_036edf1693493a10e21b313efaba1043</sys_update_name>
+        <sys_updated_by>giovane.aguiar</sys_updated_by>
+        <sys_updated_on>2025-11-09 02:02:02</sys_updated_on>
+        <title/>
+        <url/>
+        <widget_parameters/>
+    </sp_instance>
+    <sys_translated_text action="DELETE" query="documentkey=036edf1693493a10e21b313efaba1043"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Global">global</application>
+        <file_path/>
+        <instance_id>81b2fd743ba82e54986d048aa4e45ad4</instance_id>
+        <instance_name>dev309903</instance_name>
+        <name>sp_instance_036edf1693493a10e21b313efaba1043</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_instance"><sp_instance action="INSERT_OR_UPDATE"><active>true</active><class_name/><color>default</color><css/><glyph/><id/><order>1</order><roles/><short_description/><size>md</size><sp_column display_value="1">de6e135693493a10e21b313efaba1075</sp_column><sp_widget display_value="IC - Abrir Nova Solicitação">b48d1bd293493a10e21b313efaba10bc</sp_widget><sys_class_name>sp_instance</sys_class_name><sys_created_by>giovane.aguiar</sys_created_by><sys_created_on>2025-11-09 02:02:02</sys_created_on><sys_id>036edf1693493a10e21b313efaba1043</sys_id><sys_mod_count>0</sys_mod_count><sys_name/><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sp_instance_036edf1693493a10e21b313efaba1043</sys_update_name><sys_updated_by>giovane.aguiar</sys_updated_by><sys_updated_on>2025-11-09 02:02:02</sys_updated_on><title/><url/><widget_parameters/></sp_instance><sys_translated_text action="delete_multiple" query="documentkey=036edf1693493a10e21b313efaba1043"/></record_update>]]></payload>
+        <payload_hash>-905597628</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source>7ca39aecc891221055906c7518aa2d62</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>giovane.aguiar</sys_created_by>
+        <sys_created_on>2025-11-09 02:02:02</sys_created_on>
+        <sys_id>836edf1693493a10e21b313efaba1046</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19a665959060000001</sys_recorded_at>
+        <sys_updated_by>giovane.aguiar</sys_updated_by>
+        <sys_updated_on>2025-11-09 02:02:02</sys_updated_on>
+        <type>Instance</type>
+        <update_guid>876edf16b9493a10c4ae4262f944a745</update_guid>
+        <update_guid_history>876edf16b9493a10c4ae4262f944a745:-905597628</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="">5d40e7d693493a10e21b313efaba10f7</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>giovane.aguiar</sys_created_by>
+        <sys_created_on>2025-11-09 02:10:07</sys_created_on>
+        <sys_db_object display_value="" name="sp_instance">sp_instance</sys_db_object>
+        <sys_id>77ffbabd91cd4f80918e8d16c1c79504</sys_id>
+        <sys_metadata>036edf1693493a10e21b313efaba1043</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Global" source="global">global</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Backup Global">fcb6f56f9344c310e21b313efaba10a7</sys_scope>
+        <sys_scope_delete display_value="">3a08cd4d4e9544da90041791f25d2984</sys_scope_delete>
+        <sys_update_name>sys_metadata_delete_77ffbabd91cd4f80918e8d16c1c79504</sys_update_name>
+        <sys_update_version display_value="sp_instance_036edf1693493a10e21b313efaba1043">836edf1693493a10e21b313efaba1046</sys_update_version>
+        <sys_updated_by>giovane.aguiar</sys_updated_by>
+        <sys_updated_on>2025-11-09 02:10:07</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

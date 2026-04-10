@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="a2dfc37a934c8710e21b313efaba10f3" label="Project - MSP Import Field Mapping" max_length="40" name="msp_import_field_config" type="collection">
+        <element attributes="edge_encryption_enabled=true" hint="Refers to column name in .mpp file." label="Microsoft Project Column" mandatory="true" max_length="40" name="source_column" type="string"/>
+        <element attributes="base_start=true,tableChoicesScript=PPMProjectTables" label="Table" mandatory="true" max_length="80" name="table" type="table_name"/>
+        <element label="Seeded" max_length="40" name="seeded" read_only="true" read_only_option="client_script_modifiable" type="boolean"/>
+        <element attributes="allow_references=false" dependent="table" hint="Refers to column in selected table." label="Destination Column" mandatory="true" max_length="80" name="dest_column" type="field_name"/>
+    </element>
+</database>

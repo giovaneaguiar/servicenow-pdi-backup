@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="6000933e934c8710e21b313efaba1022" label="Budget Definition" max_length="40" name="itfm_plan_definition" type="collection">
+        <element hint="Budget Timespan in Years" label="Budget Timespan in Years" mandatory="true" max_length="40" name="budget_timespan" type="integer"/>
+        <element attributes="encode_utf8=false" label="Financials User Group" max_length="32" name="sys_user_group" reference="sys_user_group" reference_qual="javascript:'sys_idIN'+new ITFMUserGroup().getMyGroupForType()" type="reference"/>
+        <element label="Description" max_length="80" name="description" type="wide_text"/>
+        <element hint="Read only Budget Definition doesn't support any operation" label="Read Only" max_length="40" name="read_only" type="boolean"/>
+        <element hint="Forecast Time Span in Months" label="Forecast Time Span in Months" max_length="40" name="forecast_timespan" type="integer"/>
+        <element attributes="encode_utf8=false" label="Financials Group" max_length="32" name="financials_group" reference="itfm_cost_allocation_group" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" label="Name" mandatory="true" max_length="40" name="name" type="string"/>
+        <element attributes="encode_utf8=false" default="javascript:gs.getUserID()" label="Financial Owner" max_length="32" name="financial_owner" reference="sys_user" type="reference"/>
+        <element hint="Frequency of Forecasting in Months" label="Frequency of Forecasting in Months" max_length="40" name="forecast_frequency" type="integer"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" label="Fiscal Unit" max_length="40" name="fiscal_unit" type="string">
+            <choice/>
+        </element>
+        <element attributes="encode_utf8=false" hint="Datasource is used to generate budget keys and contains all the GL data" label="Data Source" mandatory="true" max_length="32" name="source_table" reference="itfm_data_source" type="reference"/>
+        <element choice="1" default="zero_based" hint="Plan type decides plan item creation strategy" label="Type" max_length="40" name="type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Zero Based" sequence="2" value="zero_based"/>
+            </choice>
+        </element>
+        <element hint="Option to enable Auto Forecasting" label="Enable Forecasting" max_length="40" name="forecasting" type="boolean"/>
+        <index name="index">
+            <element name="financial_owner"/>
+        </index>
+        <index name="index2">
+            <element name="financials_group"/>
+        </index>
+        <index name="index3">
+            <element name="source_table"/>
+        </index>
+        <index name="index4">
+            <element name="sys_user_group"/>
+        </index>
+    </element>
+</database>

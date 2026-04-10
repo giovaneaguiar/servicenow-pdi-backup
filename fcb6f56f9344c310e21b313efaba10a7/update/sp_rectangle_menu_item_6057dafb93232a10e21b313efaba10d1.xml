@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_rectangle_menu_item">
+    <sp_rectangle_menu_item action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <color>default</color>
+        <condition/>
+        <display_1/>
+        <display_2/>
+        <display_date/>
+        <filter/>
+        <glyph>empty</glyph>
+        <hint/>
+        <kb_article/>
+        <kb_category/>
+        <kb_topic/>
+        <label>Histórico Escolar</label>
+        <order>3</order>
+        <record_script/>
+        <sc_cat_item/>
+        <sc_category/>
+        <short_description/>
+        <sp_page display_value="siga_historico_escolar">e4479afb93232a10e21b313efaba104e</sp_page>
+        <sp_rectangle_menu/>
+        <sp_rectangle_menu_item display_value="Portal do Aluno">6bb6d2fb93232a10e21b313efaba1030</sp_rectangle_menu_item>
+        <sys_class_name>sp_rectangle_menu_item</sys_class_name>
+        <sys_created_by>giovane.aguiar</sys_created_by>
+        <sys_created_on>2025-08-30 23:08:18</sys_created_on>
+        <sys_id>6057dafb93232a10e21b313efaba10d1</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>Histórico Escolar</sys_name>
+        <sys_package display_value="Global" source="global">global</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Backup Global">fcb6f56f9344c310e21b313efaba10a7</sys_scope>
+        <sys_update_name>sp_rectangle_menu_item_6057dafb93232a10e21b313efaba10d1</sys_update_name>
+        <sys_updated_by>giovane.aguiar</sys_updated_by>
+        <sys_updated_on>2025-08-30 23:11:13</sys_updated_on>
+        <table/>
+        <type>page</type>
+        <url/>
+        <url_target/>
+    </sp_rectangle_menu_item>
+    <sys_translated_text action="delete_multiple" query="documentkey=6057dafb93232a10e21b313efaba10d1"/>
+</record_update>

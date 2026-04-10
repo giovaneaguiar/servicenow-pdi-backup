@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="u_testesteses" label="testesteses" language="en" table="dmn_demand">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>u_testesteses</element>
+            <help/>
+            <hint/>
+            <label>testesteses</label>
+            <language>en</language>
+            <name>dmn_demand</name>
+            <plural>testesteses</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2026-04-09 16:36:25</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>testesteses</sys_name>
+            <sys_package display_value="Global" source="global">global</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Backup Global">fcb6f56f9344c310e21b313efaba10a7</sys_scope>
+            <sys_update_name>sys_documentation_dmn_demand_u_testesteses_en</sys_update_name>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2026-04-09 16:36:25</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" audit="true" db_object_id="38df8b3a934c8710e21b313efaba10b5" extends="planned_task" label="Project" max_length="40" name="pm_project" type="collection">
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Investment Class" max_length="40" name="investment_class" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Run" sequence="1" value="run"/>
+                <element inactive_on_update="false" label="Change" sequence="2" value="change"/>
+            </choice>
+        </element>
+        <element attributes="array=denormalized,no_sort=true,slushbucket_ref_no_expand=true" label="Business Capabilities" max_length="4000" name="business_capabilities" reference="cmdb_ci_business_capability" type="glide_list"/>
+        <element attributes="encode_utf8=false" label="Backlog" max_length="32" name="backlog_definition" reference="backlog_definition" type="reference"/>
+        <element attributes="encode_utf8=false" default="javascript:gs.getUserID()" hint="The person responsible for leading, coordinating, and overseeing the project to successful completion" label="Project manager" max_length="32" name="project_manager" reference="sys_user" reference_qual="javascript:'roles='+SNC.PPMConfig.getProjectRole('manager', current.getTableName())" type="reference"/>
+        <element label="Risk of not performing" max_length="8000" name="risk_of_not_performing" type="html"/>
+        <element default="5" label="Risk Score" max_length="15" name="score_risk" type="decimal"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" default="date" label="Project schedule date format" max_length="40" name="project_schedule_date_format" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Date and Time" sequence="1" value="date_time"/>
+                <element inactive_on_update="false" label="Date" sequence="2" value="date"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" choice="3" default="regular" label="Project type" max_length="40" name="project_type" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Regular" sequence="1" value="regular"/>
+                <element inactive_on_update="false" label="Workbench" sequence="2" value="workbench"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" choice="3" default="project_project_task" label="Allow time card reporting on" max_length="40" name="time_card_preference" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Project tasks only" sequence="2" value="project_task"/>
+                <element inactive_on_update="false" label="Project and project tasks" sequence="3" value="project_project_task"/>
+                <element inactive_on_update="false" label="No time reporting" sequence="4" value="no_time_card"/>
+                <element inactive_on_update="false" label="Project only" sequence="1" value="project"/>
+            </choice>
+        </element>
+        <element default="true" label="Show on Program Status Report" max_length="40" name="show_on_program_status_report" type="boolean"/>
+        <element attributes="array=denormalized,no_sort=true,slushbucket_ref_no_expand=true" label="Impacted Business Applications" max_length="4000" name="business_applications" reference="cmdb_ci_business_app" type="glide_list"/>
+        <element label="Enablers" max_length="8000" name="enablers" type="html"/>
+        <element attributes="edge_encryption_enabled=true" label="Approved start date" max_length="40" name="approved_start_date" type="glide_date_time"/>
+        <element default="0" label="Score" max_length="15" name="score" type="decimal"/>
+        <element attributes="encode_utf8=false,readonly_clickthrough=true" label="Demand" max_length="32" name="demand" read_only="true" read_only_option="client_script_modifiable" reference="dmn_demand" type="reference"/>
+        <element label="Out of scope" max_length="8000" name="out_of_scope" type="html"/>
+        <element attributes="omit_sys_original=true" label="Capital estimate at completion" max_length="20" name="capex_forecast_cost" read_only="true" read_only_option="strict_read_only" type="currency"/>
+        <element attributes="omit_sys_original=true" label="Estimate to completion" max_length="20" name="estimate_to_completion" read_only="true" read_only_option="strict_read_only" type="currency"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" default="low" label="Risk" max_length="40" name="risk" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Low" sequence="4" value="low"/>
+                <element inactive_on_update="false" label="Critical" sequence="1" value="critical"/>
+                <element inactive_on_update="false" label="Planning" sequence="5" value="planning"/>
+                <element inactive_on_update="false" label="High" sequence="2" value="high"/>
+                <element inactive_on_update="false" label="Moderate" sequence="3" value="moderate"/>
+            </choice>
+        </element>
+        <element attributes="omit_sys_original=true" label="Capital estimate to completion" max_length="20" name="capex_estimate_to_completion" read_only="true" read_only_option="strict_read_only" type="currency"/>
+        <element label="Derive assignee list from resource plan" max_length="40" name="resources_from_resource_plan" type="boolean"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" default="yes" label="Recalculate score on project change" max_length="40" name="update_score_on_value_change" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Yes" sequence="1" value="yes"/>
+                <element inactive_on_update="false" label="No" sequence="2" value="no"/>
+            </choice>
+        </element>
+        <element default="0" label="Discount Rate %" max_length="15" name="discount_rate" type="decimal"/>
+        <element attributes="edge_encryption_enabled=true" calculation="current.title = current.number + ' ' + current.short_description;" label="Title" max_length="120" name="title" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Approved end date" max_length="40" name="approved_end_date" type="glide_date_time"/>
+        <element attributes="array=denormalized,no_sort=true,slushbucket_ref_no_expand=true" label="Strategies" max_length="4000" name="strategic_objectives" reference="strategic_objective" reference_qual="javascript: 'sys_idIN' + getStrategicObjectives(current.business_unit);" type="glide_list"/>
+        <element label="Assumptions" max_length="8000" name="assumptions" type="html"/>
+        <element attributes="encode_utf8=false,tree_picker=true" label="Business Unit" max_length="32" name="business_unit" reference="business_unit" type="reference"/>
+        <element attributes="encode_utf8=false" default="javascript:new RateModelUtils().getDefaultRateModel(current.getTableName())" label="Rate Model" max_length="32" name="rate_model" reference="rate_model" reference_qual="javascript:'active=true^rate_model_transaction_entity.transaction_entity_code='+(new RateModelUtils()).getContext(current.getTableName())+'^EQ'" type="reference" use_reference_qualifier="advanced"/>
+        <element default="5" label="Value Score" max_length="15" name="score_value" type="decimal"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" default="waterfall" label="Execution type" max_length="40" name="execution_type" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Waterfall" sequence="1" value="waterfall"/>
+                <element inactive_on_update="false" label="Agile" sequence="2" value="agile"/>
+                <element inactive_on_update="false" label="Hybrid" sequence="3" value="hybrid"/>
+            </choice>
+        </element>
+        <element label="In scope" max_length="8000" name="in_scope" type="html"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" default="initiating" hint="Where the project currently is in its lifecycle (e.g., planning, execution, closeout). Helps track progress and reporting" label="Phase" max_length="40" name="phase" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Executing" sequence="3" value="executing"/>
+                <element inactive="true" inactive_on_update="true" label="Monitoring/Controlling" sequence="4" value="monitoring_controlling"/>
+                <element inactive_on_update="false" label="Initiating" sequence="1" value="initiating"/>
+                <element inactive_on_update="false" label="Closing" sequence="6" value="closing"/>
+                <element inactive_on_update="false" label="Delivering" sequence="5" value="delivering"/>
+                <element inactive_on_update="false" label="Planning" sequence="2" value="planning"/>
+            </choice>
+        </element>
+        <element label="Internal rate of return %" max_length="15" name="irr_value" read_only="true" read_only_option="strict_read_only" type="decimal"/>
+        <element attributes="encode_utf8=false" label="Program" max_length="32" name="primary_program" reference="pm_program" reference_qual="javascript:'sys_idIN' + getPortfolioProgramIds(current.primary_portfolio, current.getTableName());" type="reference"/>
+        <element attributes="omit_sys_original=true" label="Operating estimate at completion" max_length="20" name="opex_forecast_cost" read_only="true" read_only_option="strict_read_only" type="currency"/>
+        <element attributes="omit_sys_original=true" label="Operating estimate to completion" max_length="20" name="opex_estimate_to_completion" read_only="true" read_only_option="strict_read_only" type="currency"/>
+        <element attributes="array=denormalized,no_sort=true,slushbucket_ref_no_expand=true" label="Goals" max_length="4000" name="goals" reference="goal" reference_qual="javascript:'sys_idIN' + getGoalIds(current.primary_portfolio, current.strategic_objectives)" type="glide_list"/>
+        <element label="Barriers" max_length="8000" name="barriers" type="html"/>
+        <element label="Marked for delete" max_length="40" name="marked_for_delete" type="boolean"/>
+        <element attributes="encode_utf8=false" label="Department" max_length="32" name="department" reference="cmn_department" reference_qual="javascript: current.business_unit ? 'business_unit=' + current.business_unit : ''" type="reference"/>
+        <element label="Risk of performing" max_length="8000" name="risk_of_performing" type="html"/>
+        <element label="Derive time component from planned dates" max_length="40" name="time_component_from_planned" type="boolean"/>
+        <element attributes="array=denormalized,no_sort=true,slushbucket_ref_no_expand=true,tree_picker=true" label="Impacted Business Units" max_length="4000" name="impacted_business_units" reference="business_unit" type="glide_list"/>
+        <element default="5" label="Size Score" max_length="15" name="score_size" type="decimal"/>
+        <element attributes="omit_sys_original=true" hint="Total cost of all risks associated with this project" label="Risk cost" max_length="20" name="risk_cost" type="currency"/>
+    </element>
+</database>

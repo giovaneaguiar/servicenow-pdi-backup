@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" audit="true" db_object_id="71dfcf3a934c8710e21b313efaba1053" label="Portfolio Project" max_length="40" name="pm_portfolio_project" type="collection">
+        <element attributes="edge_encryption_enabled=true,list_title_field=milestones_comment" choice="3" hint="Displayed in Portfolio homepage gauges" label="Milestones" max_length="40" name="milestones_dashboard" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Yellow" sequence="2" value="yellow"/>
+                <element inactive_on_update="false" label="Red" sequence="3" value="red"/>
+                <element inactive_on_update="false" label="Green" sequence="1" value="green"/>
+            </choice>
+        </element>
+        <element hint="Displayed as a tooltip in Portfolio homepage gauges" label="Risk comment" max_length="1000" name="risk_comment" type="translated_text"/>
+        <element hint="Displayed as a tooltip in Portfolio homepage gauges" label="ROI comment" max_length="1000" name="roi_comment" type="translated_text"/>
+        <element default="global" hint="Domain to which the portfolio project belongs" label="Domain" max_length="32" name="sys_domain" type="domain_id"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" default="define" label="State" max_length="40" name="state" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Approve" sequence="3" value="approve"/>
+                <element inactive_on_update="false" label="Charter" sequence="4" value="charter"/>
+                <element inactive_on_update="false" label="Define" sequence="1" value="define"/>
+                <element inactive_on_update="false" label="Analyze" sequence="2" value="analyse"/>
+            </choice>
+        </element>
+        <element label="Actual duration" max_length="40" name="work_duration" type="glide_duration"/>
+        <element hint="Total number of milestones for this project" label="Milestones total" max_length="40" name="milestones_total" type="integer"/>
+        <element label="Actual effort" max_length="40" name="work_effort" type="glide_duration"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Resources" max_length="40" name="resources" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Yellow" sequence="2" value="yellow"/>
+                <element inactive_on_update="false" label="Red" sequence="3" value="red"/>
+                <element inactive_on_update="false" label="Green" sequence="1" value="green"/>
+            </choice>
+        </element>
+        <element hint="Displayed as a tooltip in Portfolio homepage gauges" label="Staff comment" max_length="1000" name="staff_comment" type="translated_text"/>
+        <element attributes="edge_encryption_enabled=true,list_title_field=risk_comment" choice="3" choice_field="risk" choice_table="pm_portfolio_project" hint="Displayed in Portfolio homepage gauges" label="Risk" max_length="40" name="risk_dashboard" type="string">
+            <choice/>
+        </element>
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Budget" max_length="40" name="budget" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Yellow" sequence="2" value="yellow"/>
+                <element inactive_on_update="false" label="Red" sequence="3" value="red"/>
+                <element inactive_on_update="false" label="Green" sequence="1" value="green"/>
+            </choice>
+        </element>
+        <element default="true" hint="Portfolio Project will be displayed in Portfolio homepage gauges" label="Active" max_length="40" name="active" type="boolean"/>
+        <element attributes="edge_encryption_enabled=true" label="End date" max_length="40" name="end_date_dashboard" type="glide_date"/>
+        <element hint="Current number of slipped milestones for this project" label="Milestones slipped" max_length="40" name="milestones_slipped" type="integer"/>
+        <element attributes="omit_sys_original=true" label="Risk cost" max_length="20" name="risk_cost" type="currency"/>
+        <element label="Planned duration" max_length="40" name="duration" type="glide_duration"/>
+        <element attributes="omit_sys_original=true" label="Estimated cost" max_length="20" name="cost" type="currency"/>
+        <element attributes="list_title_field=roi_comment" hint="Displayed in Portfolio homepage gauges" label="ROI %" max_length="15" name="roi_dashboard" type="decimal"/>
+        <element attributes="edge_encryption_enabled=true,list_title_field=staff_comment" choice="3" hint="Displayed in Portfolio homepage gauges" label="Staff" max_length="40" name="staff_dashboard" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Yellow" sequence="2" value="yellow"/>
+                <element inactive_on_update="false" label="Red" sequence="3" value="red"/>
+                <element inactive_on_update="false" label="Green" sequence="1" value="green"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" choice="3" default="initiating" hint="PMBOK project phase" label="Phase" max_length="40" name="phase" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Executing" sequence="3" value="executing"/>
+                <element inactive_on_update="false" label="Monitoring/Controlling" sequence="4" value="monitoring_controlling"/>
+                <element inactive_on_update="false" label="Initiating" sequence="1" value="initiating"/>
+                <element inactive_on_update="false" label="Closing" sequence="5" value="closing"/>
+                <element inactive_on_update="false" label="Planning" sequence="2" value="planning"/>
+            </choice>
+        </element>
+        <element hint="Displayed as a tooltip in Portfolio homepage gauges" label="Cost comment" max_length="1000" name="cost_comment" type="translated_text"/>
+        <element hint="Displayed as a tooltip in Portfolio homepage gauges" label="Scope comment" max_length="1000" name="scope_comment" type="translated_text"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Project Status" max_length="40" name="overall_health" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Red" sequence="3" value="red"/>
+                <element inactive_on_update="false" label="Green" sequence="1" value="green"/>
+                <element inactive_on_update="false" label="Yellow" sequence="2" value="yellow"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" default="javascript:getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element label="HTML description" max_length="8000" name="html_description" type="html"/>
+        <element attributes="edge_encryption_enabled=true" label="Start date" max_length="40" name="start_date_dashboard" type="glide_date"/>
+        <element hint="Number of milestones remaining to be cleared for this project" label="Milestones pending" max_length="40" name="milestones_pending" type="integer"/>
+        <element attributes="omit_sys_original=true" label="Net value" max_length="20" name="value" type="currency"/>
+        <element attributes="edge_encryption_enabled=true" label="Planned end date" max_length="40" name="end_date" type="glide_date_time"/>
+        <element hint="Total duration of user resource hours allocated to this project" label="Resourced effort" max_length="40" name="resourced_effort" type="glide_duration"/>
+        <element attributes="edge_encryption_enabled=true,list_title_field=cost_comment" choice="1" hint="Displayed in Portfolio homepage gauges" label="Cost" max_length="40" name="cost_dashboard" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Yellow" sequence="2" value="yellow"/>
+                <element inactive_on_update="false" label="Red" sequence="3" value="red"/>
+                <element inactive_on_update="false" label="Green" sequence="1" value="green"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true,list_title_field=scope_comment" choice="3" hint="Displayed in Portfolio homepage gauges" label="Scope" max_length="40" name="scope_dashboard" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Red" sequence="3" value="red"/>
+                <element inactive_on_update="false" label="Green" sequence="1" value="green"/>
+                <element inactive_on_update="false" label="Yellow" sequence="2" value="yellow"/>
+            </choice>
+        </element>
+        <element choice="3" default="javascript:current.getTableName();" hint="Teamwork to which the portfolio project belongs" label="Task type" max_length="80" name="sys_class_name" read_only="true" read_only_option="client_script_modifiable" type="sys_class_name">
+            <choice/>
+        </element>
+        <element hint="Displayed as a tooltip in Portfolio homepage gauges" label="Milestones comment" max_length="1000" name="milestones_comment" type="translated_text"/>
+        <element attributes="encode_utf8=false" hint="Manager of this project" label="Project manager" max_length="32" name="project_manager" reference="sys_user" type="reference"/>
+        <element hint="Number of milestones already cleared for this project" label="Milestones cleared" max_length="40" name="milestones_cleared" type="integer"/>
+        <element attributes="edge_encryption_enabled=true" label="Planned start date" max_length="40" name="start_date" type="glide_date_time"/>
+        <element hint="Number of people attached to this project" label="User resources" max_length="40" name="user_resources" type="integer"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Schedule" max_length="40" name="schedule" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Yellow" sequence="2" value="yellow"/>
+                <element inactive_on_update="false" label="Red" sequence="3" value="red"/>
+                <element inactive_on_update="false" label="Green" sequence="1" value="green"/>
+            </choice>
+        </element>
+        <element hint="Displayed as a tooltip in Portfolio homepage gauges" label="% Complete comment" max_length="1000" name="percent_complete_comment" type="translated_text"/>
+        <element attributes="omit_sys_original=true" label="Actual cost" max_length="20" name="work_cost" type="currency"/>
+        <element default="0" hint="Where the project should currently be" label="% Complete target" max_length="15" name="percent_complete_target" type="decimal"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Category" max_length="40" name="category" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Transform Business" sequence="1" value="ttb"/>
+                <element inactive_on_update="false" label="Grow Business" sequence="2" value="gtb"/>
+                <element inactive_on_update="false" label="Run Business" sequence="3" value="rtb"/>
+            </choice>
+        </element>
+        <element label="Planned effort" max_length="40" name="effort" type="glide_duration"/>
+        <index name="index">
+            <element name="project_manager"/>
+        </index>
+        <index name="index2">
+            <element name="sys_class_name"/>
+        </index>
+        <index name="index3">
+            <element name="sys_domain"/>
+        </index>
+    </element>
+</database>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="5e90173a938c8710e21b313efaba10c1" extends="agile_filter_definition" label="Personal backlog" max_length="40" name="backlog_definition" type="collection">
+        <element attributes="no_sort=true,slushbucket_ref_no_expand=true,tree_picker=true" label="Visible to Groups" max_length="1024" name="shared_with_groups" reference="sys_user_group" reference_qual="typeLIKE1bff3b1493030200ea933007f67ffb6d^active=true" type="glide_list"/>
+        <element attributes="no_add_me=true,no_email=true,no_sort=true,slushbucket_ref_no_expand=true" label="Visible to" max_length="1024" name="shared_with" reference="sys_user" reference_qual="roles=scrum_user^sys_id!=javascript:gs.getUserID()" type="glide_list"/>
+        <element attributes="encode_utf8=false" default="javascript:gs.getUserID();" label="Owner" max_length="32" name="owner" reference="sys_user" type="reference"/>
+        <index name="index">
+            <element name="owner"/>
+        </index>
+    </element>
+</database>

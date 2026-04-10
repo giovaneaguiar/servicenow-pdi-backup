@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="4ccfcbf6934c8710e21b313efaba107a" label="CI Cost Center Relationship" max_length="40" name="fm_cmdb_rel_cc" type="collection">
+        <element label="Allocation units" max_length="40" name="allocation_units" type="integer"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" default="units" hint="how should cost allocations be calculated" label="Allocation type" max_length="40" name="allocation_type" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Units" sequence="0" value="units"/>
+            </choice>
+        </element>
+        <element attributes="encode_utf8=false" label="Cost center" max_length="32" name="cost_center" reference="cmn_cost_center" type="reference"/>
+        <element attributes="encode_utf8=false" label="Service" max_length="32" name="cmdb_ci" reference="cmdb_ci_service" type="reference"/>
+        <index name="index">
+            <element name="cmdb_ci"/>
+        </index>
+        <index name="index2">
+            <element name="cost_center"/>
+        </index>
+    </element>
+</database>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="rank_configuration" label="Rank Configuration" language="en" table="global_rank_index">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>rank_configuration</element>
+            <help/>
+            <hint>Select the rank configuration that is associated to this source table</hint>
+            <label>Rank Configuration</label>
+            <language>en</language>
+            <name>global_rank_index</name>
+            <plural>Rank Configurations</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2026-04-08 17:22:44</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Rank Configuration</sys_name>
+            <sys_package display_value="Global Ranking Application" source="com.snc.sdlc.ranking">c8af8f76934c8710e21b313efaba10c3</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Backup Global">fcb6f56f9344c310e21b313efaba10a7</sys_scope>
+            <sys_update_name>sys_documentation_global_rank_index_rank_configuration_en</sys_update_name>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2026-04-08 17:22:44</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

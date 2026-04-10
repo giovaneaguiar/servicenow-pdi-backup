@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="close_demand" label="Close Demand" language="en" table="dmn_demand">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>close_demand</element>
+            <help/>
+            <hint>The options for closing a Demand are available only when the value of the Type field is set as Project</hint>
+            <label>Close Demand</label>
+            <language>en</language>
+            <name>dmn_demand</name>
+            <plural>Close Demands</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2026-04-08 17:27:17</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Close Demand</sys_name>
+            <sys_package display_value="Demand Management" source="com.snc.demand_management">2fdf0b7a934c8710e21b313efaba1043</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Backup Global">fcb6f56f9344c310e21b313efaba10a7</sys_scope>
+            <sys_update_name>sys_documentation_dmn_demand_close_demand_en</sys_update_name>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2026-04-08 17:27:17</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

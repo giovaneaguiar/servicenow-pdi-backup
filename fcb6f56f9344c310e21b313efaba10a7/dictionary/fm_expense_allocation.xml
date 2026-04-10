@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="7abf07f6934c8710e21b313efaba1094" label="Expense Allocation" max_length="40" name="fm_expense_allocation" type="collection">
+        <element attributes="edge_encryption_enabled=true" hint="year-month expense was generated" label="Month" max_length="40" name="month" type="string"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" hint="field used to group common expense allocations when users don't need to see detailed lines" label="Summary type" max_length="40" name="summary_type" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Run Business" value="run_business"/>
+                <element inactive_on_update="false" label="Grow Business" value="grow_business"/>
+                <element inactive_on_update="false" label="Transform Business" value="transform_business"/>
+            </choice>
+        </element>
+        <element dependent="target_table" hint="target record for the summary" label="Target" max_length="32" name="target" type="document_id"/>
+        <element attributes="base_start=true" hint="target table for target field" label="Target table" max_length="80" name="target_table" type="table_name"/>
+        <element attributes="edge_encryption_enabled=true" label="Date" max_length="40" name="date" type="glide_date"/>
+        <element attributes="encode_utf8=false" hint="rule the created this expense" label="Allocation rule" max_length="32" name="allocation_rule" reference="fm_expense_allocation_rule" reference_cascade_rule="clear" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:getNextObjNumberPadded();" display="true" label="Number" max_length="40" name="number" type="string"/>
+        <element default="global" label="Domain" max_length="32" name="sys_domain" type="domain_id"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" hint="category of expense" label="Category" max_length="40" name="category" type="string">
+            <choice>
+                <element inactive_on_update="false" label="hardware" value="hardware"/>
+                <element inactive_on_update="false" label="software" value="software"/>
+                <element inactive_on_update="false" label="Labor" value="labor"/>
+            </choice>
+        </element>
+        <element attributes="omit_sys_original=true" hint="total amount of expenses for this month, target, source combination" label="Amount" max_length="20" name="amount" type="currency"/>
+        <element attributes="encode_utf8=false" hint="expense that tiggered this allocation" label="Expense line" max_length="32" name="expense_line" reference="fm_expense_line" reference_cascade_rule="delete" type="reference"/>
+        <index name="index">
+            <element name="allocation_rule"/>
+        </index>
+        <index name="index2">
+            <element name="expense_line"/>
+        </index>
+        <index name="index3">
+            <element name="sys_domain"/>
+        </index>
+        <index name="index4">
+            <element name="target"/>
+        </index>
+    </element>
+</database>

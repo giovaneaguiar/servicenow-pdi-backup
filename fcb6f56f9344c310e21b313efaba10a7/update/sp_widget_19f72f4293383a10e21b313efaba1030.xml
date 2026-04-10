@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_widget">
+    <sp_widget action="INSERT_OR_UPDATE">
+        <category>custom</category>
+        <client_script><![CDATA[api.controller=function() {
+  /* widget controller */
+  var c = this;
+
+};]]></client_script>
+        <controller_as>c</controller_as>
+        <css>.number {
+  font-weight: 700;
+  color: #3f51b5;
+  font-style: Bold;
+  font-size: 40px;
+  line-height: 125%;
+  letter-spacing: 0px;
+  vertical-align: middle;
+
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 3px;
+  color: black; 
+  font-size: 0.9em;
+}
+
+.form-group div {
+  font-size: 1em;
+  word-wrap: break-word;
+}
+
+h4 {
+  margin-top: 25px;
+  color: #3f51b5; 
+  font-weight: bold;
+}
+
+hr {
+  margin-top: 5px;
+  margin-bottom: 15px;
+}
+
+
+.panel {
+  margin-top: 15px;
+}
+
+.table {
+  margin-top: 10px;
+}</css>
+        <data_table>sp_instance</data_table>
+        <demo_data/>
+        <description/>
+        <docs/>
+        <field_list/>
+        <has_preview>false</has_preview>
+        <id>ic_request_view</id>
+        <internal>false</internal>
+        <link><![CDATA[function link(scope, element, attrs, controller) {
+  
+}]]></link>
+        <name>IC - Solicitação</name>
+        <option_schema/>
+        <public>false</public>
+        <roles/>
+        <script><![CDATA[(function() {
+	data.sys_id = $sp.getParameter('sys_id') || options.sys_id;
+	data.table = 'u_projeto_ic'; 
+
+	if (!data.sys_id) {
+		data.error = "Sys ID não fornecido na URL.";
+		return;
+	}
+
+	var grProject = new GlideRecord(data.table); 
+	if (!grProject.get(data.sys_id)) {
+		data.error = "Registro não encontrado ou você não tem permissão para vê-lo.";
+		return;
+	}
+
+	data.number = grProject.getDisplayValue('u_number'); 
+	data.title = grProject.getDisplayValue('u_titulo_projeto'); 
+	data.orientador = grProject.getDisplayValue('u_orientador');
+	data.edital = grProject.getDisplayValue('u_edital'); 
+	data.areaComite = grProject.getDisplayValue('u_area_comite');
+	data.status = grProject.getDisplayValue('u_status'); 
+
+	data.alunoVaga = {};
+
+	try {
+		var grAnswers = new GlideRecord('question_answer');
+		grAnswers.addQuery('parent_id', data.sys_id);           
+		grAnswers.addQuery('parent_table_name', data.table);  
+
+		while (grAnswers.next()) {
+			// Pega o nome interno da variável (ex: 'aluno_nome', 'vaga_tipo')
+			var question_name = grAnswers.item_option_new.name.toString();
+			// Pega o valor
+			var question_value = grAnswers.getDisplayValue('value'); 
+
+
+			// Adiciona ao objeto
+			data.alunoVaga[question_name] = question_value;
+			console.log(data.alunoVaga[question_name]);
+		}
+
+
+
+	} catch(e) {
+		gs.logError("Erro ao processar question_answer no widget: " + e);
+		data.mrvsError = "Erro ao carregar dados da vaga/aluno.";
+	}
+
+})();]]></script>
+        <servicenow>false</servicenow>
+        <sys_class_name>sp_widget</sys_class_name>
+        <sys_created_by>giovane.aguiar</sys_created_by>
+        <sys_created_on>2025-10-26 21:49:41</sys_created_on>
+        <sys_id>19f72f4293383a10e21b313efaba1030</sys_id>
+        <sys_mod_count>66</sys_mod_count>
+        <sys_name>IC - Solicitação</sys_name>
+        <sys_package display_value="Global" source="global">global</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Backup Global">fcb6f56f9344c310e21b313efaba10a7</sys_scope>
+        <sys_update_name>sp_widget_19f72f4293383a10e21b313efaba1030</sys_update_name>
+        <sys_updated_by>giovane.aguiar</sys_updated_by>
+        <sys_updated_on>2025-11-09 02:04:33</sys_updated_on>
+        <template><![CDATA[<div class="">
+  <div class="panel-body">
+
+    <div ng-if="data.error" class="alert alert-danger" role="alert">
+      {{data.error}}
+    </div>
+
+    <div ng-if="!data.error">
+
+      <p class="number">
+        Projeto {{data.number}}
+      </p>
+      <hr/>
+      <div class="row">
+        <div class="col-md-8 col-sm-12 form-group">
+          <label><strong>Status</strong></label>
+          <div>{{data.status || 'N/A'}}</div>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-md-12 col-sm-12 form-group">
+          <label><strong>Título do Projeto</strong></label>
+          <div>{{data.title || 'N/A'}}</div>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-md-6 col-sm-12 form-group">
+          <label><strong>Orientador</strong></label>
+          <div>{{data.orientador || 'N/A'}}</div>
+        </div>
+        <div class="col-md-6 col-sm-12 form-group">
+          <label><strong>Edital</strong></label>
+          <div>{{data.edital || 'N/A'}}</div>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-md-6 col-sm-12 form-group">
+          <label><strong>Área do Comitê</strong></label>
+          <div>{{data.areaComite || 'N/A'}}</div>
+        </div>
+      </div>
+      <h4 class="m-t-lg">Vagas e Alunos</h4>
+      <hr/>
+      
+      <div ng-if="data.mrvsError" class="alert alert-warning" role="alert">
+        {{data.mrvsError}}
+      </div>
+      
+      <div ng-if="!data.mrvsError && data.alunoVaga" class="row section-content">
+        <div class="col-md-4 col-sm-6 form-group">
+          <label>Tipo da Vaga</label>
+          <div>{{data.alunoVaga.vaga_tipo || 'N/A'}}</div>
+        </div>
+        <div class="col-md-4 col-sm-6 form-group">
+          <label>Nome do Aluno</label>
+          <div>{{data.alunoVaga.aluno_nome || 'N/A'}}</div>
+        </div>
+        <div class="col-md-4 col-sm-6 form-group">
+          <label>CPF do Aluno</label>
+          <div>{{data.alunoVaga.aluno_cpf || 'N/A'}}</div>
+        </div>
+        <div class="col-md-4 col-sm-6 form-group">
+          <label>E-mail do Aluno</label>
+          <div>{{data.alunoVaga.aluno_email || 'N/A'}}</div>
+        </div>
+        <div class="col-md-4 col-sm-6 form-group">
+          <label>Curso do Aluno</label>
+          <div>{{data.alunoVaga.aluno_curso || 'N/A'}}</div>
+        </div>
+        <div class="col-md-4 col-sm-6 form-group">
+          <label>Matrícula do Aluno</label>
+          <div>{{data.alunoVaga.aluno_matricula || 'N/A'}}</div>
+        </div>
+        <div class="col-md-12 form-group">
+          <label>Endereço Completo do Aluno</label>
+          <div>{{data.alunoVaga.aluno_endereco_completo || 'N/A'}}</div>
+        </div>
+      </div>
+      
+      </div>
+  </div>
+</div>]]></template>
+    </sp_widget>
+    <sys_es_latest_script action="INSERT_OR_UPDATE">
+        <id>19f72f4293383a10e21b313efaba1030</id>
+        <sys_created_by>giovane.aguiar</sys_created_by>
+        <sys_created_on>2025-10-26 21:49:40</sys_created_on>
+        <sys_id>2ff7e70693383a10e21b313efaba10af</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>giovane.aguiar</sys_updated_by>
+        <sys_updated_on>2025-10-26 21:49:40</sys_updated_on>
+        <table>sp_widget</table>
+        <use_es_latest>true</use_es_latest>
+    </sys_es_latest_script>
+</record_update>

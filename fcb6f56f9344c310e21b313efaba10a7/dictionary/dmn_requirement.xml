@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" audit="true" db_object_id="84efcb7a934c8710e21b313efaba107a" extends="planned_task" label="Requirement" max_length="40" name="dmn_requirement" type="collection">
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Type" max_length="40" name="type" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Stakeholder" sequence="5" value="stakeholder"/>
+                <element inactive_on_update="false" label="Business" sequence="1" value="business"/>
+                <element inactive_on_update="false" label="Transition" sequence="6" value="transition"/>
+                <element inactive_on_update="false" label="Solution (Functional)" sequence="2" value="fsolution"/>
+                <element inactive_on_update="false" label="Solution (Non-Functional)" sequence="3" value="nfsolution"/>
+                <element inactive_on_update="false" label="Quality" sequence="4" value="quality"/>
+            </choice>
+        </element>
+        <element attributes="encode_utf8=false" label="Business Service" max_length="32" name="cmdb_ci_service" reference="cmdb_ci_service" type="reference"/>
+        <element attributes="encode_utf8=false" default="javascript:gs.getUserID()" label="Owner" max_length="32" name="owner" reference="sys_user" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" label="Expectation" max_length="80" name="expectation" type="string"/>
+        <element attributes="encode_utf8=false" default="javascript:gs.getUserID()" label="Source" max_length="32" name="source" reference="sys_user" type="reference"/>
+    </element>
+</database>

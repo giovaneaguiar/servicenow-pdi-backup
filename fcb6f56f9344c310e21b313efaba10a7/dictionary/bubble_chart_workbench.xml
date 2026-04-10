@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true,update_synch=true" db_object_id="04df873a934c8710e21b313efaba10c2" extends="sys_metadata" label="Bubble Workbench" max_length="40" name="bubble_chart_workbench" type="collection">
+        <element label="Top left label" max_length="100" name="top_left_label" type="translated_text"/>
+        <element label="Top left color" max_length="40" name="top_left_color" type="color"/>
+        <element label="Top right color" max_length="40" name="top_right_color" type="color"/>
+        <element attributes="base_start=true" label="Table" max_length="80" name="table" type="table_name"/>
+        <element label="Quadrant label color" max_length="40" name="quadrant_label_color" type="color"/>
+        <element label="Name" max_length="100" name="name" type="translated_text"/>
+        <element label="X Label" max_length="100" name="x_axis_label" type="translated_text"/>
+        <element label="Top right label" max_length="100" name="top_right_label" type="translated_text"/>
+        <element label="Z Label" max_length="100" name="z_axis_label" type="translated_text"/>
+        <element label="Y Label" max_length="100" name="y_axis_label" type="translated_text"/>
+        <element label="Bottom right label" max_length="100" name="bottom_right_label" type="translated_text"/>
+        <element label="Bottom left color" max_length="40" name="bottom_left_color" type="color"/>
+        <element label="Bottom right color" max_length="40" name="bottom_right_color" type="color"/>
+        <element label="Bottom left label" max_length="100" name="bottom_left_label" type="translated_text"/>
+        <element attributes="edge_encryption_enabled=true" label="List View" max_length="80" name="list_view" type="string"/>
+        <element label="Default" max_length="40" name="isdefault" type="boolean"/>
+    </element>
+</database>

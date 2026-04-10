@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true,update_synch=true" db_object_id="c8cf8bf6934c8710e21b313efaba10ad" extends="sys_metadata" label="Rate Type" max_length="40" name="rate_type" type="collection">
+        <element attributes="encode_utf8=false" default="global" hint="Rate Type being overridden by the current record" label="Overrides" max_length="32" name="sys_overrides" reference="rate_type" type="reference"/>
+        <element default="true" hint="Indicates whether the Rate Type is active or not" label="Active" max_length="40" name="active" type="boolean"/>
+        <element attributes="edge_encryption_enabled=true" label="Description" max_length="4000" name="description" type="string"/>
+        <element default="global" hint="Domain to which the rate type belongs" label="Domain" max_length="32" name="sys_domain" type="domain_id"/>
+        <element attributes="edge_encryption_enabled=true" display="true" label="Name" mandatory="true" max_length="40" name="name" type="string"/>
+        <index name="index">
+            <element name="sys_domain"/>
+        </index>
+        <index name="index2">
+            <element name="sys_overrides"/>
+        </index>
+    </element>
+</database>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="9bcf073a934c8710e21b313efaba1018" label="Time Card Daily" max_length="40" name="time_card_daily" type="collection">
+        <element attributes="edge_encryption_enabled=true" hint="Time card daily date" label="Date" max_length="40" name="date" type="glide_date"/>
+        <element attributes="encode_utf8=false" hint="Time card associated with this time card daily" label="Time card" max_length="32" name="time_card" reference="time_card" reference_cascade_rule="delete" type="reference"/>
+        <element label="Time worked" max_length="15" name="time_worked" type="decimal"/>
+        <index name="index">
+            <element name="time_card"/>
+        </index>
+    </element>
+</database>

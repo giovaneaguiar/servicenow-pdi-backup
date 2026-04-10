@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" audit="true" db_object_id="f2df477a934c8710e21b313efaba10f9" label="Portfolio Project Goal" max_length="40" name="pm_portfolio_goal" type="collection">
+        <element attributes="edge_encryption_enabled=true" display="true" label="Short description" max_length="80" name="short_description" type="string"/>
+        <element attributes="encode_utf8=false" label="Actual goal" max_length="32" name="goal" reference="goal" type="reference"/>
+        <element default="global" hint="Domain to which the portfolio goal belongs" label="Domain" max_length="32" name="sys_domain" type="domain_id"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" default="pending" label="State" max_length="40" name="state" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Pending" sequence="1" value="pending"/>
+                <element inactive_on_update="false" label="Achieved" sequence="2" value="achieved"/>
+                <element inactive_on_update="false" label="Not Achieved" sequence="3" value="not_achieved"/>
+            </choice>
+        </element>
+        <index name="index">
+            <element name="goal"/>
+        </index>
+        <index name="index2">
+            <element name="sys_domain"/>
+        </index>
+    </element>
+</database>

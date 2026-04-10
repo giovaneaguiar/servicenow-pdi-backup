@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true,update_synch=true" db_object_id="ffcf473a934c8710e21b313efaba1062" extends="sys_metadata" label="Timeline Visualization" max_length="40" name="roadmap_page" type="collection">
+        <element default="8" label="Max lanes per road" max_length="40" name="max_lanes_per_road" type="integer"/>
+        <element default="100" label="Max lanes" max_length="40" name="max_lanes" type="integer"/>
+        <element attributes="base_start=true" hint="If there is another mapping table (e.g. M2N) to get panels per the lane table " label="Relationship table" max_length="80" name="lane_item_mapper_table" type="table_name"/>
+        <element dependent="lane_table" hint="Field containing lane name" label="Lane name" max_length="80" name="lane_name" type="field_name"/>
+        <element dependent="item_table" hint="Field pointing lane it belongs to" label="Relationship field" max_length="80" name="lane_to_item_map_key" type="field_name"/>
+        <element attributes="base_start=true" hint="Table to get names for the lanes" label="Lane table" max_length="80" name="lane_table" type="table_name"/>
+        <element default="#FF9933" label="Color 2" max_length="40" name="color2_val" type="color"/>
+        <element default="#7FBF7F" label="Color 1" max_length="40" name="color1_val" type="color"/>
+        <element default="#FF4D4D" label="Color 4" max_length="40" name="color4_val" type="color"/>
+        <element hint="Name of the roadmap page (shown in upper left)" label="Name" mandatory="true" max_length="40" name="name" type="translated_field"/>
+        <element attributes="base_start=true" hint="Table to get names for the panels" label="Panel table" mandatory="true" max_length="80" name="item_table" type="table_name"/>
+        <element default="#B8DBFF" label="Color 3" max_length="40" name="color3_val" type="color"/>
+        <element default="2" label="Max fetch duration 2d" max_length="40" name="max_fetch_duration_2d" type="integer"/>
+        <element default="2" label="Max fetch duration" max_length="40" name="max_fetch_duration" type="integer"/>
+        <element default="99" label="Max items per lane 2d" max_length="40" name="max_items_per_lane_2d" type="integer"/>
+        <element default="12" label="Min 2d months" max_length="40" name="min_2d_months" type="integer"/>
+        <element default="500" label="Max items per lane" max_length="40" name="max_items_per_lane" type="integer"/>
+        <element default="12" label="Min 3d months" max_length="40" name="min_3d_months" type="integer"/>
+        <element choice="1" default="1" hint="Pick the starting month for the quarter in a year" label="Reporting start" max_length="40" name="quarter_start_month" type="integer">
+            <choice>
+                <element inactive_on_update="false" label="Jan" sequence="1" value="1"/>
+                <element inactive_on_update="false" label="Apr" sequence="4" value="4"/>
+                <element inactive_on_update="false" label="Jul" sequence="7" value="7"/>
+                <element inactive_on_update="false" label="Oct" sequence="10" value="10"/>
+            </choice>
+        </element>
+        <element hint="Field to use for color selection" label="Panel color key" mandatory="true" max_length="40" name="item_color_key" type="choice">
+            <choice/>
+        </element>
+        <element attributes="allow_order=true" dependent="item_table" hint="Add conditions for restricting the items" label="Panel condition" max_length="4000" name="item_conditions" type="conditions"/>
+        <element attributes="allow_order=true" dependent="lane_condition_table" hint="Add conditions for restricting the Lanes" label="Lane condition" max_length="4000" name="lane_conditions" type="conditions"/>
+        <element default="true" hint="Show the slider" label="Show slider" max_length="40" name="show_slider" type="boolean"/>
+        <element attributes="types=glide_date_time;glide_date" dependent="item_table" hint="Date time field to be used for placing panel on the roadmap" label="Panel date" mandatory="true" max_length="80" name="item_date_field" type="field_name"/>
+        <element dependent="item_table" hint="Field containing panel description" label="Panel name" mandatory="true" max_length="80" name="item_short_description" type="field_name"/>
+        <element attributes="base_start=true" hint="Field to get the table on which the lane conditions should be based" label="Lane condition table" max_length="80" name="lane_condition_table" type="table_name"/>
+        <element hint="When selected, sets this as the default roadmap for the item table" label="Default" max_length="40" name="isdefault" type="boolean"/>
+    </element>
+</database>

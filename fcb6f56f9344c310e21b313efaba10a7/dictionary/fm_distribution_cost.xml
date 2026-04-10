@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="f8cf4ff6934c8710e21b313efaba1095" extends="fm_recurring_rate_card" label="Distribution Cost" max_length="40" name="fm_distribution_cost" type="collection">
+        <element attributes="encode_utf8=false" label="Distribution rule" mandatory="true" max_length="32" name="distribution_rule" reference="fm_distribution_cost_rule" reference_qual="active=true" type="reference"/>
+        <index name="index">
+            <element name="distribution_rule"/>
+        </index>
+    </element>
+</database>

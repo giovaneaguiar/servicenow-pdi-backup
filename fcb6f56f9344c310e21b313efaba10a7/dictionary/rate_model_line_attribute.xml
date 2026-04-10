@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" audit="true" db_object_id="6500d73e934c8710e21b313efaba10a6" label="Rate Line Attribute" max_length="40" name="rate_model_line_attribute" type="collection">
+        <element attributes="edge_encryption_enabled=true" hint="Specify a value for this rate model entity attribute" label="Value" max_length="400" name="value" type="string"/>
+        <element attributes="encode_utf8=false" hint="Select a rate model line" label="Rate line" mandatory="true" max_length="32" name="rate_model_line" reference="rate_model_line" type="reference"/>
+        <element attributes="encode_utf8=false" display="true" hint="Select a rate model entity attribute" label="Rate model attribute" mandatory="true" max_length="32" name="rate_model_entity_attribute" reference="rate_model_entity_attribute" reference_qual="javascript:'rate_model='+current.rate_model_line.rate_model" type="reference"/>
+        <index name="index">
+            <element name="rate_model_entity_attribute"/>
+        </index>
+        <index name="index2">
+            <element name="rate_model_line"/>
+        </index>
+    </element>
+</database>

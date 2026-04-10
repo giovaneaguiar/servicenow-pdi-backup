@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="13ffcbfa934c8710e21b313efaba105d" label="Plan Viewer" max_length="40" name="itfm_plan_viewer" type="collection">
+        <element attributes="show_condition_count=true" dependent="table" label="Filters" max_length="1000" name="condition" type="conditions"/>
+        <element attributes="encode_utf8=false" display="true" hint="Plan Viewer" label="Plan Viewer" mandatory="true" max_length="32" name="viewer" reference="sys_user" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" default="itfm_plan_item" hint="Plan Item" label="Table" max_length="40" name="table" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Plan Item" sequence="1" value="itfm_plan_item"/>
+            </choice>
+        </element>
+        <element label="Domain" max_length="32" name="sys_domain" type="domain_id"/>
+        <element label="Description" max_length="80" name="description" type="wide_text"/>
+        <element hint="Enable to view only Promoted Plans" label="View Only Promoted Plans" max_length="40" name="promoted_plan" type="boolean"/>
+        <index name="index">
+            <element name="sys_domain"/>
+        </index>
+        <index name="index2">
+            <element name="viewer"/>
+        </index>
+    </element>
+</database>

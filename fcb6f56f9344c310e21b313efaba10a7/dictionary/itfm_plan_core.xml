@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true,live_feed=true" db_object_id="26ffc7fa934c8710e21b313efaba10f6" label="Plan Core" max_length="40" name="itfm_plan_core" type="collection">
+        <element label="Description" max_length="4000" name="description" type="wide_text"/>
+        <element choice="3" default="javascript:current.getTableName();" label="Class" max_length="80" name="sys_class_name" type="sys_class_name">
+            <choice/>
+        </element>
+        <element label="Final" max_length="40" name="final" read_only="true" read_only_option="strict_read_only" type="boolean"/>
+        <element attributes="encode_utf8=false" label="Budget Key" mandatory="true" max_length="32" name="plan_key" reference="itfm_plan_key" reference_qual="javascript:new ITFM_Planning().getPlanKeyHavingPlanner(current.plan_definition)" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" display="true" label="Name" mandatory="true" max_length="128" name="name" type="string"/>
+        <element dependent="related_table" label="Related Record" max_length="32" name="related_id" type="document_id"/>
+        <element attributes="encode_utf8=false" hint="Parent Plan" label="Parent Plan" max_length="32" name="parent_plan" reference="itfm_plan_core" type="reference"/>
+        <element attributes="encode_utf8=false" default="javascript:new SNC.FMCurrency().getGlobalCurrencyCode()" label="Budget Currency" mandatory="true" max_length="32" name="currency" reference="fx_currency" reference_qual="active=true" type="reference"/>
+        <element attributes="encode_utf8=false" label="Budget Definition" mandatory="true" max_length="32" name="plan_definition" reference="itfm_plan_definition" type="reference"/>
+        <element attributes="base_start=true" label="Related Table" max_length="80" name="related_table" type="table_name"/>
+        <element attributes="encode_utf8=false" hint="Origin Plan" label="Origin Plan" max_length="32" name="origin_plan" read_only="true" read_only_option="strict_read_only" reference="itfm_plan_core" type="reference"/>
+        <index name="index">
+            <element name="currency"/>
+        </index>
+        <index name="index2">
+            <element name="origin_plan"/>
+        </index>
+        <index name="index3">
+            <element name="parent_plan"/>
+        </index>
+        <index name="index4">
+            <element name="plan_definition"/>
+        </index>
+        <index name="index5">
+            <element name="plan_key"/>
+        </index>
+        <index name="index6">
+            <element name="related_id"/>
+        </index>
+        <index name="index7">
+            <element name="sys_class_name"/>
+        </index>
+    </element>
+</database>

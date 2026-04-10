@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="1c00533e934c8710e21b313efaba1004" label="Plan Template Column" max_length="40" name="itfm_plan_template_column" type="collection">
+        <element attributes="encode_utf8=false" hint="Budget Definition" label="Budget Definition" mandatory="true" max_length="32" name="plan_definition" reference="itfm_plan_definition" type="reference"/>
+        <element default="10" hint="Display Order" label="Display Order" max_length="40" name="order" type="integer"/>
+        <element hint="Plan Item Column as key Identifier" label="Budget Key Identifier" max_length="40" name="key" type="boolean"/>
+        <element label="System Tagged Column" max_length="40" name="sys_tagged_column" type="boolean"/>
+        <element attributes="allow_null=true,allow_references=true,table=itfm_plan_item" display="true" label="Plan Item Column" max_length="80" name="column" type="field_name"/>
+        <index name="index">
+            <element name="plan_definition"/>
+        </index>
+    </element>
+</database>

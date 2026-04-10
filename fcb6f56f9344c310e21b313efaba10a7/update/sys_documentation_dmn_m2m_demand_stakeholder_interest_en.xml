@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="interest" label="Level of Interest" language="en" table="dmn_m2m_demand_stakeholder">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>interest</element>
+            <help/>
+            <hint/>
+            <label>Level of Interest</label>
+            <language>en</language>
+            <name>dmn_m2m_demand_stakeholder</name>
+            <plural>Level of Interests</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2026-04-08 17:23:49</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Level of Interest</sys_name>
+            <sys_package display_value="Demand Management" source="com.snc.demand_management">2fdf0b7a934c8710e21b313efaba1043</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Backup Global">fcb6f56f9344c310e21b313efaba10a7</sys_scope>
+            <sys_update_name>sys_documentation_dmn_m2m_demand_stakeholder_interest_en</sys_update_name>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2026-04-08 17:23:49</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

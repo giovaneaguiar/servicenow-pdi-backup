@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="30af03b6934c8710e21b313efaba1019" label="Diagnostics Execution" max_length="40" name="adt_execution" type="collection">
+        <element attributes="encode_utf8=false" hint="Parent execution for fix scripts" label="Failed Diagnostic Execution" max_length="32" name="parent_failure" reference="adt_execution_log" type="reference"/>
+        <element attributes="encode_utf8=false" label="Diagnostic" max_length="32" name="adt_diagnostic" reference="adt_diagnostic" reference_cascade_rule="delete" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" default="not_executing" label="Execution Status" max_length="40" name="execution_status" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Executing" sequence="1" value="executing"/>
+                <element inactive_on_update="false" label="Not Executing" sequence="2" value="not_executing"/>
+            </choice>
+        </element>
+        <element attributes="encode_utf8=false" label="Progress Worker" max_length="32" name="sys_execution_tracker" reference="sys_execution_tracker" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" default="diagnostic_run" label="Type" max_length="40" name="type" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Diagnostic Run" sequence="1" value="diagnostic_run"/>
+                <element inactive_on_update="false" label="Fix Script Run" sequence="2" value="fix_script_run"/>
+            </choice>
+        </element>
+        <element attributes="encode_utf8=false" label="Last completed execution" max_length="32" name="last_completed_execution_log" reference="adt_execution_log" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" label="Criteria" max_length="1000" name="entity_ids" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Ended At" max_length="40" name="ended_at" type="glide_date_time"/>
+        <element attributes="encode_utf8=false" label="Execution Log" max_length="32" name="adt_execution_log" reference="adt_execution_log" type="reference"/>
+        <index name="index">
+            <element name="adt_diagnostic"/>
+        </index>
+        <index name="index2">
+            <element name="adt_execution_log"/>
+        </index>
+        <index name="index3">
+            <element name="last_completed_execution_log"/>
+        </index>
+        <index name="index4">
+            <element name="parent_failure"/>
+        </index>
+        <index name="index5">
+            <element name="sys_execution_tracker"/>
+        </index>
+    </element>
+</database>

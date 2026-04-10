@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" audit="true" db_object_id="9900573e934c8710e21b313efaba10a5" label="Rate Model" max_length="40" name="rate_model" type="collection">
+        <element hint="Select this to include Rate Types in the rate model." label="Rate type" max_length="40" name="rate_type" type="boolean"/>
+        <element label="Description" max_length="250" name="description" type="wide_text"/>
+        <element hint="Select to make this as the default rate model. There can be only one default rate model and gets assigned to a new project or demand." label="Default" max_length="40" name="is_default" type="boolean"/>
+        <element attributes="edge_encryption_enabled=true" display="true" label="Name" mandatory="true" max_length="40" name="name" type="string"/>
+        <element default="true" hint="Select to make this rate model active. Only active rate models can be selected for a project or demand." label="Active" max_length="40" name="active" type="boolean"/>
+        <element attributes="encode_utf8=false" default="javascript:new SNC.FMCurrency().getFunctionalCurrency()" hint="Specify the currency used as the base currency for the rate model." label="Currency" max_length="32" name="currency" reference="fx_currency" reference_qual_condition="active=true" type="reference"/>
+        <element attributes="encode_utf8=false" label="Rate model context" mandatory="true" max_length="32" name="rate_model_transaction_entity" read_only="true" read_only_option="client_script_modifiable" reference="rate_model_transaction_entity" type="reference"/>
+        <index name="index">
+            <element name="currency"/>
+        </index>
+        <index name="index2">
+            <element name="rate_model_transaction_entity"/>
+        </index>
+    </element>
+</database>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="69ef03ba934c8710e21b313efaba105b" label="Resource Allocation Daily" max_length="40" name="resource_allocation_daily" type="collection">
+        <element attributes="encode_utf8=false" label="Task" max_length="32" name="task" reference="task" type="reference"/>
+        <element attributes="encode_utf8=false" label="User event" max_length="32" name="user_event" reference="user_calendar_event" type="reference"/>
+        <element default="0" label="Hours" max_length="15" name="hours" type="decimal"/>
+        <element label="Actual hourly rate" max_length="15" name="actual_hourly_rate" read_only="true" read_only_option="client_script_modifiable" type="decimal"/>
+        <element attributes="encode_utf8=false" label="Allocated cost rate line" max_length="32" name="allocated_cost_rate_line" read_only="true" read_only_option="client_script_modifiable" reference="rate_model_line" type="reference"/>
+        <element attributes="no_sort=true,slushbucket_ref_no_expand=true" label="Time card list" max_length="1024" name="time_card_list" reference="time_card" reference_cascade_rule="clear" type="glide_list"/>
+        <element label="Actual cost" max_length="15" name="actual_cost" read_only="true" read_only_option="client_script_modifiable" type="decimal"/>
+        <element default="0" label="Actual person days" max_length="15" name="actual_man_days" type="decimal"/>
+        <element attributes="encode_utf8=false" label="User" max_length="32" name="user" reference="sys_user" type="reference"/>
+        <element attributes="encode_utf8=false" label="Allocation" max_length="32" name="allocation" reference="resource_allocation" reference_cascade_rule="delete_no_workflow" type="reference"/>
+        <element label="Allocated hourly rate" max_length="15" name="allocated_hourly_rate" read_only="true" read_only_option="client_script_modifiable" type="decimal"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" choice_field="category" choice_table="time_card" default="task_work" label="Type" max_length="40" name="type" type="string">
+            <choice/>
+        </element>
+        <element default="global" hint="Domain to which the resource_allocation_daily belongs" label="Domain" max_length="32" name="sys_domain" type="domain_id"/>
+        <element label="Allocated cost" max_length="15" name="allocated_cost" read_only="true" read_only_option="client_script_modifiable" type="decimal"/>
+        <element default="0" label="Actual fte" max_length="15" name="actual_fte" type="decimal"/>
+        <element attributes="encode_utf8=false" label="Top task" max_length="32" name="top_task" read_only="true" read_only_option="client_script_modifiable" reference="planned_task" type="reference"/>
+        <element default="0" label="Person Days" max_length="15" name="man_days" type="decimal"/>
+        <element label="Actual conversion rate" max_length="40" name="actual_conversion_rate" read_only="true" read_only_option="client_script_modifiable" type="float"/>
+        <element attributes="edge_encryption_enabled=true" label="Name" max_length="130" name="name" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Notes" max_length="1000" name="notes" type="string"/>
+        <element attributes="encode_utf8=false" label="Actual cost rate line" max_length="32" name="actual_cost_rate_line" read_only="true" read_only_option="client_script_modifiable" reference="rate_model_line" type="reference"/>
+        <element choice="3" default="1" label="Booking type" max_length="40" name="booking_type" type="integer">
+            <choice>
+                <element inactive_on_update="false" label="Hard" sequence="1" value="1"/>
+                <element inactive_on_update="false" label="Soft" sequence="2" value="2"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" label="Date" mandatory="true" max_length="40" name="date" type="glide_date"/>
+        <element default="0" label="Actual hours" max_length="15" name="actual_hours" type="decimal"/>
+        <element default="0" label="Fte" max_length="15" name="fte" type="decimal"/>
+        <element label="Allocated conversion rate" max_length="40" name="allocated_conversion_rate" read_only="true" read_only_option="client_script_modifiable" type="float"/>
+        <index name="index">
+            <element name="actual_cost_rate_line"/>
+        </index>
+        <index name="index2">
+            <element name="allocated_cost_rate_line"/>
+        </index>
+        <index name="index3">
+            <element name="allocation"/>
+        </index>
+        <index name="index4">
+            <element name="top_task"/>
+        </index>
+        <index name="index5">
+            <element name="sys_domain"/>
+        </index>
+        <index name="index6">
+            <element name="task"/>
+        </index>
+        <index name="index7">
+            <element name="user"/>
+        </index>
+        <index name="index8">
+            <element name="user_event"/>
+        </index>
+    </element>
+</database>

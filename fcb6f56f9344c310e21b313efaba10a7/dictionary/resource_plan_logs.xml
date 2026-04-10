@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="8defcf7a934c8710e21b313efaba1028" label="Resource Plan Logs" max_length="40" name="resource_plan_logs" type="collection">
+        <element attributes="encode_utf8=false" label="Action by" max_length="32" name="action_by" read_only="true" read_only_option="client_script_modifiable" reference="sys_user" type="reference"/>
+        <element choice="1" hint="Booking type associated with the Action" label="Booking type" max_length="40" name="booking_type" read_only="true" read_only_option="client_script_modifiable" type="integer">
+            <choice>
+                <element inactive_on_update="false" label="Soft" sequence="2" value="2"/>
+                <element inactive_on_update="false" label="Hard" sequence="1" value="1"/>
+            </choice>
+        </element>
+        <element attributes="encode_utf8=false" label="Exception User" max_length="32" name="user" read_only="true" read_only_option="client_script_modifiable" reference="sys_user" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" label="Message" max_length="2000" name="message" read_only="true" read_only_option="client_script_modifiable" type="string"/>
+        <element attributes="edge_encryption_enabled=true" hint="To Date associated with the Action" label="To Date" max_length="40" name="end_date" read_only="true" read_only_option="client_script_modifiable" type="glide_date"/>
+        <element default="global" hint="Domain to which the resource_plan_logs belongs" label="Domain" max_length="32" name="sys_domain" type="domain_id"/>
+        <element default="0" label="Exception Count" max_length="40" name="exception_count" read_only="true" read_only_option="client_script_modifiable" type="integer"/>
+        <element attributes="encode_utf8=false" label="Parent" max_length="32" name="parent" reference="resource_plan_logs" type="reference"/>
+        <element attributes="encode_utf8=false" display="true" label="Resource Plan" mandatory="true" max_length="32" name="resource_plan" read_only="true" read_only_option="client_script_modifiable" reference="resource_plan" reference_cascade_rule="delete_no_workflow" type="reference"/>
+        <element hint="Hours that were allocated for the Action" label="Allocated hours" max_length="15" name="allocated_hours" read_only="true" read_only_option="client_script_modifiable" type="decimal"/>
+        <element attributes="edge_encryption_enabled=true" hint="From Date associated with the Action" label="From Date" max_length="40" name="start_date" read_only="true" read_only_option="client_script_modifiable" type="glide_date"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" label="Action" max_length="40" name="action" read_only="true" read_only_option="client_script_modifiable" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Hours Updated" sequence="12" value="hours_updated"/>
+                <element inactive_on_update="false" label="Allocation Replaced" sequence="16" value="allocation_replaced"/>
+                <element inactive_on_update="false" label="Allocated (Resource Finder)" sequence="4" value="allocated_from_finder"/>
+                <element inactive_on_update="false" label="Confirmed For Specific Period" sequence="20" value="confirmed_for_specific_period"/>
+                <element inactive_on_update="false" label="Requested Extension" sequence="8" value="extension_requested"/>
+                <element inactive_on_update="false" label="Plan Hours Updated" sequence="24" value="resource_plan_planned_hours_updated"/>
+                <element inactive_on_update="false" label="Resource Plan Moved" sequence="13" value="resource_plan_moved"/>
+                <element inactive_on_update="false" label="Confirmed" sequence="1" value="confirmed"/>
+                <element inactive_on_update="false" label="Allocation Shifted" sequence="17" value="allocation_shifted"/>
+                <element inactive_on_update="false" label="Completed" sequence="5" value="completed"/>
+                <element inactive_on_update="false" label="Requested" sequence="21" value="requested"/>
+                <element inactive_on_update="false" label="Extension Allocated" sequence="9" value="extension_completed"/>
+                <element inactive_on_update="false" label="Requested Hours Updated" sequence="25" value="requested_hours_updated"/>
+                <element inactive_on_update="false" label="Task Moved" sequence="14" value="task_moved"/>
+                <element inactive_on_update="false" label="Allocated" sequence="2" value="allocated"/>
+                <element inactive_on_update="false" label="Allocation Deleted" sequence="18" value="allocation_deleted"/>
+                <element inactive_on_update="false" label="Cancelled" sequence="6" value="cancelled"/>
+                <element inactive_on_update="false" label="Allocated For Specific Period" sequence="22" value="allocated_for_specific_period"/>
+                <element inactive_on_update="false" label="Resource Plan Extended" sequence="10" value="extended"/>
+                <element inactive_on_update="false" label="Time Card Approved" sequence="26" value="time_card_Approved"/>
+                <element inactive_on_update="false" label="Resource Plan Replaced" sequence="15" value="resource_plan_replaced"/>
+                <element inactive_on_update="false" label="Confirmed (Resource Finder)" sequence="3" value="confirmed_from_finder"/>
+                <element inactive_on_update="false" label="Rejected" sequence="19" value="rejected"/>
+                <element inactive_on_update="false" label="Booking Type Updated" sequence="7" value="booking_type_updated"/>
+                <element inactive_on_update="false" label="Resource Plan Reduced" sequence="23" value="resource_plan_reduced"/>
+                <element inactive_on_update="false" label="Allocation Deleted" sequence="11" value="allocation_deleted"/>
+                <element inactive_on_update="false" label="Time Card Recalled" sequence="27" value="time_card_Recalled"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" choice="3" label="Action Status" max_length="40" name="action_status" read_only="true" read_only_option="client_script_modifiable" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Successful" sequence="1" value="successful"/>
+                <element inactive_on_update="false" label="Warning" sequence="2" value="warning"/>
+                <element inactive_on_update="false" label="Failed" sequence="3" value="failed"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Allocation type" max_length="40" name="allocation_type" read_only="true" read_only_option="client_script_modifiable" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Full" sequence="1" value="full"/>
+                <element inactive_on_update="false" label="Partial" sequence="2" value="partial"/>
+            </choice>
+        </element>
+        <element default="0" hint="Hours that were not allocated for the Action" label="Failed to Allocate (hours)" max_length="15" name="unallocated_hours" read_only="true" read_only_option="client_script_modifiable" type="decimal"/>
+        <index name="index">
+            <element name="action_by"/>
+        </index>
+        <index name="index2">
+            <element name="parent"/>
+        </index>
+        <index name="index3">
+            <element name="resource_plan"/>
+        </index>
+        <index name="index4">
+            <element name="sys_domain"/>
+        </index>
+        <index name="index5">
+            <element name="user"/>
+        </index>
+    </element>
+</database>

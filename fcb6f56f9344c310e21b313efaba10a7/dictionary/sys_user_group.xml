@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="all_tables.text_index_translations=true,allow_data_replicate=true,forcePrimaryKeyOrdering=true,ih_process_sync_enabled=true,iterativeDelete=true,kagami_csindex_enabled=true,slushbucket_omit_embedded=true" db_object_id="8b4fca20c811221055906c7518aa2d7d" defaultsort="-1" label="Group" max_length="40" name="sys_user_group" text_index="true" type="collection">
+        <element attributes="omit_sys_original=true" default="0" hint="Default hourly rate used to calculate costs for tasks assigned to this group" label="Hourly rate" max_length="20" name="hourly_rate" type="currency"/>
+    </element>
+</database>

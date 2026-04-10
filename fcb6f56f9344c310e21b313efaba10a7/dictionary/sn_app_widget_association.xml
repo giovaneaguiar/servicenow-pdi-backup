@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="46005b3e934c8710e21b313efaba1009" label="Widget association" max_length="40" name="sn_app_widget_association" type="collection">
+        <element default="100" hint="Specify the order in which you want the widgets to be displayed." label="Order" max_length="10" name="order" type="integer"/>
+        <element dependent="association_table" hint="Select the record you want to associate the widget to" label="Association ID" mandatory="true" max_length="32" name="association_id" type="document_id"/>
+        <element default="true" hint="Check this property to include this widget by default" label="Include by default" max_length="40" name="include_default" type="boolean"/>
+        <element attributes="base_start=true" label="Association table" mandatory="true" max_length="80" name="association_table" type="table_name"/>
+        <element hint="Select to display widget on the card." label="Display on card" max_length="40" name="display_on_card" type="boolean"/>
+        <element default="global" label="Domain" max_length="32" name="sys_domain" type="domain_id"/>
+        <element attributes="encode_utf8=false" display="true" label="Widget" mandatory="true" max_length="32" name="widget" reference="sn_app_widget" reference_cascade_rule="delete" type="reference"/>
+        <index name="index">
+            <element name="association_id"/>
+        </index>
+        <index name="index2">
+            <element name="sys_domain"/>
+        </index>
+        <index name="index3">
+            <element name="widget"/>
+        </index>
+    </element>
+</database>

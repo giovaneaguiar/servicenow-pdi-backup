@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="2bef4bba934c8710e21b313efaba103a" label="Resource Event Color" max_length="40" name="resource_event_color" type="collection">
+        <element attributes="edge_encryption_enabled=true" choice="3" choice_field="category" choice_table="time_card" label="Type" max_length="40" name="type" type="string">
+            <choice/>
+        </element>
+        <element attributes="encode_utf8=false" default="global" hint="Resource event color being overridden by the current record" label="Overrides" max_length="32" name="sys_overrides" reference="resource_event_color" type="reference"/>
+        <element default="global" hint="Domain to which the resource_event_color belongs" label="Domain" max_length="32" name="sys_domain" type="domain_id"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Event Type" max_length="40" name="event_type" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Time off" sequence="1" value="time_off"/>
+                <element inactive_on_update="false" label="Task" sequence="5" value="task"/>
+                <element inactive_on_update="false" label="Appointment" sequence="2" value="appointment"/>
+                <element inactive_on_update="false" label="Meeting" sequence="3" value="meeting"/>
+                <element inactive_on_update="false" label="Phone call" sequence="4" value="call"/>
+            </choice>
+        </element>
+        <element attributes="encode_utf8=false" label="Color" max_length="32" name="color" reference="sys_report_color" type="reference"/>
+        <index name="index">
+            <element name="color"/>
+        </index>
+        <index name="index2">
+            <element name="sys_domain"/>
+        </index>
+        <index name="index3">
+            <element name="sys_overrides"/>
+        </index>
+    </element>
+</database>

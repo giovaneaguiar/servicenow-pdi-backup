@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true,update_synch=true" db_object_id="1c00533e934c8710e21b313efaba1080" label="Planning Data Source Field Map" max_length="40" name="itfm_plan_data_source_field_map" type="collection">
+        <element attributes="base_start=true" hint="The transaction table the plan item column refers to" label="Transactional table" max_length="80" name="table" type="table_name"/>
+        <element attributes="allow_references=true" dependent="itfm_data_source.table" label="Datasource field" max_length="80" name="field_name" type="field_name"/>
+        <element attributes="encode_utf8=false" label="Data source" max_length="32" name="itfm_data_source" reference="itfm_data_source" type="reference"/>
+        <element attributes="allow_null=true,allow_references=true,table=itfm_plan_item" label="Plan Item Column" max_length="80" name="plan_item_column" type="field_name"/>
+        <element attributes="allow_null=true,allow_references=true" dependent="table" label="Mapped to transaction field" max_length="80" name="txn_field_name" type="field_name"/>
+        <index name="index">
+            <element name="itfm_data_source"/>
+        </index>
+    </element>
+</database>

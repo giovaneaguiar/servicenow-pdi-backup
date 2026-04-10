@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="4aef43ba934c8710e21b313efaba10ed" label="Resource Aggregate Monthly" max_length="40" name="resource_aggregate_monthly" type="collection">
+        <element default="global" hint="Domain to which the resource_aggregate_monthly belongs" label="Domain" max_length="32" name="sys_domain" type="domain_id"/>
+        <element attributes="edge_encryption_enabled=true" label="Month starts on" max_length="40" name="month_starts_on" type="glide_date"/>
+        <element default="0" label="Hours" max_length="15" name="hours" type="decimal"/>
+        <element attributes="encode_utf8=false" label="Task" max_length="32" name="task" reference="task" reference_cascade_rule="delete" type="reference"/>
+        <element attributes="encode_utf8=false" label="User" max_length="32" name="user" reference="sys_user" reference_cascade_rule="delete_no_workflow" type="reference"/>
+        <element default="0" label="Person Days" max_length="15" name="man_days" type="decimal"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" choice_field="category" choice_table="resource_aggregate_daily" label="Category" max_length="40" name="category" type="string">
+            <choice/>
+        </element>
+        <element attributes="edge_encryption_enabled=true" choice="3" choice_field="parent_category" choice_table="resource_aggregate_daily" default="allocated" label="Parent category" max_length="40" name="parent_category" type="string">
+            <choice/>
+        </element>
+        <element label="FTE" max_length="15" name="fte" type="decimal"/>
+        <index name="index">
+            <element name="sys_domain"/>
+        </index>
+        <index name="index2">
+            <element name="task"/>
+        </index>
+        <index name="index3">
+            <element name="user"/>
+        </index>
+    </element>
+</database>

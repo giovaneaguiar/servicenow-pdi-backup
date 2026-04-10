@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="functional_currency" label="Functional currency" language="en" table="benefit_plan">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>functional_currency</element>
+            <help/>
+            <hint/>
+            <label>Functional currency</label>
+            <language>en</language>
+            <name>benefit_plan</name>
+            <plural>Functional currencies</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2026-04-08 17:24:39</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Functional currency</sys_name>
+            <sys_package display_value="PPM Standard" source="com.snc.financial_planning_pmo">c0bf4bb6934c8710e21b313efaba1037</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Backup Global">fcb6f56f9344c310e21b313efaba10a7</sys_scope>
+            <sys_update_name>sys_documentation_benefit_plan_functional_currency_en</sys_update_name>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2026-04-08 17:24:39</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

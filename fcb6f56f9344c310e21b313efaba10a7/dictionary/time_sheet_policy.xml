@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="8bcfc33a934c8710e21b313efaba1089" label="Time Sheet Policy" max_length="40" name="time_sheet_policy" type="collection">
+        <element label="Allow blank time cards" max_length="40" name="allow_blank_time_cards" type="boolean"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Project time approver" max_length="40" name="project_time_approver" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Both" sequence="4" value="both"/>
+                <element inactive_on_update="false" label="Auto" sequence="1" value="auto"/>
+                <element inactive_on_update="false" label="Project Manager" sequence="2" value="project_manager"/>
+                <element inactive_on_update="false" label="User Manager" sequence="3" value="user_manager"/>
+            </choice>
+        </element>
+        <element label="Auto create time card on planned task update" max_length="40" name="auto_create_on_task_update" type="boolean"/>
+        <element default="30" hint="Indicate the number of days until which the timesheet policy can be recalled" label="Recall period allowed (days)" max_length="40" name="recall_period_allowed" type="integer"/>
+        <element default="true" hint="When set to true time cards will be auto created through the scheduled job 'Auto Generate Time cards'" label="Auto create time cards every week" max_length="40" name="auto_generate_time_cards" type="boolean"/>
+        <element default="true" hint="Allow the recall of the timesheet policy" label="Allow recall" max_length="40" name="allow_recall" type="boolean"/>
+        <element label="Default Policy" max_length="40" name="is_default" read_only="true" read_only_option="client_script_modifiable" type="boolean"/>
+        <element attributes="encode_utf8=false" default="global" hint="Time sheet policy being overridden by the current record" label="Overrides" max_length="32" name="sys_overrides" reference="time_sheet_policy" type="reference"/>
+        <element default="40" label="Maximum hours per week" max_length="15" name="max_hours_per_week" type="decimal"/>
+        <element default="24" label="Maximum hours per day" max_length="15" name="max_hours_per_day" type="decimal"/>
+        <element label="Auto fill time card with time worked entries" max_length="40" name="auto_fill_from_time_worked" type="boolean"/>
+        <element attributes="encode_utf8=false" label="Default rate type" max_length="32" name="default_rate_type" reference="rate_type" type="reference"/>
+        <element default="global" hint="Domain to which the time sheet policy belongs" label="Domain" max_length="32" name="sys_domain" type="domain_id"/>
+        <element attributes="edge_encryption_enabled=true" display="true" label="Name" mandatory="true" max_length="40" name="name" type="string"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Non-project time approver" max_length="40" name="non_project_time_approver" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Auto" sequence="1" value="auto"/>
+                <element inactive_on_update="false" label="User Manager" sequence="2" value="user_manager"/>
+            </choice>
+        </element>
+        <element default="7" label="Week starts on" max_length="40" name="week_starts_on" type="day_of_week"/>
+        <element hint="This is to control whether or not the Rate type field is shown on the time card form, the time worked form, and the worker portal" label="Allow multiple rate types" max_length="40" name="allow_multiple_rate_types" type="boolean"/>
+        <index name="index">
+            <element name="default_rate_type"/>
+        </index>
+        <index name="index2">
+            <element name="sys_domain"/>
+        </index>
+        <index name="index3">
+            <element name="sys_overrides"/>
+        </index>
+    </element>
+</database>

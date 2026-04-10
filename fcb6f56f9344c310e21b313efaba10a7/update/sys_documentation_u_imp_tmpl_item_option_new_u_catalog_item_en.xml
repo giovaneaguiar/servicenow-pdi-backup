@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="u_catalog_item" label="Catalog item" language="en" table="u_imp_tmpl_item_option_new">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>u_catalog_item</element>
+            <help/>
+            <hint/>
+            <label>Catalog item</label>
+            <language>en</language>
+            <name>u_imp_tmpl_item_option_new</name>
+            <plural>Catalog items</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2025-10-23 20:35:29</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Catalog item</sys_name>
+            <sys_package display_value="Global" source="global">global</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Backup Global">fcb6f56f9344c310e21b313efaba10a7</sys_scope>
+            <sys_update_name>sys_documentation_u_imp_tmpl_item_option_new_u_catalog_item_en</sys_update_name>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2025-10-23 20:35:29</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

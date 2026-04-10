@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="accf0ff6934c8710e21b313efaba102e" label="Relationship Path" max_length="40" name="fm_relationship_path" type="collection">
+        <element hint="traverse all parent classes with valid relationship type(s)" label="All parent classes" max_length="40" name="all_parent_classes" type="boolean"/>
+        <element attributes="base_start=true,base_table=cmdb_ci" choice="1" label="Child class" mandatory="true" max_length="80" name="child_class" type="table_name">
+            <choice/>
+        </element>
+        <element hint="enable all relationships between classes" label="All relationships" max_length="40" name="all_relationships" type="boolean"/>
+        <element attributes="base_start=true,base_table=cmdb_ci" choice="1" label="Parent class" mandatory="true" max_length="80" name="parent_class" type="table_name">
+            <choice/>
+        </element>
+        <element default="true" hint="enable/disable processing of this relationship path" label="Active" max_length="40" name="active" type="boolean"/>
+        <element attributes="encode_utf8=false" hint="type of relationship to use" label="Relationship type" max_length="32" name="relationship_type" reference="cmdb_rel_type" type="reference"/>
+        <index name="index">
+            <element name="relationship_type"/>
+        </index>
+    </element>
+</database>

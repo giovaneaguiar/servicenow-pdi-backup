@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="8aef83ba934c8710e21b313efaba1078" label="Resource Aggregate Daily" max_length="40" name="resource_aggregate_daily" type="collection">
+        <element attributes="edge_encryption_enabled=true" label="Date" max_length="40" name="date" type="glide_date"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Category" max_length="40" name="category" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Project Allocated" sequence="3" value="project_allocated"/>
+                <element inactive_on_update="false" label="Non Project Actual" sequence="7" value="non_project_actual"/>
+                <element inactive_on_update="false" label="Project Confirmed" sequence="4" value="project_confirmed"/>
+                <element inactive_on_update="false" label="Non-project Time" sequence="5" value="non_project_time"/>
+                <element inactive_on_update="false" label="Capacity" sequence="1" value="capacity"/>
+                <element inactive_on_update="false" label="Project Actual" sequence="6" value="project_actual"/>
+                <element inactive_on_update="false" label="Availability" sequence="2" value="availability"/>
+            </choice>
+        </element>
+        <element default="global" hint="Domain to which the resource_aggregate_daily belongs" label="Domain" max_length="32" name="sys_domain" type="domain_id"/>
+        <element attributes="encode_utf8=false" label="User" max_length="32" name="user" reference="sys_user" reference_cascade_rule="delete_no_workflow" type="reference"/>
+        <element attributes="encode_utf8=false" label="Task" max_length="32" name="task" reference="task" reference_cascade_rule="delete" type="reference"/>
+        <element default="0" label="Person Days" max_length="15" name="man_days" type="decimal"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" default="allocated" label="Parent category" max_length="40" name="parent_category" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Availability" sequence="3" value="availability"/>
+                <element inactive_on_update="false" label="Capacity" sequence="4" value="capacity"/>
+                <element inactive_on_update="false" label="Allocated" sequence="1" value="allocated"/>
+                <element inactive_on_update="false" label="Actual" sequence="2" value="actual"/>
+            </choice>
+        </element>
+        <element default="0" label="Hours" max_length="15" name="hours" type="decimal"/>
+        <index name="index">
+            <element name="sys_domain"/>
+        </index>
+        <index name="index2">
+            <element name="task"/>
+        </index>
+        <index name="index3">
+            <element name="user"/>
+        </index>
+    </element>
+</database>

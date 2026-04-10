@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true,ignore_delete_children=true" audit="true" db_object_id="cc905ff6938c8710e21b313efaba1069" extends="rm_release" label="Scrum release" max_length="40" name="rm_release_scrum" type="collection">
+        <element default="true" hint="Indicates whether the Planning Board should run in task mode or story mode" label="Story has tasks" max_length="40" name="story_has_tasks" type="boolean"/>
+        <element default="0" hint="Sum of capacity of all groups associated to the release" label="Release capacity (points)" max_length="40" name="release_capacity" type="integer"/>
+        <element attributes="encode_utf8=false" hint="The default team associated with this release" label="Default team" max_length="32" name="default_team" reference="scrum_pp_team" reference_qual="javascript:'sys_idIN'+ScrumSecurityManager.getReleaseDotDefaultTeam(current).join(',')" type="reference"/>
+    </element>
+</database>

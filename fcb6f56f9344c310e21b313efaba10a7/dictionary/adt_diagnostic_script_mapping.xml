@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true,update_synch=true" db_object_id="f0afcf76934c8710e21b313efaba10e2" label="Diagonstics and Script Mapping" max_length="40" name="adt_diagnostic_script_mapping" type="collection">
+        <element attributes="encode_utf8=false" label="Diagnostics Script" mandatory="true" max_length="32" name="adt_script" reference="adt_script" reference_cascade_rule="delete" type="reference"/>
+        <element attributes="encode_utf8=false" label="Diagnostic" mandatory="true" max_length="32" name="adt_diagnostic" reference="adt_diagnostic" reference_cascade_rule="delete" type="reference"/>
+        <element label="Order" max_length="40" name="order" type="integer"/>
+        <index name="index">
+            <element name="adt_diagnostic"/>
+        </index>
+        <index name="index2">
+            <element name="adt_script"/>
+        </index>
+    </element>
+</database>

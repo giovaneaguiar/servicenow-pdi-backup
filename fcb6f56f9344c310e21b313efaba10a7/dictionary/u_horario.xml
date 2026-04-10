@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="de0df538937f2e10e21b313efaba1064" label="Horário" max_length="40" name="u_horario" type="collection">
+        <element label="Usuário" max_length="32" name="u_usuario" reference="u_usuario_academico" type="reference"/>
+        <element label="Horário Início" max_length="40" name="u_horario_inicio" type="glide_time"/>
+        <element label="Disciplina" max_length="100" name="u_disciplina" type="string_full_utf8"/>
+        <element label="Horário Fim" max_length="40" name="u_horario_fim" type="glide_time"/>
+        <element label="Sala" max_length="100" name="u_sala" type="string_full_utf8"/>
+        <element choice="1" label="Dia da Semana" max_length="40" name="u_dia_da_semana" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Sábado" value="sabado"/>
+                <element inactive_on_update="false" label="Domingo" value="domingo"/>
+                <element inactive_on_update="false" label="Terça" value="terça"/>
+                <element inactive_on_update="false" label="Sexta" value="sexta"/>
+                <element inactive_on_update="false" label="Quarta" value="quarta"/>
+                <element inactive_on_update="false" label="Segunda" value="segunda"/>
+                <element inactive_on_update="false" label="Quinta" value="quinta"/>
+            </choice>
+        </element>
+        <index name="index">
+            <element name="u_usuario"/>
+        </index>
+    </element>
+</database>

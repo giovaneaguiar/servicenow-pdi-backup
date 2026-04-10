@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="6f1057be934c8710e21b313efaba1018" extends="baseline_core" label="Status Report Baseline" max_length="40" name="project_status_report_baseline" read_only="true" read_only_option="client_script_modifiable" type="collection">
+        <element label="Resource data" max_length="8000" name="resource_data" type="json"/>
+        <element label="Cost data" max_length="8000" name="cost_data" type="json"/>
+        <element attributes="encode_utf8=false" label="Project" max_length="32" name="project" reference="pm_project" reference_cascade_rule="delete" type="reference"/>
+        <element attributes="encode_utf8=false" label="Status report" max_length="32" name="status_report" reference="project_status" reference_cascade_rule="delete" type="reference"/>
+        <index name="index">
+            <element name="project"/>
+        </index>
+        <index name="index2">
+            <element name="status_report"/>
+        </index>
+    </element>
+</database>

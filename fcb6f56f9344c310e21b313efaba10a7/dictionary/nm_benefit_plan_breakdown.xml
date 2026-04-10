@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="3c10977e934c8710e21b313efaba10cd" label="Non-monetary Benefit Plan Breakdown" max_length="40" name="nm_benefit_plan_breakdown" type="collection">
+        <element attributes="edge_encryption_enabled=true" choice="3" default="requirement" label="Breakdown type" mandatory="true" max_length="40" name="breakdown_type" read_only="true" read_only_option="strict_read_only" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Task" sequence="2" value="task"/>
+                <element inactive_on_update="false" label="Program" sequence="3" value="program"/>
+                <element inactive_on_update="false" label="Requirement" sequence="1" value="requirement"/>
+            </choice>
+        </element>
+        <element label="Entered benefit" max_length="15" name="estimated_benefit" type="decimal"/>
+        <element attributes="encode_utf8=false" label="Program" max_length="32" name="program" read_only="true" read_only_option="strict_read_only" reference="pm_program" type="reference"/>
+        <element attributes="encode_utf8=false" label="Task" max_length="32" name="task" read_only="true" read_only_option="strict_read_only" reference="task" reference_cascade_rule="delete" type="reference"/>
+        <element default="global" hint="Domain to which the breakdown belongs" label="Domain" max_length="32" name="sys_domain" type="domain_id"/>
+        <element label="Actual benefit" max_length="15" name="actual_benefit" type="decimal"/>
+        <element attributes="encode_utf8=false" label="Fiscal period" mandatory="true" max_length="32" name="fiscal_period" read_only="true" read_only_option="strict_read_only" reference="fiscal_period" type="reference"/>
+        <element calculation="(function calculatedFieldValue(current) { return current.estimated_benefit - current.actual_benefit; })(current);" default="0" label="Variance" max_length="15" name="variance" read_only="true" read_only_option="strict_read_only" type="decimal" virtual="true"/>
+        <element attributes="encode_utf8=false" label="Portfolio" max_length="32" name="portfolio" read_only="true" read_only_option="strict_read_only" reference="pm_portfolio" type="reference"/>
+        <element attributes="encode_utf8=false" label="Benefit plan" max_length="32" name="benefit_plan" read_only="true" read_only_option="strict_read_only" reference="benefit_plan" reference_cascade_rule="delete" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" choice_field="measure" choice_table="benefit_plan" label="Measure" max_length="40" name="measure" type="string">
+            <choice/>
+        </element>
+        <index name="index">
+            <element name="benefit_plan"/>
+        </index>
+        <index name="index2">
+            <element name="fiscal_period"/>
+        </index>
+        <index name="index3">
+            <element name="portfolio"/>
+        </index>
+        <index name="index4">
+            <element name="program"/>
+        </index>
+        <index name="index5">
+            <element name="sys_domain"/>
+        </index>
+        <index name="index6">
+            <element name="task"/>
+        </index>
+    </element>
+</database>

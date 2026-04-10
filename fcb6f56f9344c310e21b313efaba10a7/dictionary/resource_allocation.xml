@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="96efc3ba934c8710e21b313efaba10b7" label="Resource Allocation" max_length="40" name="resource_allocation" type="collection">
+        <element attributes="edge_encryption_enabled=true" default="javascript:getNextObjNumberPadded();" display="true" label="Number" max_length="40" name="number" type="string"/>
+        <element attributes="omit_sys_original=true" label="Assigned cost" max_length="20" name="assigned_cost" read_only="true" read_only_option="client_script_modifiable" type="currency"/>
+        <element default="global" hint="Domain to which the resource_allocation belongs" label="Domain" max_length="32" name="sys_domain" type="domain_id"/>
+        <element label="FTE" max_length="15" name="requested_fte" type="decimal"/>
+        <element attributes="edge_encryption_enabled=true" label="End date" mandatory="true" max_length="40" name="end_date" type="glide_date"/>
+        <element attributes="edge_encryption_enabled=true" label="Distribution type" max_length="40" name="distribution_type" read_only="true" read_only_option="client_script_modifiable" type="string"/>
+        <element label="Requested hours" max_length="15" name="requested_hours" type="decimal"/>
+        <element attributes="omit_sys_original=true" label="Actual cost" max_length="20" name="actual_cost" read_only="true" read_only_option="client_script_modifiable" type="currency"/>
+        <element attributes="edge_encryption_enabled=true" label="Start date" mandatory="true" max_length="40" name="start_date" type="glide_date"/>
+        <element default="0" label="Actual hours" max_length="15" name="actual_hours" read_only="true" read_only_option="client_script_modifiable" type="decimal"/>
+        <element label="Person Days" max_length="15" name="requested_man_days" type="decimal"/>
+        <element attributes="encode_utf8=false" label="Task" max_length="32" name="task" read_only="true" read_only_option="client_script_modifiable" reference="task" type="reference"/>
+        <element attributes="omit_sys_original=true" label="Requested cost" max_length="20" name="requested_cost" read_only="true" read_only_option="client_script_modifiable" type="currency"/>
+        <element label="Assigned hours" max_length="15" name="assigned_hours" read_only="true" read_only_option="client_script_modifiable" type="decimal"/>
+        <index name="index">
+            <element name="sys_domain"/>
+        </index>
+        <index name="index2">
+            <element name="task"/>
+        </index>
+    </element>
+</database>

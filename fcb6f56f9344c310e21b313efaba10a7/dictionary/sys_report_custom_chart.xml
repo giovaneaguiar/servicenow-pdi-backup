@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true,update_synch=true" db_object_id="58909ff6938c8710e21b313efaba10fc" extends="sys_metadata" label="Custom Chart" max_length="40" name="sys_report_custom_chart" type="collection">
+        <element default="12" label="Other threshold" max_length="40" name="other_threshold" type="integer"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" default="bar" label="Type" max_length="40" name="type" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Pie Chart" sequence="2" value="pie"/>
+                <element inactive_on_update="false" label="Bar Chart" sequence="1" value="bar"/>
+                <element inactive_on_update="false" label="Line Chart" sequence="3" value="line"/>
+                <element inactive_on_update="false" label="Bar Chart (Horizontal)" sequence="1" value="horizontal_bar"/>
+                <element inactive_on_update="false" label="Pareto chart" sequence="4" value="pareto"/>
+                <element inactive_on_update="false" label="Bar Chart (Vertical)" sequence="1" value="vertical_bar"/>
+                <element inactive_on_update="false" label="Script Generated" sequence="7" value="script"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" label="Name" max_length="100" name="name" type="string"/>
+        <element default="450" label="Height" max_length="40" name="height" type="integer"/>
+        <element array="true" attributes="record_watcher_blacklist=true" hint="Who can access this custom chart" label="Roles" max_length="255" name="roles" type="user_roles"/>
+        <element attributes="edge_encryption_enabled=true" hint="Label for the X Axis on the chart" label="X Axis Label" max_length="40" name="x_axis_label" type="string"/>
+        <element default="650" label="Width" max_length="40" name="width" type="integer"/>
+        <element label="Render script" max_length="8000" name="render_script" type="script_plain"/>
+        <element attributes="base_start=true" hint="Table to be used for generating URL's" label="Table" max_length="80" name="table" table_reference="true" type="table_name"/>
+        <element attributes="edge_encryption_enabled=true" hint="Label for the Y Axis on the chart" label="Y Axis Label" max_length="40" name="y_axis_label" type="string"/>
+        <element default="true" label="Active" max_length="40" name="active" type="boolean"/>
+    </element>
+</database>

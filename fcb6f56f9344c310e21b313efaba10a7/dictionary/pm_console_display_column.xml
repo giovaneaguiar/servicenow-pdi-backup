@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true,update_synch=true" db_object_id="1abfc3f6934c8710e21b313efaba108e" extends="sys_metadata" label="Planning Console Display Column" max_length="40" name="pm_console_display_column" type="collection">
+        <element label="Seeded" max_length="40" name="seeded" read_only="true" read_only_option="client_script_modifiable" type="boolean"/>
+        <element attributes="edge_encryption_enabled=true" default="75" label="Width" max_length="40" name="width" type="string"/>
+        <element label="Order" max_length="40" name="order" type="integer"/>
+        <element attributes="encode_utf8=false" default="global" hint="Console display column being overridden by the current record" label="Overrides" max_length="32" name="sys_overrides" reference="pm_console_display_column" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" label="JSON Column" max_length="40" name="json_column" type="string"/>
+        <element default="global" hint="Domain to which the pm_console_display_column belongs" label="Domain" max_length="32" name="sys_domain" type="domain_id"/>
+        <element default="true" label="Hidden" max_length="40" name="hidden" type="boolean"/>
+        <element attributes="encode_utf8=false" label="Header Column" max_length="32" name="header" reference="pm_console_display_column" type="reference"/>
+        <element default="true" label="Can Hide" max_length="40" name="can_hide" type="boolean"/>
+        <element label="Trigger recalculation" max_length="40" name="trigger_recalculation" type="boolean"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" label="Aggregate Type" max_length="40" name="aggregate_type" type="string">
+            <choice>
+                <element inactive_on_update="false" label="AVERAGE" sequence="2" value="avg"/>
+                <element inactive_on_update="false" label="SUM" sequence="1" value="sum"/>
+            </choice>
+        </element>
+        <element label="Fire BR on Save" max_length="40" name="fire_br" type="boolean"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" default="string" label="Type" max_length="40" name="type" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Percent Complete" sequence="9" value="percent_complete"/>
+                <element inactive_on_update="false" label="Choice" sequence="13" value="choice"/>
+                <element inactive_on_update="false" label="String" sequence="1" value="string"/>
+                <element inactive_on_update="false" label="Date" sequence="5" value="glide_date"/>
+                <element inactive_on_update="false" label="Reference" sequence="10" value="reference"/>
+                <element inactive_on_update="false" label="List" sequence="14" value="list"/>
+                <element inactive_on_update="false" label="Boolean" sequence="2" value="boolean"/>
+                <element inactive_on_update="false" label="Date Time" sequence="6" value="glide_date_time"/>
+                <element inactive_on_update="false" label="Decimal" sequence="11" value="decimal"/>
+                <element inactive_on_update="false" label="Dependencies" sequence="14" value="dependencies"/>
+                <element inactive_on_update="false" label="Integer" sequence="3" value="integer"/>
+                <element inactive_on_update="false" label="Duration" sequence="7" value="glide_duration"/>
+                <element inactive_on_update="false" label="Decoration" sequence="12" value="decoration"/>
+                <element inactive_on_update="false" label="Float" sequence="4" value="float"/>
+                <element inactive_on_update="false" label="Currency" sequence="8" value="currency"/>
+            </choice>
+        </element>
+        <element attributes="encode_utf8=false" label="Console" max_length="32" name="pm_console" reference="pm_console" reference_cascade_rule="delete_no_workflow" type="reference"/>
+        <element label="Sortable" max_length="40" name="sortable" type="boolean"/>
+        <element label="Include in ToolTip" max_length="40" name="tooltip" type="boolean"/>
+        <index name="index">
+            <element name="header"/>
+        </index>
+        <index name="index2">
+            <element name="pm_console"/>
+        </index>
+        <index name="index3">
+            <element name="sys_domain"/>
+        </index>
+        <index name="index4">
+            <element name="sys_overrides"/>
+        </index>
+    </element>
+</database>

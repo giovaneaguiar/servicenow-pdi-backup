@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="bottom_right_color" label="Bottom right color" language="en" table="bubble_chart_workbench">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>bottom_right_color</element>
+            <help/>
+            <hint/>
+            <label>Bottom right color</label>
+            <language>en</language>
+            <name>bubble_chart_workbench</name>
+            <plural>Bottom right colors</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2026-04-08 17:23:33</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Bottom right color</sys_name>
+            <sys_package display_value="Bubble Chart Workbench" source="com.snc.bubblechart_workbench">80df873a934c8710e21b313efaba10c0</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Backup Global">fcb6f56f9344c310e21b313efaba10a7</sys_scope>
+            <sys_update_name>sys_documentation_bubble_chart_workbench_bottom_right_color_en</sys_update_name>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2026-04-08 17:23:33</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

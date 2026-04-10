@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="8910d77e934c8710e21b313efaba10c2" extends="baseline_core" label="Resource Assignment Baseline" max_length="40" name="resource_assignment_baseline" read_only="true" read_only_option="client_script_modifiable" type="collection">
+        <element attributes="edge_encryption_enabled=true,ignore_filter_on_new=true,ts_weight=50" default="javascript:getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Start date" max_length="40" name="start_date" type="glide_date"/>
+        <element attributes="encode_utf8=false" label="Parent assignment" max_length="32" name="parent_assignment" reference="sn_plng_att_core_resource_assignment" type="reference"/>
+        <element attributes="encode_utf8=false" label="Top task" max_length="32" name="top_task" reference="planned_task" type="reference"/>
+        <element attributes="encode_utf8=false" label="Task" max_length="32" name="task" reference="task" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" label="End date" max_length="40" name="end_date" type="glide_date"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" choice_field="expense_type" choice_table="pm_project" label="Expense type" max_length="40" name="expense_type" type="string">
+            <choice/>
+        </element>
+        <element attributes="encode_utf8=false" label="Group" max_length="32" name="group_resource" reference="sys_user_group" type="reference"/>
+        <element attributes="encode_utf8=false" label="Resource" max_length="32" name="user_resource" reference="sys_user" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" choice_field="employee_type" choice_table="sn_employee_profile" label="Employee type" max_length="40" name="employee_type" type="string">
+            <choice/>
+        </element>
+        <element attributes="encode_utf8=false" label="Skill" max_length="32" name="skill" reference="cmn_skill" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" choice_field="resource_status" choice_table="sn_plng_att_core_resource_assignment" label="Resource status" max_length="40" name="resource_status" type="string">
+            <choice/>
+        </element>
+        <element attributes="encode_utf8=false" label="Role" max_length="32" name="role" reference="resource_role" type="reference"/>
+        <element attributes="encode_utf8=false,readonly_clickthrough=true" hint="Resource assignment origin" label="Resource Assignment Origin" max_length="32" name="resource_assignment_origin" read_only="true" read_only_option="client_script_modifiable" reference="sn_plng_att_core_resource_assignment" type="reference"/>
+        <index name="index">
+            <element name="group_resource"/>
+        </index>
+        <index name="index2">
+            <element name="parent_assignment"/>
+        </index>
+        <index name="index3">
+            <element name="resource_assignment_origin"/>
+        </index>
+        <index name="index4">
+            <element name="role"/>
+        </index>
+        <index name="index5">
+            <element name="skill"/>
+        </index>
+        <index name="index6">
+            <element name="task"/>
+        </index>
+        <index name="index7">
+            <element name="top_task"/>
+        </index>
+        <index name="index8">
+            <element name="user_resource"/>
+        </index>
+    </element>
+</database>

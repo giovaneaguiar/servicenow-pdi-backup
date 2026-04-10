@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true,update_synch=true" db_object_id="c9bf0fb6934c8710e21b313efaba10df" extends="sys_metadata" label="Portal board widget" max_length="40" name="planned_task_custom_console_widget" type="collection">
+        <element default="true" hint="This widget is active" label="Active" max_length="40" name="active" type="boolean"/>
+        <element default="100" hint="Order of Display" label="Order" max_length="40" name="order" type="integer"/>
+        <element attributes="edge_encryption_enabled=true" hint="Short description of the widget" label="Short description" max_length="160" name="short_description" type="string"/>
+        <element hint="If currency formatter is required" label="Formatter Required" max_length="40" name="formatter_required" type="boolean"/>
+        <element hint="Shows widget on Investment Portal boards" label="Display on board" max_length="40" name="display_on_board" type="boolean"/>
+        <element default="true" hint="Check this property to include this widget on new board" label="Include by default" max_length="40" name="include_default" type="boolean"/>
+        <element default="#BDC0C4" hint="Color" label="Color" max_length="40" name="color" type="color"/>
+        <element hint="Advanced / Scripted Widget" label="Scripted" max_length="40" name="scripted" type="boolean"/>
+        <element attributes="encode_utf8=false" hint="Parent widget" label="Parent widget" max_length="32" name="parent" reference="planned_task_custom_console_widget" reference_qual="javascript:new PortalBoardWidget().widgetParentFilter(current.getUniqueValue());" type="reference"/>
+        <element attributes="serializer=com.glide.script.TranslatedTextXMLSerializer" hint="Name of the Widget" label="Name" mandatory="true" max_length="80" name="name" type="translated_text"/>
+        <element attributes="table=dmn_demand,types=decimal;glide_date;integer;currency;glide_duration;percent_complete;" label="Demand aggregate column" max_length="80" name="demand_aggregate_column" type="field_name"/>
+        <element default="global" hint="Domain to which the member belongs" label="Domain" max_length="32" name="sys_domain" type="domain_id"/>
+        <element default="  // This script will return a string which is to be displayed on the widget.  &#13;  //Inputs given to API :  &#13;  //projectFilter: the project filter of the Portal board for which widget value is being calculated  &#13;  //demandFilter: the demand filter of the Portal board for which widget value is being calculated  &#13;  //projectClass: the project table of the Portal board for which widget value is being calculated to support teamspaces/extended tables &#13;  //demandClass: the demand table of the Portal board for which widget value is being calculated to support teamspaces/extended tables &#13;  //Output expected from API:  &#13;  // Only the string value is expected as the output  &#13;  // &#13;  // The script must follow the previously explained format and the return value should be string (inside double  &#13;  // quotes or single quotes) &#13;" hint="Script used" label="Script" max_length="4000" name="script" type="script"/>
+        <element attributes="base_start=true" default="dmn_demand" label="Demand table" max_length="80" name="demand_table" read_only="true" read_only_option="client_script_modifiable" type="table_name"/>
+        <element attributes="base_start=true" default="pm_project" label="Project table" max_length="80" name="project_table" read_only="true" read_only_option="client_script_modifiable" type="table_name"/>
+        <element dependent="demand_table" label="Additional demand filter" max_length="3500" name="demand_filter" type="conditions"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" default="COUNT" label="Aggregate type" max_length="40" name="aggregate_type" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Maximum" sequence="4" value="MAX"/>
+                <element inactive_on_update="false" label="Count" sequence="5" value="COUNT"/>
+                <element inactive_on_update="false" label="Sum" sequence="1" value="SUM"/>
+                <element inactive_on_update="false" label="Average" sequence="2" value="AVG"/>
+                <element inactive_on_update="false" label="Minimum" sequence="3" value="MIN"/>
+            </choice>
+        </element>
+        <element attributes="table=pm_project,types=decimal;glide_date;integer;currency;glide_duration;percent_complete;" label="Project aggregate column" max_length="80" name="project_aggregate_column" type="field_name"/>
+        <element default="true" hint="Hide label, and show only with color indicator" label="Show label" max_length="40" name="show_label" type="boolean"/>
+        <element dependent="project_table" label="Additional project filter" max_length="3500" name="project_filter" type="conditions"/>
+        <index name="index">
+            <element name="parent"/>
+        </index>
+        <index name="index2">
+            <element name="sys_domain"/>
+        </index>
+    </element>
+</database>

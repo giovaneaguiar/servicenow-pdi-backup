@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true,domain_master=rank_configuration" db_object_id="98af8f76934c8710e21b313efaba10c5" label="Global Rank Index" max_length="40" name="global_rank_index" type="collection">
+        <element attributes="encode_utf8=false" hint="Select the rank configuration that is associated to this source table" label="Rank Configuration" mandatory="true" max_length="32" name="rank_configuration" reference="rank_configuration" reference_cascade_rule="delete" type="reference" unique="true"/>
+        <element default="0" hint="Last compressed value for ranking" label="Last Compressed value" max_length="40" name="last_compressed_value" read_only="true" read_only_option="strict_read_only" type="longint"/>
+        <element default="100000" hint="Block Size for Ranking" label="Block Size" max_length="40" name="block_size" type="longint"/>
+        <element default="4000000000" hint="Last index generated" label="Last Index" max_length="40" name="last_index" read_only="true" read_only_option="strict_read_only" type="longint"/>
+        <index name="index">
+            <element name="rank_configuration"/>
+        </index>
+    </element>
+</database>

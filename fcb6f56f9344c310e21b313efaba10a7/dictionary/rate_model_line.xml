@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" audit="true" db_object_id="6900973e934c8710e21b313efaba10de" label="Rate Line" max_length="40" name="rate_model_line" type="collection">
+        <element attributes="encode_utf8=false" hint="Allows different rates for the same user" label="Rate type" max_length="32" name="rate_type" reference="rate_type" reference_qual="active=true" type="reference"/>
+        <element attributes="encode_utf8=false" hint="Assign a rate model to this rate mode line." label="Rate model" mandatory="true" max_length="32" name="rate_model" reference="rate_model" type="reference"/>
+        <element label="Exchange rate" max_length="40" name="exchange_rate" read_only="true" read_only_option="client_script_modifiable" type="float"/>
+        <element attributes="edge_encryption_enabled=true" hint="Specify the end date for this rate model line." label="End date" max_length="40" name="end_date" type="glide_date"/>
+        <element label="Weightage" max_length="40" name="weightage" read_only="true" read_only_option="client_script_modifiable" type="integer"/>
+        <element attributes="edge_encryption_enabled=true" label="Pattern" max_length="4000" name="pattern" read_only="true" read_only_option="client_script_modifiable" type="string"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:getNextObjNumberPadded();" display="true" label="Number" max_length="128" name="number" type="string"/>
+        <element attributes="omit_sys_original=true,serializer=com.glide.currency2.Currency2XMLSerializer" label="Rate in functional currency" max_length="32" name="rate_functional_currency" read_only="true" read_only_option="client_script_modifiable" type="currency2"/>
+        <element attributes="edge_encryption_enabled=true" hint="Specify start date of this rate model line." label="Start date" mandatory="true" max_length="40" name="start_date" type="glide_date"/>
+        <element label="Description" max_length="250" name="description" type="wide_text"/>
+        <element attributes="edge_encryption_enabled=true" label="Exchange rate date" max_length="40" name="exchange_rate_date" read_only="true" read_only_option="client_script_modifiable" type="glide_date"/>
+        <element attributes="omit_sys_original=true" hint="Specify the rate for this rate model line." label="Rate" mandatory="true" max_length="20" name="rate" type="currency"/>
+        <index name="index">
+            <element name="rate_functional_currency"/>
+        </index>
+        <index name="index2">
+            <element name="rate_model"/>
+        </index>
+        <index name="index3">
+            <element name="rate_type"/>
+        </index>
+    </element>
+</database>

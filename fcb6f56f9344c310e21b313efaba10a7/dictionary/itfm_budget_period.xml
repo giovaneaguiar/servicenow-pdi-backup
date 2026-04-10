@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="eeffc7fa934c8710e21b313efaba105f" label="Budget Period" max_length="40" name="itfm_budget_period" type="collection">
+        <element attributes="encode_utf8=false" display="true" label="Budget period" max_length="32" name="budget_period" reference="fiscal_period" reference_qual="fiscal_type=year^EQ" type="reference"/>
+        <element default="true" label="Open" max_length="40" name="open_flag" type="boolean"/>
+        <index name="index">
+            <element name="budget_period"/>
+        </index>
+    </element>
+</database>

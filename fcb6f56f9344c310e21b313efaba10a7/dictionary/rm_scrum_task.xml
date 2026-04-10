@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true,ignore_delete_children=true" audit="true" db_object_id="fd90d33a938c8710e21b313efaba101f" extends="rm_task" label="Scrum Task" max_length="40" name="rm_scrum_task" type="collection">
+        <element hint="Hours remaining to complete this task" label="Remaining hours" max_length="40" name="remaining_hours" type="integer"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" hint="The result of testing" label="Test result" max_length="40" name="test_result" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Pass" sequence="1" value="Pass"/>
+                <element inactive_on_update="false" label="Fail" sequence="2" value="Failed"/>
+                <element inactive_on_update="false" label="Skipped" sequence="3" value="Skipped"/>
+            </choice>
+        </element>
+        <element hint="Hours taken to complete this task" label="Actual hours" max_length="40" name="hours" type="integer"/>
+        <element attributes="encode_utf8=false" hint="Identifies the story that this task belongs to" label="Story" mandatory="true" max_length="32" name="story" read_only="true" read_only_option="strict_read_only" reference="rm_story" type="reference"/>
+        <element hint="Hours planned to complete this task" label="Planned hours" max_length="40" name="planned_hours" type="integer"/>
+        <element attributes="edge_encryption_enabled=true" hint="The reason for the task being blocked" label="Blocked reason" max_length="1000" name="blocked_reason" type="string"/>
+        <element hint="Indicates that this task is blocked" label="Blocked" max_length="40" name="blocked" type="boolean"/>
+    </element>
+</database>

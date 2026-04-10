@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="ef331a2cc891221055906c7518aa2db4" label="Expense Line" max_length="40" name="fm_expense_line" type="collection">
+        <element attributes="encode_utf8=false" hint="Rate type of the rate card that produced this expense line" label="Rate type" max_length="32" name="rate_type" read_only="true" read_only_option="strict_read_only" reference="rate_type" reference_qual="active=true" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" default="opex" hint="Type of expense" label="Expense type" max_length="40" name="expense_type" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Opex" sequence="2" value="opex"/>
+                <element inactive_on_update="false" label="Capex" sequence="1" value="capex"/>
+            </choice>
+        </element>
+        <element attributes="encode_utf8=false,readonly_clickthrough=true" hint="Rate card that produced this expense line" label="Rate Card" max_length="32" name="rate_card" reference="fm_rate_card" type="reference"/>
+        <element attributes="encode_utf8=false" label="Time card" max_length="32" name="time_card" read_only="true" read_only_option="client_script_modifiable" reference="time_card" type="reference"/>
+        <element label="Recalled" max_length="40" name="recalled" read_only="true" read_only_option="client_script_modifiable" type="boolean"/>
+        <element attributes="encode_utf8=false" label="Cost plan" max_length="32" name="cost_plan" reference="cost_plan" reference_qual="javascript: new FinancialsForPPM().getCostPlanQualifierForExpenseLine(current)" type="reference"/>
+        <index name="index">
+            <element name="rate_card"/>
+        </index>
+        <index name="index2">
+            <element name="time_card"/>
+        </index>
+        <index name="index3">
+            <element name="cost_plan"/>
+        </index>
+        <index name="index4">
+            <element name="rate_type"/>
+        </index>
+    </element>
+</database>

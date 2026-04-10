@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" audit="true" db_object_id="a590933a938c8710e21b313efaba10c8" label="Team" max_length="40" name="scrum_pp_team" type="collection">
+        <element attributes="encode_utf8=false" hint="The team owner" label="Manager" max_length="32" name="manager" reference="sys_user" reference_floats="true" reference_qual="roles=scrum_admin^ORroles=scrum_user" type="reference"/>
+        <element default="0" hint="Points of all members in team" label="Points" max_length="40" name="points" type="integer"/>
+        <element default="global" hint="Domain to which the scrum team belongs" label="Domain" max_length="32" name="sys_domain" type="domain_id"/>
+        <element attributes="encode_utf8=false" label="Sprint Calendar" max_length="32" name="sprint_calendar" reference="cmn_schedule" reference_qual="type=sprint" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" display="true" hint="Used for filter in related list" label="Name" max_length="80" name="show_name" type="string"/>
+        <element default="true" label="Active" max_length="40" name="active" type="boolean"/>
+        <element default="javascript:current.getTableName();" hint="Holds the name of the table" label="Sys class name" max_length="40" name="sys_class_name" type="sys_class_name"/>
+        <element attributes="encode_utf8=false" hint="Identifies release this team will work on" label="Release" max_length="32" name="release" read_only="true" read_only_option="strict_read_only" reference="rm_release_scrum" reference_cascade_rule="cascade" reference_floats="true" type="reference"/>
+        <element attributes="encode_utf8=false" hint="The user who plays Scrum Master role for the team" label="Scrum master" max_length="32" name="scrum_master" reference="sys_user" reference_floats="true" reference_qual="roles=scrum_master" type="reference"/>
+        <index name="index">
+            <element name="manager"/>
+        </index>
+        <index name="index2">
+            <element name="scrum_master"/>
+        </index>
+        <index name="index3">
+            <element name="release"/>
+        </index>
+        <index name="index4">
+            <element name="sys_class_name"/>
+        </index>
+        <index name="index5">
+            <element name="sys_domain"/>
+        </index>
+        <index name="index6">
+            <element name="sprint_calendar"/>
+        </index>
+    </element>
+</database>

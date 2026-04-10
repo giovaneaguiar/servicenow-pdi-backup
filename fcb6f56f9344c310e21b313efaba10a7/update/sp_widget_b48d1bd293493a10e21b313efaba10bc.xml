@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_widget">
+    <sp_widget action="INSERT_OR_UPDATE">
+        <category>custom</category>
+        <client_script><![CDATA[api.controller=function() {
+  /* widget controller */
+  var c = this;
+};]]></client_script>
+        <controller_as>c</controller_as>
+        <css>/* Reutilizando a identidade visual */
+.widget-abrir-solicitacao .panel-body {
+  padding: 0px !important;
+
+}
+
+.widget-abrir-solicitacao .section-title {
+  font-size: 1.8em;
+  color: #3f51b5;
+  font-weight: 600;
+  margin-top: 1.6rem;
+  margin-bottom: 1.6rem;
+}
+
+.widget-abrir-solicitacao .text-muted {
+  font-size: 1.1em;
+  padding: 12px;
+  margin: 0 !important;
+}
+
+.widget-abrir-solicitacao .btn-primary {
+  background-color: #3f51b5;
+  border-color: #2e6da4;
+  font-size: 1.2em;
+  padding: 12px 28px;
+  font-weight: 600;
+  padding: 16px;
+}
+.widget-abrir-solicitacao .fa {
+  margin-right: 8px;
+}</css>
+        <data_table>sp_instance</data_table>
+        <demo_data/>
+        <description/>
+        <docs/>
+        <field_list/>
+        <has_preview>false</has_preview>
+        <id>ic_abrir_nova_solicitacao</id>
+        <internal>false</internal>
+        <link><![CDATA[function link(scope, element, attrs, controller) {
+  
+}]]></link>
+        <name>IC - Abrir Nova Solicitação</name>
+        <option_schema/>
+        <public>false</public>
+        <roles/>
+        <script><![CDATA[(function() {
+    // Sys ID do seu Record Producer "Submeter Projeto de Iniciação Científica"
+    data.recordProducerSysId = "80f0bf4593b8f210e21b313efaba1005"; 
+    
+    // Página que exibe o formulário. 'sc_cat_item' é a padrão.
+    // Se você criou uma página customizada para o formulário, use o ID dela aqui.
+    data.destinationPageId = "sc_cat_item"; 
+})();]]></script>
+        <servicenow>false</servicenow>
+        <sys_class_name>sp_widget</sys_class_name>
+        <sys_created_by>giovane.aguiar</sys_created_by>
+        <sys_created_on>2025-11-09 01:59:25</sys_created_on>
+        <sys_id>b48d1bd293493a10e21b313efaba10bc</sys_id>
+        <sys_mod_count>29</sys_mod_count>
+        <sys_name>IC - Abrir Nova Solicitação</sys_name>
+        <sys_package display_value="Global" source="global">global</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Backup Global">fcb6f56f9344c310e21b313efaba10a7</sys_scope>
+        <sys_update_name>sp_widget_b48d1bd293493a10e21b313efaba10bc</sys_update_name>
+        <sys_updated_by>giovane.aguiar</sys_updated_by>
+        <sys_updated_on>2026-03-30 20:16:14</sys_updated_on>
+        <template><![CDATA[<div class="panel panel-default widget-abrir-solicitacao">
+  <div class="panel-body text-center">
+    <div style="display: flex;
+                justify-content: center; flex-direction: column;  border-bottom: .2rem solid #f0f0f0;">
+      <h3 class="section-title">Novo Projeto de IC</h3>
+    </div>
+    <p class="text-muted">
+      Clique abaixo para iniciar a submissão de um novo projeto e cadastrar os alunos/bolsistas.
+    </p>
+    <div style="padding: 16px;">
+      <a ng-href="?id={{data.destinationPageId}}&sys_id={{data.recordProducerSysId}}" class="btn btn-primary btn-lg">
+        <i class="fa fa-plus-circle" aria-hidden="true"></i> Abrir Solicitação
+      </a>
+    </div>
+  </div>
+</div>]]></template>
+    </sp_widget>
+    <sys_es_latest_script action="INSERT_OR_UPDATE">
+        <id>b48d1bd293493a10e21b313efaba10bc</id>
+        <sys_created_by>giovane.aguiar</sys_created_by>
+        <sys_created_on>2025-11-09 01:59:24</sys_created_on>
+        <sys_id>d8dd979293493a10e21b313efaba10ef</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>giovane.aguiar</sys_updated_by>
+        <sys_updated_on>2025-11-09 01:59:24</sys_updated_on>
+        <table>sp_widget</table>
+        <use_es_latest>true</use_es_latest>
+    </sys_es_latest_script>
+</record_update>

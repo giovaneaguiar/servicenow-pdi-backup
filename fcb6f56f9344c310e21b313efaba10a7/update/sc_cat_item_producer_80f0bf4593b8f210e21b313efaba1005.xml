@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_producer">
+    <sc_cat_item_producer action="INSERT_OR_UPDATE">
+        <access_type>restricted</access_type>
+        <active>true</active>
+        <allow_edit>false</allow_edit>
+        <availability>on_desktop</availability>
+        <billable>false</billable>
+        <can_cancel>false</can_cancel>
+        <category display_value="Pró-Reitoria de Pós-Graduação e Pesquisa">80cfb94293303a10e21b313efaba107d</category>
+        <checked_out>false</checked_out>
+        <cost>0</cost>
+        <custom_cart/>
+        <delivery_plan display_value="DEFAULT">523da512c611228900811a37c97c2014</delivery_plan>
+        <delivery_plan_script/>
+        <delivery_time>1970-01-03 00:00:00</delivery_time>
+        <description/>
+        <display_price_property>non_zero</display_price_property>
+        <entitlement_script/>
+        <flow_designer_flow/>
+        <fulfillment_automation_level>unspecified</fulfillment_automation_level>
+        <group/>
+        <hide_sp>false</hide_sp>
+        <icon/>
+        <ignore_price>true</ignore_price>
+        <image/>
+        <location/>
+        <make_item_non_conversational>false</make_item_non_conversational>
+        <mandatory_attachment>false</mandatory_attachment>
+        <meta/>
+        <mobile_hide_price>false</mobile_hide_price>
+        <mobile_picture/>
+        <mobile_picture_type>use_desktop_picture</mobile_picture_type>
+        <model/>
+        <name>Submeter Projeto de Iniciação Científica</name>
+        <no_attachment_v2>false</no_attachment_v2>
+        <no_cart>false</no_cart>
+        <no_cart_v2>false</no_cart_v2>
+        <no_delivery_time_v2>false</no_delivery_time_v2>
+        <no_order>false</no_order>
+        <no_order_now>false</no_order_now>
+        <no_proceed_checkout>false</no_proceed_checkout>
+        <no_quantity>false</no_quantity>
+        <no_quantity_v2>false</no_quantity_v2>
+        <no_save_as_draft>false</no_save_as_draft>
+        <no_search>false</no_search>
+        <no_wishlist_v2>false</no_wishlist_v2>
+        <omit_price>false</omit_price>
+        <order>0</order>
+        <ordered_item_link/>
+        <owner display_value="Giovane Aguiar">701329af932ba610e21b313efaba1089</owner>
+        <picture/>
+        <post_insert_script><![CDATA[/**
+* This script is executed after the record is generated. 
+* `current` Is the GlideRecord produced by Record Producer. Use `current.update()` to update the record
+* To access the variables, use `producer.var1` where var1 is the name of the variable
+* To access the Record Producer use `cat_item`
+*/]]></post_insert_script>
+        <preview>JavaScript: popupOpenStandard("com.glideapp.servicecatalog_cat_item_view.do?v=1&amp;sysparm_id=80f0bf4593b8f210e21b313efaba1005&amp;sysparm_preview=true", "summary");</preview>
+        <price>0</price>
+        <published_ref/>
+        <recurring_frequency/>
+        <redirect_url>generated_record</redirect_url>
+        <request_method/>
+        <roles/>
+        <save_options/>
+        <save_script><![CDATA[/**
+* This script is executed at every step save in Catalog Builder. 
+* This script is executed before `Script` is executed.
+* `current` Is the GlideRecord produced by Record Producer. 
+* To access the variables, use `producer.var1` where var1 is the name of the variable
+* To access the Record Producer use `cat_item`
+*/]]></save_script>
+        <sc_catalogs>e0d08b13c3330100c8b837659bba8fb4</sc_catalogs>
+        <sc_ic_item_staging/>
+        <sc_ic_version/>
+        <sc_template/>
+        <script><![CDATA[// --- 1. Mapeamento de Campos Principais ---
+current.setValue('u_titulo_projeto', producer.project_title); 
+current.setValue('u_area_comite', producer.project_area_comite);
+current.setValue('u_orientador', gs.getUserID());
+current.setValue('u_edital', producer.project_edital);
+current.setValue('u_status', 'pendente_aprovacao'); 
+
+// --- 2. Iniciar Workflow ---
+var workflowName = "Submissão Projeto IC";
+var wf = new Workflow();
+var wfSysId = wf.getWorkflowFromName(workflowName);
+
+if (wfSysId) {
+    var context = wf.startFlow(wfSysId, current, current.operation(), getVars());
+} else {
+    gs.logError("Workflow de IC não encontrado: " + workflowName, "Record Producer IC");
+}
+
+// --- 3. Redirecionamento e Mensagem de Sucesso ---
+producer.portal_redirect = "?id=ic_request_view&table=" + current.getTableName() + "&sys_id=" + current.sys_id;
+
+if (current.number) { 
+  gs.addInfoMessage("Sua solicitação de projeto de IC " + current.getValue('number') + " foi submetida com sucesso.");
+} else {
+  gs.addInfoMessage("Sua solicitação de projeto de IC foi submetida com sucesso.");
+}
+
+// --- 4. Função getVars ---
+function getVars() {
+    var vars = {};
+    for (var key in producer) {
+       if (producer.hasOwnProperty(key)) {
+           vars[key] = producer[key];
+       }
+    }
+    return vars;
+}]]></script>
+        <secondary_owners/>
+        <short_description>Formulário para submissão de novos projetos de IC e implementação de vagas.</short_description>
+        <show_variable_help_on_load>false</show_variable_help_on_load>
+        <start_closed>false</start_closed>
+        <state>published</state>
+        <sys_class_name>sc_cat_item_producer</sys_class_name>
+        <sys_created_by>giovane.aguiar</sys_created_by>
+        <sys_created_on>2025-10-23 19:55:10</sys_created_on>
+        <sys_id>80f0bf4593b8f210e21b313efaba1005</sys_id>
+        <sys_mod_count>128</sys_mod_count>
+        <sys_name>Submeter Projeto de Iniciação Científica</sys_name>
+        <sys_package display_value="Global" source="global">global</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Backup Global">fcb6f56f9344c310e21b313efaba10a7</sys_scope>
+        <sys_update_name>sc_cat_item_producer_80f0bf4593b8f210e21b313efaba1005</sys_update_name>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-04-10 19:54:47</sys_updated_on>
+        <table_name>u_projeto_ic</table_name>
+        <taxonomy_topic/>
+        <template/>
+        <template_manager_roles/>
+        <type>item</type>
+        <use_sc_layout>true</use_sc_layout>
+        <vendor/>
+        <version>129</version>
+        <view/>
+        <visible_bundle>true</visible_bundle>
+        <visible_guide>true</visible_guide>
+        <visible_standalone>true</visible_standalone>
+        <workflow/>
+    </sc_cat_item_producer>
+    <sys_translated_text action="delete_multiple" query="documentkey=80f0bf4593b8f210e21b313efaba1005"/>
+    <fx_price action="delete_multiple" query="id=80f0bf4593b8f210e21b313efaba1005"/>
+    <fx_price action="INSERT_OR_UPDATE">
+        <amount>0</amount>
+        <currency display_value="BRL">BRL</currency>
+        <field>price</field>
+        <id>80f0bf4593b8f210e21b313efaba1005</id>
+        <parent/>
+        <reference_amount>0</reference_amount>
+        <reference_currency display_value="USD">USD</reference_currency>
+        <sys_created_by>giovane.aguiar</sys_created_by>
+        <sys_created_on>2025-10-23 19:55:10</sys_created_on>
+        <sys_id>f801ff4593b8f210e21b313efaba10ad</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>giovane.aguiar</sys_updated_by>
+        <sys_updated_on>2025-10-23 19:55:10</sys_updated_on>
+        <table>sc_cat_item_producer</table>
+        <type>calculated</type>
+    </fx_price>
+    <sys_es_latest_script action="INSERT_OR_UPDATE">
+        <id>80f0bf4593b8f210e21b313efaba1005</id>
+        <sys_created_by>giovane.aguiar</sys_created_by>
+        <sys_created_on>2025-10-23 19:55:09</sys_created_on>
+        <sys_id>7001bb4593b8f210e21b313efaba1036</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>giovane.aguiar</sys_updated_by>
+        <sys_updated_on>2025-10-23 19:55:09</sys_updated_on>
+        <table>sc_cat_item_producer</table>
+        <use_es_latest>true</use_es_latest>
+    </sys_es_latest_script>
+</record_update>

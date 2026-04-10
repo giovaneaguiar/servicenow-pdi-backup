@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" audit="true" db_object_id="11df4f3a934c8710e21b313efaba102a" extends="task" label="Action" max_length="40" name="project_action" type="collection">
+        <element attributes="edge_encryption_enabled=true" label="Due date" max_length="40" name="action_due_date" type="glide_date"/>
+        <element default="true" label="Show on project status report" max_length="40" name="show_on_status_report" type="boolean"/>
+        <element attributes="encode_utf8=false" label="Original parent" max_length="32" name="original_parent" read_only="true" read_only_option="client_script_modifiable" reference="task" type="reference"/>
+        <element attributes="omit_sys_original=true" label="Estimated Cost" max_length="20" name="estimated_cost" type="currency"/>
+    </element>
+</database>

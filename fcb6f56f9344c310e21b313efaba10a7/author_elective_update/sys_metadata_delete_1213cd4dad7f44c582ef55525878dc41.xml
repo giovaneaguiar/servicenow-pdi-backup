@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_row">
+    <sp_row action="DELETE">
+        <class_name/>
+        <order>1</order>
+        <semantic_tag/>
+        <sp_column/>
+        <sp_container display_value="IC - Página Inicial - Container 1">b75e1f1693493a10e21b313efaba10cc</sp_container>
+        <sys_class_name>sp_row</sys_class_name>
+        <sys_created_by>giovane.aguiar</sys_created_by>
+        <sys_created_on>2025-11-09 02:01:59</sys_created_on>
+        <sys_id>1a6e13d293493a10e21b313efaba1087</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>1</sys_name>
+        <sys_package display_value="Global" source="global">global</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Global">global</sys_scope>
+        <sys_update_name>sp_row_1a6e13d293493a10e21b313efaba1087</sys_update_name>
+        <sys_updated_by>giovane.aguiar</sys_updated_by>
+        <sys_updated_on>2025-11-09 02:01:59</sys_updated_on>
+    </sp_row>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Global">global</application>
+        <file_path/>
+        <instance_id>81b2fd743ba82e54986d048aa4e45ad4</instance_id>
+        <instance_name>dev309903</instance_name>
+        <name>sp_row_1a6e13d293493a10e21b313efaba1087</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_row"><sp_row action="INSERT_OR_UPDATE"><class_name/><order>1</order><semantic_tag/><sp_column/><sp_container display_value="IC - Página Inicial - Container 1">b75e1f1693493a10e21b313efaba10cc</sp_container><sys_class_name>sp_row</sys_class_name><sys_created_by>giovane.aguiar</sys_created_by><sys_created_on>2025-11-09 02:01:59</sys_created_on><sys_id>1a6e13d293493a10e21b313efaba1087</sys_id><sys_mod_count>0</sys_mod_count><sys_name>1</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sp_row_1a6e13d293493a10e21b313efaba1087</sys_update_name><sys_updated_by>giovane.aguiar</sys_updated_by><sys_updated_on>2025-11-09 02:01:59</sys_updated_on></sp_row></record_update>]]></payload>
+        <payload_hash>-2139182273</payload_hash>
+        <record_name>1</record_name>
+        <reverted_from/>
+        <source>7ca39aecc891221055906c7518aa2d62</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>giovane.aguiar</sys_created_by>
+        <sys_created_on>2025-11-09 02:01:59</sys_created_on>
+        <sys_id>1a6e135693493a10e21b313efaba1075</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19a66594c330000001</sys_recorded_at>
+        <sys_updated_by>giovane.aguiar</sys_updated_by>
+        <sys_updated_on>2025-11-09 02:01:59</sys_updated_on>
+        <type>Row</type>
+        <update_guid>1e6e135627493a10828082fb0dbd0d74</update_guid>
+        <update_guid_history>1e6e135627493a10828082fb0dbd0d74:-2139182273</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="1">b2406bd693493a10e21b313efaba10b5</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>giovane.aguiar</sys_created_by>
+        <sys_created_on>2025-11-09 02:10:13</sys_created_on>
+        <sys_db_object display_value="" name="sp_row">sp_row</sys_db_object>
+        <sys_id>1213cd4dad7f44c582ef55525878dc41</sys_id>
+        <sys_metadata>1a6e13d293493a10e21b313efaba1087</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>1</sys_name>
+        <sys_package display_value="Global" source="global">global</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Backup Global">fcb6f56f9344c310e21b313efaba10a7</sys_scope>
+        <sys_scope_delete display_value="">3a08cd4d4e9544da90041791f25d2984</sys_scope_delete>
+        <sys_update_name>sys_metadata_delete_1213cd4dad7f44c582ef55525878dc41</sys_update_name>
+        <sys_update_version display_value="sp_row_1a6e13d293493a10e21b313efaba1087">1a6e135693493a10e21b313efaba1075</sys_update_version>
+        <sys_updated_by>giovane.aguiar</sys_updated_by>
+        <sys_updated_on>2025-11-09 02:10:13</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

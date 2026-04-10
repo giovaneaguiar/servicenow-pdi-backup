@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="4400133e934c8710e21b313efaba1010" label="Budget Reference Rates" max_length="40" name="itfm_fx_rate" type="collection">
+        <element default="1" display="true" label="Rate" mandatory="true" max_length="40" name="rate" type="float"/>
+        <element attributes="encode_utf8=false" label="From Currency" mandatory="true" max_length="32" name="from_currency" reference="fx_currency" reference_qual="active=true" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" label="End date" max_length="40" name="end_date" type="glide_date"/>
+        <element attributes="edge_encryption_enabled=true" label="Start date" mandatory="true" max_length="40" name="start_date" type="glide_date"/>
+        <element attributes="encode_utf8=false" label="To Currency" mandatory="true" max_length="32" name="to_currency" reference="fx_currency" reference_qual="active=true" type="reference"/>
+        <index name="index">
+            <element name="from_currency"/>
+        </index>
+        <index name="index2">
+            <element name="to_currency"/>
+        </index>
+    </element>
+</database>

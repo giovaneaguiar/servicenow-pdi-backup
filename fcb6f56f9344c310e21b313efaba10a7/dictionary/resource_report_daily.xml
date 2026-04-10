@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="17efc7ba934c8710e21b313efaba10fa" label="Resource Report Daily" max_length="40" name="resource_report_daily" type="collection">
+        <element label="Day3" max_length="40" name="day3" type="integer"/>
+        <element label="Day5" max_length="40" name="day5" type="integer"/>
+        <element label="Day11" max_length="40" name="day11" type="integer"/>
+        <element label="Day17" max_length="40" name="day17" type="integer"/>
+        <element display="true" label="Total" max_length="40" name="total" type="integer"/>
+        <element label="Day24" max_length="40" name="day24" type="integer"/>
+        <element attributes="edge_encryption_enabled=true" label="Date" max_length="40" name="date" type="string"/>
+        <element label="Day8" max_length="40" name="day8" type="integer"/>
+        <element label="Day20" max_length="40" name="day20" type="integer"/>
+        <element label="Day31" max_length="40" name="day31" type="integer"/>
+        <element label="Day7" max_length="40" name="day7" type="integer"/>
+        <element label="Day19" max_length="40" name="day19" type="integer"/>
+        <element label="Day30" max_length="40" name="day30" type="integer"/>
+        <element label="Day2" max_length="40" name="day2" type="integer"/>
+        <element label="Day4" max_length="40" name="day4" type="integer"/>
+        <element label="Day16" max_length="40" name="day16" type="integer"/>
+        <element label="Day27" max_length="40" name="day27" type="integer"/>
+        <element label="Day23" max_length="40" name="day23" type="integer"/>
+        <element attributes="edge_encryption_enabled=true" label="Month" max_length="40" name="month" type="string"/>
+        <element label="Day10" max_length="40" name="day10" type="integer"/>
+        <element label="Day22" max_length="40" name="day22" type="integer"/>
+        <element attributes="edge_encryption_enabled=true" label="Type" max_length="40" name="type" type="string"/>
+        <element label="Day18" max_length="40" name="day18" type="integer"/>
+        <element label="Day29" max_length="40" name="day29" type="integer"/>
+        <element label="Day1" max_length="40" name="day1" type="integer"/>
+        <element label="Day13" max_length="40" name="day13" type="integer"/>
+        <element label="Day15" max_length="40" name="day15" type="integer"/>
+        <element label="Day26" max_length="40" name="day26" type="integer"/>
+        <element default="global" hint="Domain to which the resource_report_daily belongs" label="Domain" max_length="32" name="sys_domain" type="domain_id"/>
+        <element label="Day14" max_length="40" name="day14" type="integer"/>
+        <element label="Day25" max_length="40" name="day25" type="integer"/>
+        <element attributes="encode_utf8=false" label="Parent" max_length="32" name="parent" reference="resource_report_daily" type="reference"/>
+        <element label="Day9" max_length="40" name="day9" type="integer"/>
+        <element label="Day21" max_length="40" name="day21" type="integer"/>
+        <element attributes="encode_utf8=false" label="User" max_length="32" name="user" reference="sys_user" type="reference"/>
+        <element label="Day28" max_length="40" name="day28" type="integer"/>
+        <element label="Day6" max_length="40" name="day6" type="integer"/>
+        <element label="Day12" max_length="40" name="day12" type="integer"/>
+        <index name="index">
+            <element name="parent"/>
+        </index>
+        <index name="index2">
+            <element name="sys_domain"/>
+        </index>
+        <index name="index3">
+            <element name="user"/>
+        </index>
+    </element>
+</database>

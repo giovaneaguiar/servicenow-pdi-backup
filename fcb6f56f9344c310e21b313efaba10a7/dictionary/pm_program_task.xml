@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" audit="true" db_object_id="a4ff4fba934c8710e21b313efaba1034" extends="planned_task" label="Program Task" max_length="40" name="pm_program_task" type="collection"/>
+</database>

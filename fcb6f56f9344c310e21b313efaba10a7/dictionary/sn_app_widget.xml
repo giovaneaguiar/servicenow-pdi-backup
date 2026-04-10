@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="f9001b3e934c8710e21b313efaba10ab" label="Widget" max_length="40" name="sn_app_widget" type="collection">
+        <element hint="Advanced / Scripted Widget" label="Scripted" max_length="40" name="scripted" type="boolean"/>
+        <element default="true" hint="Hide label, and show only with color indicator" label="Show label" max_length="40" name="show_label" type="boolean"/>
+        <element attributes="edge_encryption_enabled=true" hint="Short description of the widget" label="Short description" max_length="160" name="short_description" type="string"/>
+        <element attributes="encode_utf8=false" hint="Parent widget" label="Parent widget" max_length="32" name="parent" reference="sn_app_widget" reference_qual="javascript:new AppWidget().widgetParentFilter(current.getUniqueValue());" type="reference"/>
+        <element default="#BDC0C4" hint="Color" label="Color" max_length="40" name="color" type="color"/>
+        <element hint="Name of the Widget" label="Name" mandatory="true" max_length="80" name="name" type="translated_text"/>
+        <element default="global" hint="Domain to which the member belongs" label="Domain" max_length="32" name="sys_domain" type="domain_id"/>
+        <element default="100" hint="Specify the order in which you want the child widgets to be displayed." label="Order" max_length="10" name="order" type="integer"/>
+        <element hint="If currency formatter is required" label="Formatter required" max_length="40" name="formatter_required" type="boolean"/>
+        <element default="/* This script will return a string which is to be displayed on the widget. &#13; Inputs given to API :  &#13; context : stringified JSON which will have filters object. It contains table and query mappings    &#13; Sample filter object looks like  &#13; {  &#13;   pm_project: 'active=true', &#13;   dmn_demand='active=true' &#13; } &#13;  &#13; Output expected from API: Only the string value is expected as the output &#13; The script must follow the previously explained format and the return value should be string (inside double quotes or single quotes)*/" hint="Script used" label="Script" max_length="4000" name="script" type="script"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" default="COUNT" label="Aggregate type" max_length="40" name="aggregate_type" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Count" sequence="5" value="COUNT"/>
+                <element inactive_on_update="false" label="Sum" sequence="1" value="SUM"/>
+                <element inactive_on_update="false" label="Average" sequence="2" value="AVG"/>
+                <element inactive_on_update="false" label="Minimum" sequence="3" value="MIN"/>
+                <element inactive_on_update="false" label="Maximum" sequence="4" value="MAX"/>
+            </choice>
+        </element>
+        <element default="true" hint="This widget is active" label="Active" max_length="40" name="active" type="boolean"/>
+        <index name="index">
+            <element name="parent"/>
+        </index>
+        <index name="index2">
+            <element name="sys_domain"/>
+        </index>
+    </element>
+</database>

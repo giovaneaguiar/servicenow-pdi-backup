@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="allocation_type" label="Allocation type" language="en" table="fm_cmdb_rel_cc">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>allocation_type</element>
+            <help/>
+            <hint>how should cost allocations be calculated</hint>
+            <label>Allocation type</label>
+            <language>en</language>
+            <name>fm_cmdb_rel_cc</name>
+            <plural>Allocation types</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2026-04-08 17:23:17</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Allocation type</sys_name>
+            <sys_package display_value="Cost Management" source="com.snc.cost_management">2abf07f6934c8710e21b313efaba1092</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Backup Global">fcb6f56f9344c310e21b313efaba10a7</sys_scope>
+            <sys_update_name>sys_documentation_fm_cmdb_rel_cc_allocation_type_en</sys_update_name>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2026-04-08 17:23:17</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

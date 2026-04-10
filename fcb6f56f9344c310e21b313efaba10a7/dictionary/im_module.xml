@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="7a001f3e934c8710e21b313efaba101f" label="Idea module" max_length="40" name="im_module" type="collection">
+        <element attributes="base_start=true,base_table=im_idea_core,skip_root=true" hint="Table to derive the ideas from" label="Idea table" mandatory="true" max_length="80" name="idea_table" type="table_name"/>
+        <element default="global" hint="Domain to which the module belongs" label="Domain" max_length="32" name="sys_domain" type="domain_id"/>
+        <element attributes="edge_encryption_enabled=true" label="Module name" mandatory="true" max_length="40" name="name" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Module Id" mandatory="true" max_length="40" name="id" type="string" unique="true"/>
+        <element default="5" hint="Limit for maximum number of categories, user can select for an idea" label="Category Limit" max_length="40" name="category_limit" type="integer"/>
+        <element attributes="encode_utf8=false" hint="Use machine learning solution definition to display similar ideas in the Idea Portal" label="Similar ideas solution definition" max_length="32" name="solution_def" reference="ml_capability_definition_similarity" reference_qual="javascript:'active=true';" type="reference"/>
+        <element default="true" label="Active" max_length="40" name="active" type="boolean"/>
+        <element default="true" label="Enable downvote" max_length="40" name="enable_downvote" type="boolean"/>
+        <index name="index" unique="true">
+            <element name="id"/>
+        </index>
+        <index name="index2">
+            <element name="solution_def"/>
+        </index>
+        <index name="index3">
+            <element name="sys_domain"/>
+        </index>
+    </element>
+</database>

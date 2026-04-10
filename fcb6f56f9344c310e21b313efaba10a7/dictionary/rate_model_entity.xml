@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" audit="true" db_object_id="9100973e934c8710e21b313efaba108c" label="Rate Model Entity" max_length="40" name="rate_model_entity" type="collection">
+        <element attributes="edge_encryption_enabled=true" label="Rate model entity key" mandatory="true" max_length="40" name="entity_key" type="string"/>
+        <element attributes="encode_utf8=false" label="Rate model context" max_length="32" name="transaction_entity_code" reference="rate_model_transaction_entity" type="reference"/>
+        <element attributes="base_start=true" label="Rate model entity table" mandatory="true" max_length="80" name="entity_table" table_reference="true" type="table_name"/>
+        <element attributes="edge_encryption_enabled=true" display="true" label="Name" mandatory="true" max_length="40" name="name" type="string"/>
+        <index name="index">
+            <element name="transaction_entity_code"/>
+        </index>
+    </element>
+</database>

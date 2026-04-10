@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="58cfcbf6934c8710e21b313efaba10fb" extends="fm_recurring_rate_card" label="Contract Rate Card" max_length="40" name="fm_contract_rate_card" type="collection">
+        <element attributes="encode_utf8=false,readonly_clickthrough=true" hint="contract that this rate card belongs to" label="Contract" mandatory="true" max_length="32" name="contract" read_only="true" read_only_option="strict_read_only" reference="ast_contract" reference_cascade_rule="delete" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" default="contract" hint="cost allocation method" label="Cost allocation" max_length="40" name="allocation" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Contract" sequence="0" value="contract"/>
+                <element inactive_on_update="false" label="Asset" sequence="1" value="asset"/>
+            </choice>
+        </element>
+        <index name="index">
+            <element name="contract"/>
+        </index>
+    </element>
+</database>

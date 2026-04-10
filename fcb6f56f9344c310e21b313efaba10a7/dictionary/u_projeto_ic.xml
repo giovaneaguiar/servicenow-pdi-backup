@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="7cc0f74593b8f210e21b313efaba10ab" label="Projeto IC" max_length="40" name="u_projeto_ic" type="collection">
+        <element choice="1" label="Status" max_length="40" name="u_status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Submetido" value="submetido"/>
+                <element inactive_on_update="false" label="Cancelado" value="cancelado"/>
+                <element inactive_on_update="false" label="Aprovação Pendente" value="pendente_aprovacao"/>
+                <element inactive_on_update="false" label="Rejeitado" value="rejeitado"/>
+                <element inactive_on_update="false" label="Aprovado" value="aprovado"/>
+                <element inactive_on_update="false" label="Correção Pendente" value="pendente_correcao"/>
+            </choice>
+        </element>
+        <element label="Orientador" max_length="32" name="u_orientador" reference="sys_user" type="reference"/>
+        <element label="Área do Comitê" max_length="200" name="u_area_comite" type="string"/>
+        <element label="Edital" max_length="200" name="u_edital" type="string"/>
+        <element label="Dados Vagas Alunos (JSON)" max_length="65000" name="u_mrvs_json" type="string"/>
+        <element label="Título do Projeto" max_length="500" name="u_titulo_projeto" type="string"/>
+        <element attributes="ignore_filter_on_new=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="u_number" type="string"/>
+        <index name="index">
+            <element name="u_orientador"/>
+        </index>
+    </element>
+</database>

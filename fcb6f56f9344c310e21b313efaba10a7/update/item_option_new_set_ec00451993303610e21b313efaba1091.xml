@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="item_option_new_set">
+    <item_option_new_set action="INSERT_OR_UPDATE">
+        <create_roles/>
+        <description/>
+        <display_title>false</display_title>
+        <internal_name>informacoes_das_vagas_e_alunos</internal_name>
+        <layout>normal</layout>
+        <name/>
+        <order>100</order>
+        <read_roles/>
+        <set_attributes/>
+        <sys_class_name>item_option_new_set</sys_class_name>
+        <sys_created_by>giovane.aguiar</sys_created_by>
+        <sys_created_on>2025-10-24 01:40:39</sys_created_on>
+        <sys_id>ec00451993303610e21b313efaba1091</sys_id>
+        <sys_mod_count>42</sys_mod_count>
+        <sys_name>Informações das Vagas e Alunos</sys_name>
+        <sys_package display_value="Global" source="global">global</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Backup Global">fcb6f56f9344c310e21b313efaba10a7</sys_scope>
+        <sys_update_name>item_option_new_set_ec00451993303610e21b313efaba1091</sys_update_name>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-04-10 19:55:02</sys_updated_on>
+        <title>Informações das Vagas e Alunos</title>
+        <type>one_to_one</type>
+        <version>43</version>
+        <write_roles/>
+    </item_option_new_set>
+</record_update>

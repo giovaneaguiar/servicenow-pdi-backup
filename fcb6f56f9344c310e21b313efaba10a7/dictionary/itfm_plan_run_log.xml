@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="b000d33e934c8710e21b313efaba10e9" label="Planning Log" max_length="40" name="itfm_plan_run_log" type="collection">
+        <element choice="1" default="draft" label="Status Planning" max_length="40" name="status" read_only="true" read_only_option="strict_read_only" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Draft" sequence="1" value="draft"/>
+                <element inactive_on_update="false" label="Published" sequence="2" value="published"/>
+                <element inactive_on_update="false" label="Planned" sequence="3" value="planned"/>
+                <element inactive_on_update="false" label="Forecasted" sequence="4" value="forecasted"/>
+            </choice>
+        </element>
+        <element choice="1" default="actuals_based" label="Plan Type" max_length="40" name="plan_type" read_only="true" read_only_option="strict_read_only" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Zero Based" sequence="2" value="zero_based"/>
+                <element inactive_on_update="false" label="Actuals Based" sequence="1" value="actuals_based"/>
+            </choice>
+        </element>
+        <element attributes="encode_utf8=false" label="Budget Definition" mandatory="true" max_length="32" name="plan_definition" reference="itfm_plan_definition" type="reference"/>
+        <element attributes="encode_utf8=false" hint="Planning period" label="Planning period" mandatory="true" max_length="32" name="fiscal_period" reference="fiscal_period" type="reference"/>
+        <index name="index">
+            <element name="fiscal_period"/>
+        </index>
+        <index name="index2">
+            <element name="plan_definition"/>
+        </index>
+    </element>
+</database>

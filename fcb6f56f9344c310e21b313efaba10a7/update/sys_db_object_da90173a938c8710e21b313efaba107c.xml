@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_db_object">
+    <sys_db_object action="INSERT_OR_UPDATE">
+        <access/>
+        <actions_access>true</actions_access>
+        <alter_access>true</alter_access>
+        <caller_access/>
+        <client_scripts_access>true</client_scripts_access>
+        <configuration_access>false</configuration_access>
+        <create_access>true</create_access>
+        <create_access_controls>false</create_access_controls>
+        <delete_access>false</delete_access>
+        <filter_extension/>
+        <is_data_interface>false</is_data_interface>
+        <is_df_table>false</is_df_table>
+        <is_extendable>false</is_extendable>
+        <label>Agile Group Vtb Board</label>
+        <live_feed_enabled>false</live_feed_enabled>
+        <name>agile_group_vtb_board</name>
+        <number_ref/>
+        <provider_class/>
+        <read_access>true</read_access>
+        <scriptable_table>false</scriptable_table>
+        <super_class/>
+        <sys_class_name>sys_db_object</sys_class_name>
+        <sys_created_by>giovane.aguiar</sys_created_by>
+        <sys_created_on>2026-04-08 17:26:58</sys_created_on>
+        <sys_id>da90173a938c8710e21b313efaba107c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Agile Group Vtb Board</sys_name>
+        <sys_package display_value="Agile Development 2.0" source="com.snc.sdlc.agile.2.0">d380dbf6938c8710e21b313efaba105d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Backup Global">fcb6f56f9344c310e21b313efaba10a7</sys_scope>
+        <sys_update_name>sys_db_object_da90173a938c8710e21b313efaba107c</sys_update_name>
+        <sys_updated_by>giovane.aguiar</sys_updated_by>
+        <sys_updated_on>2026-04-08 17:26:58</sys_updated_on>
+        <update_access>true</update_access>
+        <user_role/>
+        <ws_access>true</ws_access>
+    </sys_db_object>
+    <sys_claim action="INSERT_OR_UPDATE">
+        <claim_owner_scope display_value="Backup Global">fcb6f56f9344c310e21b313efaba10a7</claim_owner_scope>
+        <claim_timestamp>19d78f9f0900000001</claim_timestamp>
+        <metadata_update_name>sys_db_object_da90173a938c8710e21b313efaba107c</metadata_update_name>
+        <previous_claim_app_version>1.0.0</previous_claim_app_version>
+        <previous_claim_name>Backup Global</previous_claim_name>
+        <previous_claim_scope>fcb6f56f9344c310e21b313efaba10a7</previous_claim_scope>
+        <sys_created_by>giovane.aguiar</sys_created_by>
+        <sys_created_on>2026-04-10 19:58:59</sys_created_on>
+        <sys_id>2496ca6f9308c310e21b313efaba103a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>giovane.aguiar</sys_updated_by>
+        <sys_updated_on>2026-04-10 19:58:59</sys_updated_on>
+    </sys_claim>
+</record_update>

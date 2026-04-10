@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_db_object">
+    <sys_db_object action="INSERT_OR_UPDATE">
+        <access/>
+        <actions_access>false</actions_access>
+        <alter_access>false</alter_access>
+        <caller_access/>
+        <client_scripts_access>false</client_scripts_access>
+        <configuration_access>false</configuration_access>
+        <create_access>false</create_access>
+        <create_access_controls>false</create_access_controls>
+        <delete_access>false</delete_access>
+        <filter_extension/>
+        <is_data_interface>false</is_data_interface>
+        <is_df_table>false</is_df_table>
+        <is_extendable>false</is_extendable>
+        <label>Baseline Configuration Field Map</label>
+        <live_feed_enabled>false</live_feed_enabled>
+        <name>baseline_config_field_map</name>
+        <number_ref/>
+        <provider_class/>
+        <read_access>true</read_access>
+        <scriptable_table>false</scriptable_table>
+        <super_class display_value="Application File" name="sys_metadata">b83f0220c811221055906c7518aa2d94</super_class>
+        <sys_class_name>sys_db_object</sys_class_name>
+        <sys_created_by>giovane.aguiar</sys_created_by>
+        <sys_created_on>2026-04-08 17:24:42</sys_created_on>
+        <sys_id>81101b7e934c8710e21b313efaba1069</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Baseline Configuration Field Map</sys_name>
+        <sys_package display_value="PPM Standard" source="com.snc.financial_planning_pmo">c0bf4bb6934c8710e21b313efaba1037</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Backup Global">fcb6f56f9344c310e21b313efaba10a7</sys_scope>
+        <sys_update_name>sys_db_object_81101b7e934c8710e21b313efaba1069</sys_update_name>
+        <sys_updated_by>giovane.aguiar</sys_updated_by>
+        <sys_updated_on>2026-04-08 17:24:42</sys_updated_on>
+        <update_access>false</update_access>
+        <user_role/>
+        <ws_access>true</ws_access>
+    </sys_db_object>
+    <sys_claim action="INSERT_OR_UPDATE">
+        <claim_owner_scope display_value="Backup Global">fcb6f56f9344c310e21b313efaba10a7</claim_owner_scope>
+        <claim_timestamp>19d78f9d4a30000001</claim_timestamp>
+        <metadata_update_name>sys_db_object_81101b7e934c8710e21b313efaba1069</metadata_update_name>
+        <previous_claim_app_version>1.0.0</previous_claim_app_version>
+        <previous_claim_name>Backup Global</previous_claim_name>
+        <previous_claim_scope>fcb6f56f9344c310e21b313efaba10a7</previous_claim_scope>
+        <sys_created_by>giovane.aguiar</sys_created_by>
+        <sys_created_on>2026-04-10 19:58:52</sys_created_on>
+        <sys_id>fa86466f9308c310e21b313efaba1028</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>giovane.aguiar</sys_updated_by>
+        <sys_updated_on>2026-04-10 19:58:52</sys_updated_on>
+    </sys_claim>
+</record_update>

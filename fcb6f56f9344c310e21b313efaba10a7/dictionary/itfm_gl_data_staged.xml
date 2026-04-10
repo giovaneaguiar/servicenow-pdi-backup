@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="51ff43fa934c8710e21b313efaba1085" label="General Ledger Staged Data" max_length="40" name="itfm_gl_data_staged" type="collection">
+        <element attributes="edge_encryption_enabled=true" hint="Account name is used as header to display the account details" label="Account name" mandatory="true" max_length="100" name="account_name" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Description" max_length="100" name="description" type="string"/>
+        <element label="Document amount" max_length="15" name="doc_amount" type="decimal"/>
+        <element attributes="edge_encryption_enabled=true" label="Department" max_length="100" name="department" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Custom Field 4" max_length="100" name="custom_field_four" type="string"/>
+        <element choice="3" default="1" label="State" max_length="40" name="state" type="integer">
+            <choice>
+                <element inactive_on_update="false" label="Uncleansed" sequence="1" value="1"/>
+                <element inactive_on_update="false" label="Cleansed" sequence="2" value="2"/>
+                <element inactive_on_update="false" label="Locked" sequence="3" value="3"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" label="Posting date" mandatory="true" max_length="40" name="posting_date" type="glide_date"/>
+        <element attributes="edge_encryption_enabled=true" label="Custom Field 1" max_length="100" name="custom_field_one" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Custom Field 8" max_length="100" name="custom_field_eight" type="string"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:getNextObjNumberPadded();" display="true" label="Number" max_length="40" name="number" read_only="true" read_only_option="strict_read_only" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Import set" max_length="100" name="import_set" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Custom Field 7" max_length="100" name="custom_field_seven" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Currency" max_length="100" name="currency" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Document date" max_length="40" name="document_date" type="glide_date"/>
+        <element attributes="edge_encryption_enabled=true" default="success" label="Upgrade field" max_length="100" name="upgrade_field" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Cost center" max_length="100" name="cost_center" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Custom Field 6" max_length="100" name="custom_field_six" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Location" max_length="100" name="location" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Custom Field 3" max_length="100" name="custom_field_three" type="string"/>
+        <element attributes="edge_encryption_enabled=true" hint="Account number is used for categorizing data" label="Account number" mandatory="true" max_length="100" name="account_number" type="string"/>
+        <element label="Amount" mandatory="true" max_length="15" name="amount" type="decimal"/>
+        <element attributes="edge_encryption_enabled=true" label="Project" max_length="100" name="project" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Custom Field 2" max_length="100" name="custom_field_two" type="string"/>
+        <element attributes="encode_utf8=false" label="Cleansed expense" max_length="32" name="cleansed_row" reference="itfm_gl_data_cleansed" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" label="Document currency" max_length="100" name="doc_currency" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Vendor" max_length="100" name="vendor" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Custom Field 5" max_length="100" name="custom_field_five" type="string"/>
+        <element label="Domain" max_length="32" name="sys_domain" type="domain_id"/>
+        <index name="index">
+            <element name="cleansed_row"/>
+        </index>
+        <index name="index2">
+            <element name="posting_date"/>
+        </index>
+        <index name="index3">
+            <element name="sys_domain"/>
+        </index>
+    </element>
+</database>

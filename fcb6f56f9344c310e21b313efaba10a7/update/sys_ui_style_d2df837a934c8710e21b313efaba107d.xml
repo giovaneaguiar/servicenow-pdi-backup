@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_style">
+    <sys_ui_style action="INSERT_OR_UPDATE">
+        <alt/>
+        <element>risk_dashboard</element>
+        <name>pm_portfolio_project</name>
+        <style>background-color:lightgreen</style>
+        <sys_class_name>sys_ui_style</sys_class_name>
+        <sys_created_by>giovane.aguiar</sys_created_by>
+        <sys_created_on>2026-04-08 17:23:41</sys_created_on>
+        <sys_id>d2df837a934c8710e21b313efaba107d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>pm_portfolio_project</sys_name>
+        <sys_package display_value="Project Management" source="com.snc.project_management_v3">48bf4bb6934c8710e21b313efaba1038</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Backup Global">fcb6f56f9344c310e21b313efaba10a7</sys_scope>
+        <sys_update_name>sys_ui_style_d2df837a934c8710e21b313efaba107d</sys_update_name>
+        <sys_updated_by>giovane.aguiar</sys_updated_by>
+        <sys_updated_on>2026-04-08 17:23:41</sys_updated_on>
+        <themed_style/>
+        <value>low</value>
+    </sys_ui_style>
+    <sys_translated_text action="delete_multiple" query="documentkey=d2df837a934c8710e21b313efaba107d"/>
+</record_update>

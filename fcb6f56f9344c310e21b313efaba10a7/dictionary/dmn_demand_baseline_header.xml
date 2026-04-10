@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="c410d37e934c8710e21b313efaba103c" label="Demand Baseline" max_length="40" name="dmn_demand_baseline_header" type="collection">
+        <element attributes="encode_utf8=false" hint="demand that triggered the baseline" label="Demand" max_length="32" name="demand" read_only="true" read_only_option="strict_read_only" reference="dmn_demand" reference_cascade_rule="delete" type="reference"/>
+        <element default="global" hint="Domain to which the dmn_demand_baseline_header belongs" label="Domain" max_length="32" name="sys_domain" type="domain_id"/>
+        <element attributes="edge_encryption_enabled=true" hint="description or summary of baseline" label="Description" max_length="80" name="description" type="string"/>
+        <element label="System generated" max_length="40" name="system" read_only="true" read_only_option="strict_read_only" type="boolean"/>
+        <element attributes="edge_encryption_enabled=true" display="true" hint="name of baseline" label="Name" max_length="40" name="name" type="string"/>
+        <element attributes="encode_utf8=false" hint="Financial Plan version" label="Plan" max_length="32" name="plan" read_only="true" read_only_option="strict_read_only" reference="itfm_plan_versions" type="reference"/>
+        <index name="index">
+            <element name="demand"/>
+        </index>
+        <index name="index2">
+            <element name="plan"/>
+        </index>
+        <index name="index3">
+            <element name="sys_domain"/>
+        </index>
+    </element>
+</database>

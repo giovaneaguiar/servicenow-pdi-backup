@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true,iterativeDelete=true" db_object_id="7cbf0fb6934c8710e21b313efaba105f" extends="task_rel_task" label="Planned Task Relationship" max_length="40" name="planned_task_rel_planned_task" type="collection">
+        <element attributes="encode_utf8=false" label="Parent top task" max_length="32" name="parent_top_task" read_only="true" read_only_option="client_script_modifiable" reference="planned_task" type="reference"/>
+        <element default="0 00:00:00" label="Lag" max_length="40" name="lag" type="glide_duration"/>
+        <element label="External Relation" max_length="40" name="external" read_only="true" read_only_option="client_script_modifiable" type="boolean"/>
+        <element label="Process Flag" max_length="40" name="process_flag" read_only="true" read_only_option="client_script_modifiable" type="boolean"/>
+        <element attributes="encode_utf8=false" label="External Relation Id" max_length="32" name="orig_sys_id" read_only="true" read_only_option="client_script_modifiable" reference="planned_task_rel_planned_task" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" default="fs" label="Sub Type" max_length="40" name="sub_type" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Finish to Finish" sequence="3" value="ff"/>
+                <element inactive_on_update="false" label="Start to Finish" sequence="4" value="sf"/>
+                <element inactive_on_update="false" label="Finish to Start" sequence="1" value="fs"/>
+                <element inactive_on_update="false" label="Start to Start" sequence="2" value="ss"/>
+            </choice>
+        </element>
+        <element attributes="encode_utf8=false" label="Child top task" max_length="32" name="child_top_task" read_only="true" read_only_option="client_script_modifiable" reference="planned_task" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" default="soft" label="Inter Task Dependency Type" max_length="40" name="inter_task_dependency_type" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Soft" sequence="2" value="soft"/>
+                <element inactive_on_update="false" label="Hard" sequence="1" value="hard"/>
+            </choice>
+        </element>
+        <element default="true" hint="If set to true calculation brs on the table will be executed else they will not" label="Run calculation brs" max_length="40" name="run_calc_brs" read_only="true" read_only_option="client_script_modifiable" type="boolean"/>
+        <element default="global" hint="Domain to which the relation belongs" label="Domain" max_length="32" name="sys_domain" type="domain_id"/>
+        <index name="index">
+            <element name="parent_top_task"/>
+        </index>
+        <index name="index2">
+            <element name="sys_domain"/>
+        </index>
+        <index name="index3">
+            <element name="child_top_task"/>
+        </index>
+        <index name="index4">
+            <element name="orig_sys_id"/>
+        </index>
+    </element>
+</database>

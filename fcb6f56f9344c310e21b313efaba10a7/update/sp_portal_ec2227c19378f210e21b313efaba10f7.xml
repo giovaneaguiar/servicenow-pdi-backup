@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_portal">
+    <sp_portal action="INSERT_OR_UPDATE">
+        <alternate_portal/>
+        <communication_channels/>
+        <css_variables/>
+        <dark_theme/>
+        <default>false</default>
+        <embeddable_macroponents/>
+        <enable_ais>false</enable_ais>
+        <enable_certificate_based_authentication>false</enable_certificate_based_authentication>
+        <enable_embeddables>false</enable_embeddables>
+        <enable_favorites>false</enable_favorites>
+        <hide_portal_name>false</hide_portal_name>
+        <homepage display_value="ic_home">d52e5b1693493a10e21b313efaba10a0</homepage>
+        <icon/>
+        <inactive>false</inactive>
+        <kb_knowledge_base/>
+        <kb_knowledge_page/>
+        <login_page/>
+        <logo>9cee600d935e3650e21b313efaba10fd</logo>
+        <logo_alt_text/>
+        <notfound_page/>
+        <quick_start_config/>
+        <rtl_enabled>false</rtl_enabled>
+        <sc_catalog/>
+        <sc_catalog_page/>
+        <sc_category_page/>
+        <search_application/>
+        <search_results_configuration/>
+        <sp_chat_queue/>
+        <sp_rectangle_menu/>
+        <sys_class_name>sp_portal</sys_class_name>
+        <sys_created_by>giovane.aguiar</sys_created_by>
+        <sys_created_on>2025-10-23 19:00:16</sys_created_on>
+        <sys_id>ec2227c19378f210e21b313efaba10f7</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_name>Pró-Reitoria de Pós-Graduação e Pesquisa</sys_name>
+        <sys_package display_value="Global" source="global">global</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Backup Global">fcb6f56f9344c310e21b313efaba10a7</sys_scope>
+        <sys_update_name>sp_portal_ec2227c19378f210e21b313efaba10f7</sys_update_name>
+        <sys_updated_by>giovane.aguiar</sys_updated_by>
+        <sys_updated_on>2026-01-05 19:21:10</sys_updated_on>
+        <theme display_value="ESC Theme">cef4eb8623882300fb0c949e27bf65cb</theme>
+        <title>Pró-Reitoria de Pós-Graduação e Pesquisa</title>
+        <ts_index_group/>
+        <url_suffix>propp</url_suffix>
+    </sp_portal>
+    <sys_translated_text action="delete_multiple" query="documentkey=ec2227c19378f210e21b313efaba10f7"/>
+    <sys_attachment action="INSERT_OR_UPDATE">
+        <average_image_color>#b41d23</average_image_color>
+        <chunk_size_bytes>700000</chunk_size_bytes>
+        <compressed>true</compressed>
+        <content_type>image/jpeg</content_type>
+        <file_name>logo</file_name>
+        <hash>5c85893f84c04c15b146159333d321543394e523eefb7576d01e18a411b018ff</hash>
+        <image_height>200</image_height>
+        <image_width>200</image_width>
+        <size_bytes>4571</size_bytes>
+        <size_compressed>4132</size_compressed>
+        <state>available</state>
+        <sys_created_by>giovane.aguiar</sys_created_by>
+        <sys_created_on>2026-01-05 19:21:10</sys_created_on>
+        <sys_id>9cee600d935e3650e21b313efaba10fd</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_updated_by>giovane.aguiar</sys_updated_by>
+        <sys_updated_on>2026-01-05 19:21:10</sys_updated_on>
+        <table_name>ZZ_YYsp_portal</table_name>
+        <table_sys_id>ec2227c19378f210e21b313efaba10f7</table_sys_id>
+    </sys_attachment>
+    <sys_attachment_doc action="INSERT_OR_UPDATE">
+        <data>H4sIAAAAAAAA/w==</data>
+        <length>16</length>
+        <position>0</position>
+        <sys_attachment display_value="logo" sys_id="9cee600d935e3650e21b313efaba10fd">9cee600d935e3650e21b313efaba10fd</sys_attachment>
+        <sys_created_by>giovane.aguiar</sys_created_by>
+        <sys_created_on>2026-01-05 19:21:10</sys_created_on>
+        <sys_id>dcee600d935e3650e21b313efaba10fd</sys_id>
+    </sys_attachment_doc>
+    <sys_attachment_doc action="INSERT_OR_UPDATE">
+        <data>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</data>
+        <length>5496</length>
+        <position>1</position>
+        <sys_attachment display_value="logo" sys_id="9cee600d935e3650e21b313efaba10fd">9cee600d935e3650e21b313efaba10fd</sys_attachment>
+        <sys_created_by>giovane.aguiar</sys_created_by>
+        <sys_created_on>2026-01-05 19:21:10</sys_created_on>
+        <sys_id>50ee600d935e3650e21b313efaba10fe</sys_id>
+    </sys_attachment_doc>
+</record_update>

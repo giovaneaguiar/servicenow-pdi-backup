@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="6200db3e934c8710e21b313efaba102a" label="Aggregated feedback" max_length="40" name="cf_aggregated_feedback" type="collection">
+        <element hint="Aggregated score" label="Score" max_length="40" name="score" type="integer"/>
+        <element default="global" hint="Domain to which the aggregated feedback belongs" label="Domain" max_length="32" name="sys_domain" type="domain_id"/>
+        <element attributes="encode_utf8=false" hint="Type of the feedback" label="Feedback Type" max_length="32" name="feedback_type" reference="cf_feedback_type" type="reference"/>
+        <element dependent="parent_table" label="Parent Id" max_length="32" name="parent_id" type="document_id"/>
+        <element attributes="base_start=true" label="Parent Table" max_length="80" name="parent_table" type="table_name"/>
+        <index name="index">
+            <element name="feedback_type"/>
+        </index>
+        <index name="index2">
+            <element name="parent_id"/>
+        </index>
+        <index name="index3">
+            <element name="sys_domain"/>
+        </index>
+    </element>
+</database>

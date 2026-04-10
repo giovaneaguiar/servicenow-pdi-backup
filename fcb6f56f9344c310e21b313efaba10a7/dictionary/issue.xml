@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" audit="true" db_object_id="91df4f3a934c8710e21b313efaba1074" extends="task" label="Issue" max_length="40" name="issue" type="collection">
+        <element attributes="encode_utf8=false" label="Top Program" max_length="32" name="top_program" read_only="true" read_only_option="client_script_modifiable" reference="pm_program" type="reference"/>
+        <element attributes="encode_utf8=false" label="Top Task" max_length="32" name="top_task" read_only="true" read_only_option="client_script_modifiable" reference="task" type="reference"/>
+        <element attributes="encode_utf8=false" label="Original parent" max_length="32" name="original_parent" read_only="true" read_only_option="client_script_modifiable" reference="task" type="reference"/>
+        <element default="true" label="Show on project status report" max_length="40" name="show_on_status_report" type="boolean"/>
+        <element attributes="encode_utf8=false" label="Top Portfolio" max_length="32" name="top_portfolio" read_only="true" read_only_option="client_script_modifiable" reference="pm_portfolio" type="reference"/>
+        <element attributes="omit_sys_original=true" label="Estimated Cost" max_length="20" name="estimated_cost" type="currency"/>
+    </element>
+</database>

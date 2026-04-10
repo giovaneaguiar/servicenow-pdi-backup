@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>giovane.aguiar</sys_created_by>
+        <sys_created_on>2026-04-08 17:23:07</sys_created_on>
+        <sys_id>71bf03f6934c8710e21b313efaba10ea</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>planned_task_rollup.*.project_user</sys_name>
+        <sys_package display_value="Planned Task_v2" source="com.snc.planned_task_v2">48bf4bb6934c8710e21b313efaba103a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Backup Global">fcb6f56f9344c310e21b313efaba10a7</sys_scope>
+        <sys_security_acl display_value="planned_task_rollup.*">f1bf03f6934c8710e21b313efaba10e7</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_71bf03f6934c8710e21b313efaba10ea</sys_update_name>
+        <sys_updated_by>giovane.aguiar</sys_updated_by>
+        <sys_updated_on>2026-04-08 17:23:07</sys_updated_on>
+        <sys_user_role display_value="project_user" name="project_user">59bf8fb6934c8710e21b313efaba108c</sys_user_role>
+    </sys_security_acl_role>
+</record_update>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true,ignore_delete_children=true" audit="true" db_object_id="d8909ff6938c8710e21b313efaba101a" extends="rm_release" label="Sprint" max_length="40" name="rm_sprint" type="collection">
+        <element default="0" hint="Sum of the story points of completed stories" label="Completed points" max_length="40" name="actual_points" read_only="true" read_only_option="strict_read_only" type="integer"/>
+        <element default="0" hint="The number of points committed to when a sprint is started" label="Total committed points" max_length="40" name="committed_points" read_only="true" read_only_option="strict_read_only" type="integer"/>
+        <element hint="An estimated amount of effort that can be completed in this sprint" label="Points" max_length="40" name="points" type="integer"/>
+        <element default="0" hint="Points of all stories for this sprint" label="Current scope points" max_length="40" name="story_points" read_only="true" read_only_option="strict_read_only" type="integer"/>
+        <element attributes="encode_utf8=false" hint="The team from which team members are imported" label="Team" max_length="32" name="release_team" reference="scrum_pp_team" reference_qual="javascript:'sys_idIN'+ScrumSecurityManager.getSprintDotReleaseTeam(current).join(',')" type="reference"/>
+        <element attributes="encode_utf8=false" hint="Identifies the release that this sprint belongs to" label="Release" mandatory="true" max_length="32" name="release" reference="rm_release_scrum" reference_floats="true" type="reference"/>
+    </element>
+</database>

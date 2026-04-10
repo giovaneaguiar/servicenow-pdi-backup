@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="bfef4bba934c8710e21b313efaba10e1" label="Resource Role" max_length="40" name="resource_role" type="collection">
+        <element attributes="edge_encryption_enabled=true" label="Description" max_length="1000" name="description" type="string"/>
+        <element default="global" hint="Domain to which the resource_role belongs" label="Domain" max_length="32" name="sys_domain" type="domain_id"/>
+        <element attributes="edge_encryption_enabled=true" display="true" label="Name" max_length="100" name="role" type="string" unique="true"/>
+        <element attributes="omit_sys_original=true" label="Hourly rate" max_length="20" name="hourly_rate" type="currency"/>
+        <index name="index" unique="true">
+            <element name="role"/>
+        </index>
+        <index name="index2">
+            <element name="sys_domain"/>
+        </index>
+    </element>
+</database>

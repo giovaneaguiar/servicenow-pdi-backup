@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="" label="Fiscal calendar group" language="en" table="business_calendar_group_fiscal">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element/>
+            <help/>
+            <hint/>
+            <label>Fiscal calendar group</label>
+            <language>en</language>
+            <name>business_calendar_group_fiscal</name>
+            <plural>Fiscal calendar groups</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2026-04-08 17:24:10</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Fiscal calendar group</sys_name>
+            <sys_package display_value="Fiscal Calendar" source="com.snc.fiscal_calendar">0dff03fa934c8710e21b313efaba104d</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Backup Global">fcb6f56f9344c310e21b313efaba10a7</sys_scope>
+            <sys_update_name>sys_documentation_business_calendar_group_fiscal__en</sys_update_name>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2026-04-08 17:24:10</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

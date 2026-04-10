@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="b5ffc3fa934c8710e21b313efaba10d4" label="Actuals Log" max_length="40" name="itfm_actuals_run_log" type="collection">
+        <element attributes="edge_encryption_enabled=true" label="Last Budget Keys Run" max_length="40" name="last_plan_keys_run" read_only="true" read_only_option="strict_read_only" type="glide_date_time"/>
+        <element attributes="encode_utf8=false" hint="Planning period" label="Fiscal period" mandatory="true" max_length="32" name="fiscal_period" reference="fiscal_period" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" label="Last Actuals Run" max_length="40" name="last_actuals_run" read_only="true" read_only_option="strict_read_only" type="glide_date_time"/>
+        <element attributes="encode_utf8=false" label="Budget Definition" mandatory="true" max_length="32" name="plan_definition" reference="itfm_plan_definition" type="reference"/>
+        <element default="0" hint="Unaccounted Cost in Global Currency" label="Unaccounted Cost in Global Currency" max_length="15" name="unaccounted_cost_global" read_only="true" read_only_option="strict_read_only" type="decimal"/>
+        <element choice="1" default="not-run" label="Actuals Status" max_length="40" name="actuals_status" read_only="true" read_only_option="strict_read_only" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Failed" sequence="4" value="failed"/>
+                <element inactive_on_update="false" label="Not Run" sequence="1" value="not-run"/>
+                <element inactive_on_update="false" label="Queued" sequence="5" value="queued"/>
+                <element inactive_on_update="false" label="Run" sequence="2" value="run"/>
+                <element inactive_on_update="false" label="Running" sequence="6" value="running"/>
+                <element inactive_on_update="false" label="Run With Exceptions" sequence="3" value="run-with-exceptions"/>
+                <element inactive_on_update="false" label="Stopping" sequence="7" value="stopping"/>
+            </choice>
+        </element>
+        <index name="index">
+            <element name="fiscal_period"/>
+        </index>
+        <index name="index2">
+            <element name="plan_definition"/>
+        </index>
+    </element>
+</database>

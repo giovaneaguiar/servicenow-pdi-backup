@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_instance">
+    <sp_instance action="DELETE">
+        <active>true</active>
+        <class_name/>
+        <color>default</color>
+        <css/>
+        <glyph/>
+        <id/>
+        <order>1</order>
+        <roles/>
+        <short_description/>
+        <size>md</size>
+        <sp_column display_value="1">033c88ff9367e610e21b313efaba1042</sp_column>
+        <sp_widget display_value="SIGA - Vida Acadêmica">0d9d44e693122e50e21b313efaba1016</sp_widget>
+        <sys_class_name>sp_instance</sys_class_name>
+        <sys_created_by>giovane.aguiar</sys_created_by>
+        <sys_created_on>2025-08-30 13:00:31</sys_created_on>
+        <sys_id>544cc8ff9367e610e21b313efaba10da</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Global" source="global">global</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Global">global</sys_scope>
+        <sys_update_name>sp_instance_544cc8ff9367e610e21b313efaba10da</sys_update_name>
+        <sys_updated_by>giovane.aguiar</sys_updated_by>
+        <sys_updated_on>2025-08-30 13:00:31</sys_updated_on>
+        <title/>
+        <url/>
+        <widget_parameters/>
+    </sp_instance>
+    <sys_translated_text action="DELETE" query="documentkey=544cc8ff9367e610e21b313efaba10da"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Global">global</application>
+        <file_path/>
+        <instance_id>81b2fd743ba82e54986d048aa4e45ad4</instance_id>
+        <instance_name>dev309903</instance_name>
+        <name>sp_instance_544cc8ff9367e610e21b313efaba10da</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_instance"><sp_instance action="INSERT_OR_UPDATE"><active>true</active><class_name/><color>default</color><css/><glyph/><id/><order>1</order><roles/><short_description/><size>md</size><sp_column display_value="1">033c88ff9367e610e21b313efaba1042</sp_column><sp_widget display_value="SIGA - Vida Acadêmica">0d9d44e693122e50e21b313efaba1016</sp_widget><sys_class_name>sp_instance</sys_class_name><sys_created_by>giovane.aguiar</sys_created_by><sys_created_on>2025-08-30 13:00:31</sys_created_on><sys_id>544cc8ff9367e610e21b313efaba10da</sys_id><sys_mod_count>0</sys_mod_count><sys_name/><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sp_instance_544cc8ff9367e610e21b313efaba10da</sys_update_name><sys_updated_by>giovane.aguiar</sys_updated_by><sys_updated_on>2025-08-30 13:00:31</sys_updated_on><title/><url/><widget_parameters/></sp_instance><sys_translated_text action="delete_multiple" query="documentkey=544cc8ff9367e610e21b313efaba10da"/></record_update>]]></payload>
+        <payload_hash>-619228263</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source>7ca39aecc891221055906c7518aa2d62</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>giovane.aguiar</sys_created_by>
+        <sys_created_on>2025-08-30 13:00:31</sys_created_on>
+        <sys_id>944cc8ff9367e610e21b313efaba10dd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>198fb10ae750000001</sys_recorded_at>
+        <sys_updated_by>giovane.aguiar</sys_updated_by>
+        <sys_updated_on>2025-08-30 13:00:31</sys_updated_on>
+        <type>Instance</type>
+        <update_guid>984cc8ff7567e61035eec3d1212a0adc</update_guid>
+        <update_guid_history>984cc8ff7567e61035eec3d1212a0adc:-619228263</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="">4ac8543393e7e610e21b313efaba10e4</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>giovane.aguiar</sys_created_by>
+        <sys_created_on>2025-08-30 13:55:15</sys_created_on>
+        <sys_db_object display_value="" name="sp_instance">sp_instance</sys_db_object>
+        <sys_id>07b3282c5f644f818067c420ce0341d1</sys_id>
+        <sys_metadata>544cc8ff9367e610e21b313efaba10da</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Global" source="global">global</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Backup Global">fcb6f56f9344c310e21b313efaba10a7</sys_scope>
+        <sys_scope_delete display_value="">3a08cd4d4e9544da90041791f25d2984</sys_scope_delete>
+        <sys_update_name>sys_metadata_delete_07b3282c5f644f818067c420ce0341d1</sys_update_name>
+        <sys_update_version display_value="sp_instance_544cc8ff9367e610e21b313efaba10da">944cc8ff9367e610e21b313efaba10dd</sys_update_version>
+        <sys_updated_by>giovane.aguiar</sys_updated_by>
+        <sys_updated_on>2025-08-30 13:55:15</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

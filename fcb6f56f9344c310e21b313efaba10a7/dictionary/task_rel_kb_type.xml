@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true,update_synch=true" db_object_id="00bf4bb6934c8710e21b313efaba107b" extends="sys_metadata" label="Knowledge / Task Relationship" max_length="40" name="task_rel_kb_type" type="collection">
+        <element attributes="edge_encryption_enabled=true" calculation="current.parent_descriptor.getDisplayValue() + '::' + current.child_descriptor.getDisplayValue()" label="Name" max_length="40" name="name" type="string" virtual="true"/>
+        <element label="Child descriptor" max_length="40" name="child_descriptor" type="translated_field"/>
+        <element label="Parent descriptor" max_length="40" name="parent_descriptor" type="translated_field"/>
+    </element>
+</database>

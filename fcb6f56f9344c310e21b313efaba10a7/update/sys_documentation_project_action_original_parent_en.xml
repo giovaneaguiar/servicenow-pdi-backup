@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="original_parent" label="Original parent" language="en" table="project_action">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>original_parent</element>
+            <help/>
+            <hint/>
+            <label>Original parent</label>
+            <language>en</language>
+            <name>project_action</name>
+            <plural>Original parents</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2026-04-08 17:27:36</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Original parent</sys_name>
+            <sys_package display_value="Project Management" source="com.snc.project_management_v3">48bf4bb6934c8710e21b313efaba1038</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Backup Global">fcb6f56f9344c310e21b313efaba10a7</sys_scope>
+            <sys_update_name>sys_documentation_project_action_original_parent_en</sys_update_name>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2026-04-08 17:27:36</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

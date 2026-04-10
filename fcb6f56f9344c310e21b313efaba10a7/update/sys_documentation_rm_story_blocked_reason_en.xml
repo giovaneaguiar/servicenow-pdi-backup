@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="blocked_reason" label="Blocked reason" language="en" table="rm_story">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>blocked_reason</element>
+            <help/>
+            <hint>The reason for the story being blocked</hint>
+            <label>Blocked reason</label>
+            <language>en</language>
+            <name>rm_story</name>
+            <plural>Blocked reasons</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2026-04-08 17:28:33</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Blocked reason</sys_name>
+            <sys_package display_value="SPM Agile Common" source="com.snc.spm_agile_common">f590d33a938c8710e21b313efaba101a</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Backup Global">fcb6f56f9344c310e21b313efaba10a7</sys_scope>
+            <sys_update_name>sys_documentation_rm_story_blocked_reason_en</sys_update_name>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2026-04-08 17:28:33</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

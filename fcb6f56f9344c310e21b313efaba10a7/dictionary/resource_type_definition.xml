@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true,update_synch=true" db_object_id="b71097be934c8710e21b313efaba106b" extends="sys_metadata" label="Cost Type Definition" max_length="40" name="resource_type_definition" read_roles="project_manager,demand_manager,program_manager,portfolio_manager,financial_mgmt_admin" type="collection">
+        <element attributes="encode_utf8=false" default="global" hint="Cost Type Definition being overridden by the current record" label="Overrides" max_length="32" name="sys_overrides" reference="resource_type_definition" type="reference"/>
+        <element attributes="encode_utf8=false" label="Gl account" max_length="32" name="gl_account" reference="itfm_gl_accounts" type="reference"/>
+        <element display="true" label="Name" mandatory="true" max_length="40" name="name" type="translated_text"/>
+        <element default="global" hint="Domain to which the cost type definition belongs" label="Domain" max_length="32" name="sys_domain" type="domain_id"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" default="capex" hint="Type of expense" label="Expense type" mandatory="true" max_length="40" name="expense_type" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Capex" sequence="1" value="capex"/>
+                <element inactive_on_update="false" label="Opex" sequence="2" value="opex"/>
+            </choice>
+        </element>
+        <index name="index">
+            <element name="gl_account"/>
+        </index>
+        <index name="index2">
+            <element name="sys_domain"/>
+        </index>
+        <index name="index3">
+            <element name="sys_overrides"/>
+        </index>
+    </element>
+</database>

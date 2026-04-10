@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" audit="true" db_object_id="ed90933a938c8710e21b313efaba1081" extends="scrum_pp_team_member" label="Sprint team member" max_length="40" name="scrum_pp_sprint_team_member" type="collection">
+        <element default="0" hint="The planned number of points a team member can contribute for this sprint" label="Planned points" max_length="40" name="planned_points" type="integer"/>
+        <element attributes="encode_utf8=false" hint="Identifies sprint this member belongs to" label="Sprint" max_length="32" name="sprint" read_only="true" read_only_option="strict_read_only" reference="rm_sprint" reference_floats="true" type="reference"/>
+        <index name="index">
+            <element name="sprint"/>
+        </index>
+    </element>
+</database>

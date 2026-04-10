@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" audit="true" db_object_id="8990133a938c8710e21b313efaba10f7" extends="scrum_pp_team_member" label="Release team member" max_length="40" name="scrum_pp_release_team_member" type="collection">
+        <element default="0" hint="The default number of points that a team member can contribute towards a sprint" label="Default sprint points" max_length="40" name="default_sprint_points" type="integer"/>
+    </element>
+</database>

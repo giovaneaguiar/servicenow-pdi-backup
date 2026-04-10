@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_embedded_tour_guide">
+    <sys_embedded_tour_guide action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <additional_parameters/>
+        <autolaunch_order>0</autolaunch_order>
+        <context>siga?id=kb_view&amp;gtd_portal_title=SIGA&amp;gtd_page_title=Knowledge Base</context>
+        <description/>
+        <has_concl>false</has_concl>
+        <has_intro>false</has_intro>
+        <name>Teste Giovane</name>
+        <options/>
+        <roles/>
+        <route_parameters/>
+        <sn_created>false</sn_created>
+        <sp_page display_value="kb_view">db9fcab847101200ba13a5554ee490cf</sp_page>
+        <sp_portal display_value="SIGA">a637fe7a93312210e21b313efaba10d5</sp_portal>
+        <status>draft</status>
+        <sys_class_name>sys_embedded_tour_guide</sys_class_name>
+        <sys_created_by>giovane.aguiar</sys_created_by>
+        <sys_created_on>2026-02-10 13:43:04</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>3abafcac938b7210e21b313efaba10be</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Teste Giovane</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Global" source="global">global</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Backup Global">fcb6f56f9344c310e21b313efaba10a7</sys_scope>
+        <sys_update_name>sys_embedded_tour_guide_3abafcac938b7210e21b313efaba10be</sys_update_name>
+        <sys_updated_by>giovane.aguiar</sys_updated_by>
+        <sys_updated_on>2026-02-10 13:43:04</sys_updated_on>
+        <tour_id>TOUR0000033</tour_id>
+        <type>service_portal</type>
+    </sys_embedded_tour_guide>
+</record_update>

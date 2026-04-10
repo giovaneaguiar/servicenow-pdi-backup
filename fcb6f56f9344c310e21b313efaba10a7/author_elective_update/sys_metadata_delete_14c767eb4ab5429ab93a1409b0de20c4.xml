@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_category">
+    <sc_cat_item_category action="DELETE">
+        <sc_cat_item display_value="Submeter Projeto de Iniciação Científica">80f0bf4593b8f210e21b313efaba1005</sc_cat_item>
+        <sc_category display_value="Services">109f0438c6112276003ae8ac13e7009d</sc_category>
+        <sys_class_name>sc_cat_item_category</sys_class_name>
+        <sys_created_by>giovane.aguiar</sys_created_by>
+        <sys_created_on>2025-10-23 19:56:55</sys_created_on>
+        <sys_id>2a617b8593b8f210e21b313efaba1029</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Services.Submeter Projeto de Iniciação Científica</sys_name>
+        <sys_package display_value="Global" source="global">global</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Global">global</sys_scope>
+        <sys_update_name>sc_cat_item_category_2a617b8593b8f210e21b313efaba1029</sys_update_name>
+        <sys_updated_by>giovane.aguiar</sys_updated_by>
+        <sys_updated_on>2025-10-23 19:56:55</sys_updated_on>
+    </sc_cat_item_category>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Global">global</application>
+        <file_path/>
+        <instance_id>81b2fd743ba82e54986d048aa4e45ad4</instance_id>
+        <instance_name>dev309903</instance_name>
+        <name>sc_cat_item_category_2a617b8593b8f210e21b313efaba1029</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_category"><sc_cat_item_category action="INSERT_OR_UPDATE"><sc_cat_item display_value="Submeter Projeto de Iniciação Científica">80f0bf4593b8f210e21b313efaba1005</sc_cat_item><sc_category display_value="Services">109f0438c6112276003ae8ac13e7009d</sc_category><sys_class_name>sc_cat_item_category</sys_class_name><sys_created_by>giovane.aguiar</sys_created_by><sys_created_on>2025-10-23 19:56:55</sys_created_on><sys_id>2a617b8593b8f210e21b313efaba1029</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Services.Submeter Projeto de Iniciação Científica</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sc_cat_item_category_2a617b8593b8f210e21b313efaba1029</sys_update_name><sys_updated_by>giovane.aguiar</sys_updated_by><sys_updated_on>2025-10-23 19:56:55</sys_updated_on></sc_cat_item_category></record_update>]]></payload>
+        <payload_hash>-886785174</payload_hash>
+        <record_name>Services.Submeter Projeto de Iniciação Científica</record_name>
+        <reverted_from/>
+        <source>7ca39aecc891221055906c7518aa2d62</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>giovane.aguiar</sys_created_by>
+        <sys_created_on>2025-10-23 19:56:55</sys_created_on>
+        <sys_id>6a617b8593b8f210e21b313efaba102d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19a12a5522b0000001</sys_recorded_at>
+        <sys_updated_by>giovane.aguiar</sys_updated_by>
+        <sys_updated_on>2025-10-23 19:56:55</sys_updated_on>
+        <type>Catalog Item Category</type>
+        <update_guid>6e617b8590b8f21021a15acf4672122c</update_guid>
+        <update_guid_history>6e617b8590b8f21021a15acf4672122c:-886785174</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Services.Submeter Projeto de Iniciação Científica">95ef7d4293303a10e21b313efaba10bf</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>giovane.aguiar</sys_created_by>
+        <sys_created_on>2025-10-26 14:14:52</sys_created_on>
+        <sys_db_object display_value="" name="sc_cat_item_category">sc_cat_item_category</sys_db_object>
+        <sys_id>14c767eb4ab5429ab93a1409b0de20c4</sys_id>
+        <sys_metadata>2a617b8593b8f210e21b313efaba1029</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Services.Submeter Projeto de Iniciação Científica</sys_name>
+        <sys_package display_value="Global" source="global">global</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Backup Global">fcb6f56f9344c310e21b313efaba10a7</sys_scope>
+        <sys_scope_delete display_value="">3a08cd4d4e9544da90041791f25d2984</sys_scope_delete>
+        <sys_update_name>sys_metadata_delete_14c767eb4ab5429ab93a1409b0de20c4</sys_update_name>
+        <sys_update_version display_value="sc_cat_item_category_2a617b8593b8f210e21b313efaba1029">6a617b8593b8f210e21b313efaba102d</sys_update_version>
+        <sys_updated_by>giovane.aguiar</sys_updated_by>
+        <sys_updated_on>2025-10-26 14:14:52</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

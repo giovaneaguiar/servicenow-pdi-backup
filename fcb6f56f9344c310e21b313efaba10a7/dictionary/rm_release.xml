@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" audit="true" db_object_id="5380dbf6938c8710e21b313efaba1065" extends="planned_task" label="Release" max_length="40" name="rm_release" type="collection">
+        <element choice="1" label="Release type" max_length="40" name="release_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Upgrade" sequence="3" value="upgrade"/>
+                <element inactive_on_update="false" label="Maintenance" sequence="4" value="maintenance"/>
+                <element inactive_on_update="false" label="Major" sequence="1" value="major"/>
+                <element inactive_on_update="false" label="Patch" sequence="4" value="patch"/>
+                <element inactive_on_update="false" label="Minor" sequence="2" value="minor"/>
+                <element inactive_on_update="false" label="Emergency" sequence="4" value="emergency"/>
+            </choice>
+        </element>
+        <element choice="1" label="Release phase" max_length="40" name="release_phase" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Deployment" sequence="4" value="deployment"/>
+                <element inactive_on_update="false" label="Development" sequence="3" value="development"/>
+                <element inactive_on_update="false" label="QA" sequence="4" value="QA"/>
+                <element inactive_on_update="false" label="Requirement Gathering" sequence="1" value="requirement_gathering"/>
+                <element inactive_on_update="false" label="Build" sequence="4" value="build"/>
+                <element inactive_on_update="false" label="Design" sequence="2" value="desing"/>
+                <element inactive_on_update="false" label="User Acceptance" sequence="4" value="user_acceptance"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" label="Visited States" max_length="255" name="visited_state" read_only="true" read_only_option="client_script_modifiable" type="string"/>
+    </element>
+</database>

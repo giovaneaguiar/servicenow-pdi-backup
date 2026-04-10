@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="use_time_worked" label="Use time worked" language="en" table="fm_task_rate_card">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>use_time_worked</element>
+            <help/>
+            <hint>check to use time worked and billable rates to generate expense amount, unchecked will use 'Task rate' value</hint>
+            <label>Use time worked</label>
+            <language>en</language>
+            <name>fm_task_rate_card</name>
+            <plural>Use time worked</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2026-04-08 17:23:14</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Use time worked</sys_name>
+            <sys_package display_value="Cost Management" source="com.snc.cost_management">2abf07f6934c8710e21b313efaba1092</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Backup Global">fcb6f56f9344c310e21b313efaba10a7</sys_scope>
+            <sys_update_name>sys_documentation_fm_task_rate_card_use_time_worked_en</sys_update_name>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2026-04-08 17:23:14</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

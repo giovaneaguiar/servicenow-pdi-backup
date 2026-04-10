@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true,live_feed=true" db_object_id="cbff8bfa934c8710e21b313efaba1053" label="Plan Item Breakdown" max_length="40" name="itfm_pi_breakdown" type="collection">
+        <element attributes="encode_utf8=false" label="Fiscal Period" mandatory="true" max_length="32" name="fiscal_period" reference="fiscal_period" type="reference"/>
+        <element hint="Will be checked if the amount is manually overridden" label="Amount Overrided" max_length="40" name="amount_overrided" type="boolean"/>
+        <element default="0" hint="Cost in Plan Currency" label="Cost in Plan Currency" max_length="15" name="cost_plan" read_only="true" read_only_option="strict_read_only" type="decimal"/>
+        <element label="Actuals Stamped" max_length="40" name="actuals_stamped" type="boolean"/>
+        <element default="0" hint="Cost" label="Cost in Local Currency" max_length="15" name="cost" type="decimal"/>
+        <element default="0" hint="Cost in Global Currency" label="Cost" max_length="15" name="cost_global" read_only="true" read_only_option="strict_read_only" type="decimal"/>
+        <element default="0" hint="Last Forecast Amount in Global Currency" label="Last Forecast" max_length="15" name="promoted_amount_global" read_only="true" read_only_option="strict_read_only" type="decimal"/>
+        <element default="0" hint="Last Forecasted Amount in Plan Currency" label="Last Forecasted Amount in Plan Currency" max_length="15" name="promoted_amount_plan" read_only="true" read_only_option="strict_read_only" type="decimal"/>
+        <element attributes="encode_utf8=false" label="Plan Item" mandatory="true" max_length="32" name="plan_item" reference="itfm_plan_item" type="reference"/>
+        <element attributes="encode_utf8=false" label="Financial Reference Rate" max_length="32" name="fx_rate" reference="itfm_fx_rate" reference_qual="javascript:new ITFM_Budgeting().relatedGlobalExchangeRatesOfBudgetItem(current)" type="reference"/>
+        <element default="0" hint="Last Forecasted Amount" label="Last Forecasted Amount" max_length="15" name="promoted_amount" type="decimal"/>
+        <element attributes="encode_utf8=false" label="Related Plan Actual" max_length="32" name="plan_actuals" reference="itfm_ai_breakdown" type="reference"/>
+        <element choice="3" default="javascript:current.getTableName();" label="Class" max_length="80" name="sys_class_name" type="sys_class_name">
+            <choice/>
+        </element>
+        <element default="0" hint="Proposed Amount in Global Currency" label="Proposed Amount in Global Currency" max_length="15" name="proposed_amount_global" read_only="true" read_only_option="strict_read_only" type="decimal"/>
+        <element default="0" hint="Proposed Amount in Plan Currency" label="Proposed Amount in Plan Currency" max_length="15" name="proposed_amount_plan" read_only="true" read_only_option="strict_read_only" type="decimal"/>
+        <element attributes="encode_utf8=false" label="Plan Reference Rate" max_length="32" name="fx_rate_plan" reference="itfm_fx_rate" reference_qual="javascript:new ITFM_Budgeting().relatedExchangeRatesOfBudgetItem(current)" type="reference"/>
+        <element default="0" hint="Proposed Amount" label="Proposed Amount" max_length="15" name="proposed_amount" type="decimal"/>
+        <element default="0" hint="Budget Amount in Global Currency" label="Budget" max_length="15" name="budgeted_amount_global" read_only="true" read_only_option="strict_read_only" type="decimal"/>
+        <element default="0" hint="Budgeted Amount in Plan Currency" label="Budgeted Amount in Plan Currency" max_length="15" name="budgeted_amount_plan" read_only="true" read_only_option="strict_read_only" type="decimal"/>
+        <element attributes="encode_utf8=false" label="Actuals through" mandatory="true" max_length="32" name="forecast_period" reference="fiscal_period" type="reference"/>
+        <element default="0" hint="Budgeted Amount" label="Budgeted Amount" max_length="15" name="budgeted_amount" type="decimal"/>
+        <element choice="1" default="full" hint="Budget Key Match" label="Budget Key Match" max_length="40" name="plan_key_match" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Full Match" sequence="1" value="full"/>
+                <element inactive_on_update="false" label="Partial Match" sequence="2" value="partial"/>
+            </choice>
+        </element>
+        <index name="index">
+            <element name="fiscal_period"/>
+        </index>
+        <index name="index2">
+            <element name="forecast_period"/>
+        </index>
+        <index name="index3">
+            <element name="fx_rate"/>
+        </index>
+        <index name="index4">
+            <element name="fx_rate_plan"/>
+        </index>
+        <index name="index5">
+            <element name="plan_actuals"/>
+        </index>
+        <index name="index6">
+            <element name="plan_item"/>
+        </index>
+        <index name="index7">
+            <element name="sys_class_name"/>
+        </index>
+    </element>
+</database>

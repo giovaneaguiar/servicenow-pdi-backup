@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" audit="true" db_object_id="ff805ff6938c8710e21b313efaba1037" extends="rm_feature" label="Defect" max_length="40" name="rm_defect" type="collection">
+        <element attributes="encode_utf8=false" hint="Identifies the product that this defect is associated with" label="Product" max_length="32" name="product" reference="cmdb_application_product_model" type="reference"/>
+        <element attributes="encode_utf8=false" label="Reported against" max_length="32" name="reported_against" reference="task" type="reference"/>
+        <index name="index">
+            <element name="reported_against"/>
+        </index>
+        <index name="index2">
+            <element name="product"/>
+        </index>
+    </element>
+</database>

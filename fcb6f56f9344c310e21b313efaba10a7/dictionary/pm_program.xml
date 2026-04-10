@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" audit="true" db_object_id="40ff8bba934c8710e21b313efaba10e7" extends="planned_task" label="Program" max_length="40" name="pm_program" type="collection">
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Investment Type" max_length="40" name="investment_type" type="string">
+            <choice>
+                <element inactive_on_update="false" label="End User Experience" sequence="2" value="end_user_experience"/>
+                <element inactive_on_update="false" label="Strategic Enabler" sequence="6" value="strategic_enabler"/>
+                <element inactive_on_update="false" label="Legal and Regulatory" sequence="3" value="legal_and_regulatory"/>
+                <element inactive_on_update="false" label="Revenue Generating" sequence="4" value="revenue_generating"/>
+                <element inactive_on_update="false" label="Cost Reduction" sequence="1" value="cost_reduction"/>
+                <element inactive_on_update="false" label="Service Sustaining" sequence="5" value="service_sustaining"/>
+            </choice>
+        </element>
+        <element attributes="array=denormalized,no_sort=true,slushbucket_ref_no_expand=true" label="Strategies" max_length="4000" name="strategic_objectives" reference="strategic_objective" type="glide_list"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" default="green" label="Cost Status" max_length="40" name="cost_status" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Green" sequence="1" value="green"/>
+                <element inactive_on_update="false" label="Yellow" sequence="2" value="yellow"/>
+                <element inactive_on_update="false" label="Red" sequence="3" value="red"/>
+            </choice>
+        </element>
+        <element attributes="encode_utf8=false" hint="Manager of this program" label="Program manager" max_length="32" name="program_manager" reference="sys_user" reference_qual="javascript:'roles='+SNC.PPMConfig.getProgramRole('manager', current.getTableName())" type="reference"/>
+        <element default="0" label="Score" max_length="15" name="score" type="decimal"/>
+        <element default="5" label="Value" max_length="15" name="score_value" type="decimal"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" default="green" label="Resource Status" max_length="40" name="resource_status" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Green" sequence="1" value="green"/>
+                <element inactive_on_update="false" label="Yellow" sequence="2" value="yellow"/>
+                <element inactive_on_update="false" label="Red" sequence="3" value="red"/>
+            </choice>
+        </element>
+        <element attributes="array=denormalized,no_sort=true,slushbucket_ref_no_expand=true" label="Project/Demand Portfolios" max_length="4000" name="related_portfolios" read_only="true" read_only_option="client_script_modifiable" reference="pm_portfolio" type="glide_list"/>
+        <element attributes="encode_utf8=false" label="Department" max_length="32" name="department" reference="cmn_department" reference_qual="javascript: current.business_unit ? 'business_unit=' + current.business_unit : ''" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" default="green" label="Schedule Status" max_length="40" name="schedule_status" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Green" sequence="1" value="green"/>
+                <element inactive_on_update="false" label="Yellow" sequence="2" value="yellow"/>
+                <element inactive_on_update="false" label="Red" sequence="3" value="red"/>
+            </choice>
+        </element>
+        <element attributes="encode_utf8=false,tree_picker=true" label="Business Unit" max_length="32" name="business_unit" reference="business_unit" type="reference"/>
+        <element default="5" label="Size" max_length="15" name="score_size" type="decimal"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" default="initiating" hint="Program phase" label="Phase" max_length="40" name="phase" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Initiating" sequence="1" value="initiating"/>
+                <element inactive_on_update="false" label="Closing" sequence="5" value="closing"/>
+                <element inactive_on_update="false" label="Planning" sequence="2" value="planning"/>
+                <element inactive_on_update="false" label="Executing" sequence="3" value="executing"/>
+                <element inactive_on_update="false" label="Delivering" sequence="4" value="delivering"/>
+            </choice>
+        </element>
+        <element attributes="array=denormalized,no_sort=true,slushbucket_ref_no_expand=true" label="Goals" max_length="4000" name="goals" reference="goal" reference_qual="javascript:'sys_idIN' + getGoalIds(current.portfolio, current.strategic_objectives)" type="glide_list"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" default="green" label="Scope Status" max_length="40" name="scope_status" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Red" sequence="3" value="red"/>
+                <element inactive_on_update="false" label="Green" sequence="1" value="green"/>
+                <element inactive_on_update="false" label="Yellow" sequence="2" value="yellow"/>
+            </choice>
+        </element>
+        <element attributes="array=denormalized,no_sort=true,slushbucket_ref_no_expand=true,tree_picker=true" label="Impacted Business Units" max_length="4000" name="impacted_business_units" reference="business_unit" type="glide_list"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" default="low" label="Risk" max_length="40" name="risk" type="string">
+            <choice>
+                <element inactive_on_update="false" label="High" sequence="2" value="high"/>
+                <element inactive_on_update="false" label="Moderate" sequence="3" value="moderate"/>
+                <element inactive_on_update="false" label="Low" sequence="4" value="low"/>
+                <element inactive_on_update="false" label="Planning" sequence="5" value="planning"/>
+                <element inactive_on_update="false" label="Critical" sequence="1" value="critical"/>
+            </choice>
+        </element>
+        <element default="5" label="Risk" max_length="15" name="score_risk" type="decimal"/>
+    </element>
+</database>

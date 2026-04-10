@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="2edf077a934c8710e21b313efaba108d" label="RIDAC Entry" max_length="40" name="ridac_m2m" type="collection">
+        <element attributes="encode_utf8=false" label="Issue" max_length="32" name="issue" read_only="true" read_only_option="client_script_modifiable" reference="issue" reference_cascade_rule="delete" type="reference"/>
+        <element attributes="base_start=true" label="Target" mandatory="true" max_length="80" name="target_table" read_only="true" read_only_option="client_script_modifiable" type="table_name"/>
+        <element attributes="encode_utf8=false" label="Action" max_length="32" name="project_action" read_only="true" read_only_option="client_script_modifiable" reference="project_action" reference_cascade_rule="delete" type="reference"/>
+        <element attributes="encode_utf8=false" label="To Task" mandatory="true" max_length="32" name="to_task" read_only="true" read_only_option="client_script_modifiable" reference="task" reference_cascade_rule="delete" type="reference"/>
+        <element dependent="source_table" label="Source Record" mandatory="true" max_length="32" name="source_record" read_only="true" read_only_option="client_script_modifiable" type="document_id"/>
+        <element default="global" hint="Domain to which the goal belongs" label="Domain" max_length="32" name="sys_domain" type="domain_id"/>
+        <element attributes="base_start=true" label="Source" mandatory="true" max_length="80" name="source_table" read_only="true" read_only_option="client_script_modifiable" type="table_name"/>
+        <element attributes="encode_utf8=false" label="Decision" max_length="32" name="dmn_decision" read_only="true" read_only_option="client_script_modifiable" reference="dmn_decision" reference_cascade_rule="delete" type="reference"/>
+        <element attributes="encode_utf8=false,readonly_clickthrough=true" label="From Task" mandatory="true" max_length="32" name="from_task" read_only="true" read_only_option="client_script_modifiable" reference="task" reference_cascade_rule="delete" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" default="associated" label="Mapping Type" max_length="40" name="mapping_type" read_only="true" read_only_option="client_script_modifiable" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Converted" sequence="1" value="converted"/>
+                <element inactive_on_update="false" label="Associated" sequence="2" value="associated"/>
+            </choice>
+        </element>
+        <element attributes="encode_utf8=false" label="Request Change" max_length="32" name="project_change_request" read_only="true" read_only_option="client_script_modifiable" reference="project_change_request" reference_cascade_rule="delete" type="reference"/>
+        <element attributes="encode_utf8=false" label="Risk" max_length="32" name="risk" read_only="true" read_only_option="client_script_modifiable" reference="risk" reference_cascade_rule="delete" type="reference"/>
+        <element dependent="target_table" label="Target Record" mandatory="true" max_length="32" name="target_record" read_only="true" read_only_option="client_script_modifiable" type="document_id"/>
+        <index name="index">
+            <element name="dmn_decision"/>
+        </index>
+        <index name="index2">
+            <element name="from_task"/>
+        </index>
+        <index name="index3">
+            <element name="issue"/>
+        </index>
+        <index name="index4">
+            <element name="project_action"/>
+        </index>
+        <index name="index5">
+            <element name="project_change_request"/>
+        </index>
+        <index name="index6">
+            <element name="risk"/>
+        </index>
+        <index name="index7">
+            <element name="source_record"/>
+        </index>
+        <index name="index8">
+            <element name="sys_domain"/>
+        </index>
+        <index name="index9">
+            <element name="target_record"/>
+        </index>
+        <index name="index10">
+            <element name="to_task"/>
+        </index>
+    </element>
+</database>

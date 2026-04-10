@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="4c10537e934c8710e21b313efaba10f7" extends="baseline_core" label="Project Baseline" max_length="40" name="pm_project_baseline" type="collection">
+        <element hint="Planned ROI in Percentage" label="Planned ROI %" max_length="15" name="roi" read_only="true" read_only_option="strict_read_only" type="decimal"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" choice_field="state" choice_table="task" default="-5" label="State" max_length="40" name="state" read_only="true" read_only_option="strict_read_only" type="string">
+            <choice/>
+        </element>
+        <element attributes="omit_sys_original=true" hint="Net Present Value" label="Net present value" max_length="20" name="npv_value" read_only="true" read_only_option="strict_read_only" type="currency"/>
+        <element hint="Discount Rate in Percentage" label="Discount Rate %" max_length="15" name="discount_rate" read_only="true" read_only_option="strict_read_only" type="decimal"/>
+        <element attributes="encode_utf8=false,readonly_clickthrough=true" hint="Project Origin" label="Project Origin" max_length="32" name="pm_project" read_only="true" read_only_option="strict_read_only" reference="pm_project" type="reference"/>
+        <element default="0" hint="Score for the Project" label="Score" max_length="15" name="score" read_only="true" read_only_option="strict_read_only" type="decimal"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:gs.nowDateTime()" hint="Planned end date is the planned end date of the project. " label="Planned end date" max_length="40" name="end_date" read_only="true" read_only_option="strict_read_only" type="glide_date_time"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" choice_field="phase" choice_table="pm_project" default="initiating" label="Phase" max_length="40" name="phase" read_only="true" read_only_option="strict_read_only" type="string">
+            <choice/>
+        </element>
+        <element attributes="edge_encryption_enabled=true" choice="3" choice_field="status" choice_table="planned_task" default="green" label="Status" max_length="40" name="status" read_only="true" read_only_option="strict_read_only" type="string">
+            <choice/>
+        </element>
+        <element attributes="edge_encryption_enabled=true" hint="Approved end date is the approved end date of the project." label="Approved end date" max_length="40" name="approved_end_date" read_only="true" read_only_option="strict_read_only" type="glide_date_time"/>
+        <element attributes="edge_encryption_enabled=true" hint="Approved start date is the approved start date of the project. " label="Approved start date" max_length="40" name="approved_start_date" read_only="true" read_only_option="strict_read_only" type="glide_date_time"/>
+        <element default="0" hint="Percentage of work completed" label="Percent complete" max_length="15" name="percent_complete" read_only="true" read_only_option="strict_read_only" type="percent_complete"/>
+        <element attributes="omit_sys_original=true" hint="Budget Cost for the Project" label="Budget cost" max_length="20" name="budget_cost" read_only="true" read_only_option="strict_read_only" type="currency"/>
+        <element attributes="omit_sys_original=true" label="Estimate to completion" max_length="20" name="estimate_to_completion" read_only="true" read_only_option="strict_read_only" type="currency"/>
+        <element attributes="edge_encryption_enabled=true,ignore_filter_on_new=true,ts_weight=50" default="javascript:getNextObjNumberPadded();" label="Number" max_length="40" name="number" read_only="true" read_only_option="strict_read_only" type="string"/>
+        <element attributes="omit_sys_original=true" label="Operating estimate at completion" max_length="20" name="opex_forecast_cost" read_only="true" read_only_option="strict_read_only" type="currency"/>
+        <element attributes="edge_encryption_enabled=true,knowledge_search=true,no_truncate=true,ts_weight=10" label="Short description" max_length="160" name="short_description" read_only="true" read_only_option="strict_read_only" type="string"/>
+        <element attributes="omit_sys_original=true" hint="Planned Return for the Project" label="Planned return" max_length="20" name="value" read_only="true" read_only_option="strict_read_only" type="currency"/>
+        <element attributes="omit_sys_original=true" label="Operating estimate to completion" max_length="20" name="opex_estimate_to_completion" read_only="true" read_only_option="strict_read_only" type="currency"/>
+        <element attributes="omit_sys_original=true" hint="Planned Benefit for the Project" label="Planned benefit" max_length="20" name="benefits" read_only="true" read_only_option="strict_read_only" type="currency"/>
+        <element attributes="omit_sys_original=true" label="Capital estimate to completion" max_length="20" name="capex_estimate_to_completion" read_only="true" read_only_option="strict_read_only" type="currency"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:gs.nowDateTime()" hint="Planned start date is the planned start date of the project. " label="Planned start date" max_length="40" name="start_date" read_only="true" read_only_option="strict_read_only" type="glide_date_time"/>
+        <element attributes="omit_sys_original=true" hint="Resource Planned Cost for the Project" label="Resource planned cost" max_length="20" name="resource_planned_cost" read_only="true" read_only_option="strict_read_only" type="currency"/>
+        <element attributes="encode_utf8=false,readonly_clickthrough=true" label="Program" max_length="32" name="program" read_only="true" read_only_option="strict_read_only" reference="pm_program" type="reference"/>
+        <element attributes="omit_sys_original=true" label="Capital estimate at completion" max_length="20" name="capex_forecast_cost" read_only="true" read_only_option="strict_read_only" type="currency"/>
+        <element attributes="omit_sys_original=true" hint="Total Planned Cost for the Project" label="Total planned cost" max_length="20" name="cost" read_only="true" read_only_option="strict_read_only" type="currency"/>
+        <element hint="Internal Rate of Return in Percentage" label="Internal rate of return %" max_length="15" name="irr_value" read_only="true" read_only_option="strict_read_only" type="decimal"/>
+        <element attributes="omit_sys_original=true" label="Estimate at completion" max_length="20" name="forecast_cost" read_only="true" read_only_option="strict_read_only" type="currency"/>
+        <element attributes="omit_sys_original=true" hint="Planned Operating" label="Planned operating" max_length="20" name="opex_cost" read_only="true" read_only_option="strict_read_only" type="currency"/>
+        <element attributes="encode_utf8=false" label="Financial Baseline" max_length="32" name="planned_task_baseline" read_only="true" read_only_option="strict_read_only" reference="planned_task_baseline" reference_cascade_rule="delete" type="reference"/>
+        <element attributes="omit_sys_original=true" hint="Planned Capital" label="Planned capital" max_length="20" name="capex_cost" read_only="true" read_only_option="strict_read_only" type="currency"/>
+        <element attributes="omit_sys_original=true" hint="Resource Allocated Cost for the Project" label="Resource allocated cost" max_length="20" name="resource_allocated_cost" read_only="true" read_only_option="strict_read_only" type="currency"/>
+        <element attributes="encode_utf8=false,readonly_clickthrough=true" label="Portfolio" max_length="32" name="portfolio" read_only="true" read_only_option="strict_read_only" reference="pm_portfolio" type="reference"/>
+        <index name="index">
+            <element name="planned_task_baseline"/>
+        </index>
+        <index name="index2">
+            <element name="pm_project"/>
+        </index>
+        <index name="index3">
+            <element name="portfolio"/>
+        </index>
+        <index name="index4">
+            <element name="program"/>
+        </index>
+    </element>
+</database>

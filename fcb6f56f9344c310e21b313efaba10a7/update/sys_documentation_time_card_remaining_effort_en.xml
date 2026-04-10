@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="remaining_effort" label="Remaining effort" language="en" table="time_card">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>remaining_effort</element>
+            <help/>
+            <hint/>
+            <label>Remaining effort</label>
+            <language>en</language>
+            <name>time_card</name>
+            <plural>Remaining efforts</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2026-04-08 17:28:27</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Remaining effort</sys_name>
+            <sys_package display_value="Project Portfolio Suite" source="com.snc.project_portfolio_suite">8cbf4bb6934c8710e21b313efaba1037</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Backup Global">fcb6f56f9344c310e21b313efaba10a7</sys_scope>
+            <sys_update_name>sys_documentation_time_card_remaining_effort_en</sys_update_name>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2026-04-08 17:28:27</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

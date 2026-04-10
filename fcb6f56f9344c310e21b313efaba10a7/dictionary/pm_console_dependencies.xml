@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true,update_synch=true" db_object_id="65bf8fb6934c8710e21b313efaba10dc" extends="sys_metadata" label="Planning Console Dependency" max_length="40" name="pm_console_dependencies" type="collection">
+        <element attributes="encode_utf8=false" label="Display Column" mandatory="true" max_length="32" name="pm_console_display_column" reference="pm_console_display_column" reference_cascade_rule="delete_no_workflow" type="reference"/>
+        <element attributes="encode_utf8=false" label="Console Table" max_length="32" name="pm_console_table" reference="pm_console_table" reference_cascade_rule="delete_no_workflow" type="reference"/>
+        <element default="global" hint="Domain to which the pm_console_dependencies belongs" label="Domain" max_length="32" name="sys_domain" type="domain_id"/>
+        <element dependent="table" display="true" label="Column" max_length="80" name="join" type="field_name"/>
+        <element label="Include Pending Notification Count" max_length="40" name="include_pending_notification_count" type="boolean"/>
+        <element dependent="table" label="Additional Query" max_length="65000" name="additional_query" type="template_value"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" default="in" label="Type" max_length="40" name="type" type="string">
+            <choice>
+                <element inactive_on_update="false" label="In" sequence="1" value="in"/>
+                <element inactive_on_update="false" label="Out" sequence="2" value="out"/>
+            </choice>
+        </element>
+        <element attributes="base_start=true" label="Table" max_length="80" name="table" table_reference="true" type="table_name"/>
+        <element label="Seeded" max_length="40" name="seeded" read_only="true" read_only_option="client_script_modifiable" type="boolean"/>
+        <index name="index">
+            <element name="pm_console_display_column"/>
+        </index>
+        <index name="index2">
+            <element name="pm_console_table"/>
+        </index>
+        <index name="index3">
+            <element name="sys_domain"/>
+        </index>
+    </element>
+</database>

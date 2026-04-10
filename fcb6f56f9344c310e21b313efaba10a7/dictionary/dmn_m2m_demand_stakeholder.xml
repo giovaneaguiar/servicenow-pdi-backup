@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="0cefcb7a934c8710e21b313efaba10ea" label="Demand Stakeholder" max_length="40" name="dmn_m2m_demand_stakeholder" type="collection">
+        <element attributes="edge_encryption_enabled=true" label="Function" max_length="80" name="expectation" type="string"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Influence" max_length="40" name="influence" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Medium" sequence="2" value="medium"/>
+                <element inactive_on_update="false" label="Low" sequence="3" value="low"/>
+                <element inactive_on_update="false" label="High" sequence="1" value="high"/>
+            </choice>
+        </element>
+        <element attributes="encode_utf8=false" label="Demand" mandatory="true" max_length="32" name="demand" reference="dmn_demand" reference_cascade_rule="delete" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" default="no" label="Approver" max_length="40" name="approver" type="string">
+            <choice>
+                <element inactive_on_update="false" label="No" sequence="1" value="no"/>
+                <element inactive_on_update="false" label="Yes" sequence="2" value="yes"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Level of Interest" max_length="40" name="interest" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Medium" sequence="2" value="medium"/>
+                <element inactive_on_update="false" label="Low" sequence="3" value="low"/>
+                <element inactive_on_update="false" label="High" sequence="1" value="high"/>
+            </choice>
+        </element>
+        <element default="global" hint="Domain to which the m2m relationship belongs" label="Domain" max_length="32" name="sys_domain" type="domain_id"/>
+        <element hint="Auto added by the business rule" label="Auto" max_length="40" name="auto" read_only="true" read_only_option="strict_read_only" type="boolean"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" default="no" label="Assessment recipient" max_length="40" name="assessment" type="string">
+            <choice>
+                <element inactive_on_update="false" label="No" sequence="1" value="no"/>
+                <element inactive_on_update="false" label="Yes" sequence="2" value="yes"/>
+            </choice>
+        </element>
+        <element attributes="encode_utf8=false" label="Stakeholder" mandatory="true" max_length="32" name="stakeholder" reference="dmn_stakeholder_register" reference_cascade_rule="delete" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Engagement" max_length="40" name="engagement" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Resistant" sequence="2" value="resistant"/>
+                <element inactive_on_update="false" label="Neutral" sequence="3" value="neutral"/>
+                <element inactive_on_update="false" label="Leading" sequence="4" value="leading"/>
+                <element inactive_on_update="false" label="Supportive" sequence="1" value="supportive"/>
+            </choice>
+        </element>
+        <index name="index">
+            <element name="demand"/>
+        </index>
+        <index name="index2">
+            <element name="stakeholder"/>
+        </index>
+        <index name="index3">
+            <element name="sys_domain"/>
+        </index>
+    </element>
+</database>

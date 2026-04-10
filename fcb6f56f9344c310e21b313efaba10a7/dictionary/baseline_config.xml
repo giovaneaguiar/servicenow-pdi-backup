@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true,update_synch=true" db_object_id="6b00137e934c8710e21b313efaba1032" extends="sys_metadata" label="Baseline Configuration" max_length="40" name="baseline_config" type="collection">
+        <element attributes="allow_public=true,base_start=true,allow_public=true" hint="Baseline table based on source table" label="Baseline Table" mandatory="true" max_length="80" name="baseline_table" type="table_name"/>
+        <element attributes="edge_encryption_enabled=true" display="true" hint="name of baseline configuration" label="Name" mandatory="true" max_length="40" name="name" type="string"/>
+        <element attributes="show_condition_count=true" dependent="source_table" dependent_on_field="source_table" label="Condition" max_length="1000" name="condition" type="conditions"/>
+        <element attributes="allow_public=true,base_start=true,allow_public=true" label="Transaction Source Table" mandatory="true" max_length="80" name="source_table" type="table_name"/>
+        <element hint="Is Primary?" label="Primary" max_length="40" name="primary" type="boolean"/>
+        <element label="Complete Snapshot" max_length="40" name="complete_snapshot" type="boolean"/>
+        <element attributes="allow_references=true" dependent="source_table" label="Primary Reference Field" max_length="80" name="primary_reference" type="field_name"/>
+        <element attributes="encode_utf8=false" label="Parent Configuration" max_length="32" name="parent_config" reference="baseline_config" type="reference"/>
+        <index name="index">
+            <element name="parent_config"/>
+        </index>
+    </element>
+</database>

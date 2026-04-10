@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="3400d33e934c8710e21b313efaba1074" label="Forecast Period" max_length="40" name="itfm_forecast_period" type="collection">
+        <element attributes="encode_utf8=false" dependent="budget_period" display="true" label="Forecast period" mandatory="true" max_length="32" name="forecast_period" reference="fiscal_period" reference_qual="javascript:new ITFM_Budgeting().getAllForecastPeriods()" type="reference"/>
+        <element attributes="encode_utf8=false" label="Budget period" mandatory="true" max_length="32" name="itfm_budget_period" reference="itfm_budget_period" reference_qual="open_flag=false^EQ" type="reference"/>
+        <element default="true" label="Open" max_length="40" name="open_flag" type="boolean"/>
+        <index name="index">
+            <element name="forecast_period"/>
+        </index>
+        <index name="index2">
+            <element name="itfm_budget_period"/>
+        </index>
+    </element>
+</database>

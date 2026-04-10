@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="filter_by_schedule" label="Schedule" language="en" table="sys_filter_option_dynamic">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>filter_by_schedule</element>
+            <help/>
+            <hint>Schedule record defining time spans that can be selected as an operand in a filter</hint>
+            <label>Schedule</label>
+            <language>en</language>
+            <name>sys_filter_option_dynamic</name>
+            <plural>Schedules</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2026-04-08 17:27:08</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Schedule</sys_name>
+            <sys_package display_value="Dynamic Operands for DateTime Fields" source="com.glide.dynamic_operands.datetime">c5ff03fa934c8710e21b313efaba104e</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Backup Global">fcb6f56f9344c310e21b313efaba10a7</sys_scope>
+            <sys_update_name>sys_documentation_sys_filter_option_dynamic_filter_by_schedule_en</sys_update_name>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2026-04-08 17:27:08</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

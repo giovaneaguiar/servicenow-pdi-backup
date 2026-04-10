@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_page">
+    <sp_page action="INSERT_OR_UPDATE">
+        <category>custom</category>
+        <css>.vbda7abc623882300fb0c949e27bf6544 .navbar-inverse {
+  background-color: #3f51b5 !important;
+}</css>
+        <draft>false</draft>
+        <dynamic_title_structure/>
+        <human_readable_url_structure/>
+        <id>ic_request_view</id>
+        <internal>false</internal>
+        <omit_watcher>false</omit_watcher>
+        <public>false</public>
+        <roles/>
+        <seo_script/>
+        <short_description/>
+        <sys_class_name>sp_page</sys_class_name>
+        <sys_created_by>giovane.aguiar</sys_created_by>
+        <sys_created_on>2025-10-26 15:06:45</sys_created_on>
+        <sys_id>43bb8ac293703a10e21b313efaba10d5</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>ic_request_view</sys_name>
+        <sys_package display_value="Global" source="global">global</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Backup Global">fcb6f56f9344c310e21b313efaba10a7</sys_scope>
+        <sys_update_name>sp_page_43bb8ac293703a10e21b313efaba10d5</sys_update_name>
+        <sys_updated_by>giovane.aguiar</sys_updated_by>
+        <sys_updated_on>2026-01-05 19:24:27</sys_updated_on>
+        <title>IC Request View</title>
+        <use_seo_script>false</use_seo_script>
+    </sp_page>
+    <sys_translated_text action="delete_multiple" query="documentkey=43bb8ac293703a10e21b313efaba10d5"/>
+</record_update>

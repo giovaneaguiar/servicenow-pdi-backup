@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="5990533a938c8710e21b313efaba107f" label="Team name" max_length="40" name="scrum_pp_team_name" type="collection">
+        <element default="global" hint="Domain to which the scrum team name belongs" label="Domain" max_length="32" name="sys_domain" type="domain_id"/>
+        <element attributes="edge_encryption_enabled=true" hint="A short description of the team" label="Short description" max_length="80" name="short_description" type="string"/>
+        <element attributes="edge_encryption_enabled=true" display="true" hint="The name by which this team is known" label="Name" mandatory="true" max_length="80" name="name" type="string"/>
+        <element default="javascript:current.getTableName();" hint="Holds the name of the table" label="Sys class name" max_length="40" name="sys_class_name" type="sys_class_name"/>
+        <index name="index">
+            <element name="sys_class_name"/>
+        </index>
+        <index name="index2">
+            <element name="sys_domain"/>
+        </index>
+    </element>
+</database>

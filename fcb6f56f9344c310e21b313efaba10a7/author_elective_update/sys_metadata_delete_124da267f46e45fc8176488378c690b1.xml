@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="question_choice">
+    <question_choice action="DELETE">
+        <inactive>false</inactive>
+        <misc>0</misc>
+        <order>100</order>
+        <published_ref/>
+        <question display_value="Tipo da Vaga">84343b0993b8f210e21b313efaba10cd</question>
+        <rec_misc>0</rec_misc>
+        <sys_class_name>question_choice</sys_class_name>
+        <sys_created_by>giovane.aguiar</sys_created_by>
+        <sys_created_on>2025-10-23 20:11:07</sys_created_on>
+        <sys_id>22a473c993b8f210e21b313efaba10d2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>BIC-AF/UFJF</sys_name>
+        <sys_package display_value="Global" source="global">global</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Global">global</sys_scope>
+        <sys_update_name>question_choice_22a473c993b8f210e21b313efaba10d2</sys_update_name>
+        <sys_updated_by>giovane.aguiar</sys_updated_by>
+        <sys_updated_on>2025-10-23 20:11:07</sys_updated_on>
+        <text>BIC-AF/UFJF</text>
+        <value>bic_af_ufjf</value>
+    </question_choice>
+    <fx_price action="DELETE" query="id=22a473c993b8f210e21b313efaba10d2"/>
+    <fx_price action="DELETE">
+        <amount>0</amount>
+        <currency display_value="USD">USD</currency>
+        <field>misc</field>
+        <id>22a473c993b8f210e21b313efaba10d2</id>
+        <parent/>
+        <reference_amount>0</reference_amount>
+        <reference_currency display_value="USD">USD</reference_currency>
+        <sys_created_by>giovane.aguiar</sys_created_by>
+        <sys_created_on>2025-10-23 20:11:07</sys_created_on>
+        <sys_id>eea473c993b8f210e21b313efaba10d8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>giovane.aguiar</sys_updated_by>
+        <sys_updated_on>2025-10-23 20:11:07</sys_updated_on>
+        <table>question_choice</table>
+        <type>calculated</type>
+    </fx_price>
+    <fx_price action="DELETE">
+        <amount>0</amount>
+        <currency display_value="USD">USD</currency>
+        <field>rec_misc</field>
+        <id>22a473c993b8f210e21b313efaba10d2</id>
+        <parent/>
+        <reference_amount>0</reference_amount>
+        <reference_currency display_value="USD">USD</reference_currency>
+        <sys_created_by>giovane.aguiar</sys_created_by>
+        <sys_created_on>2025-10-23 20:11:07</sys_created_on>
+        <sys_id>a6a473c993b8f210e21b313efaba10d8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>giovane.aguiar</sys_updated_by>
+        <sys_updated_on>2025-10-23 20:11:07</sys_updated_on>
+        <table>question_choice</table>
+        <type>calculated</type>
+    </fx_price>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Global">global</application>
+        <file_path/>
+        <instance_id>81b2fd743ba82e54986d048aa4e45ad4</instance_id>
+        <instance_name>dev309903</instance_name>
+        <name>question_choice_22a473c993b8f210e21b313efaba10d2</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="question_choice"><question_choice action="INSERT_OR_UPDATE"><inactive>false</inactive><misc>0</misc><order>100</order><published_ref/><question display_value="Tipo da Vaga">84343b0993b8f210e21b313efaba10cd</question><rec_misc>0</rec_misc><sys_class_name>question_choice</sys_class_name><sys_created_by>giovane.aguiar</sys_created_by><sys_created_on>2025-10-23 20:11:07</sys_created_on><sys_id>22a473c993b8f210e21b313efaba10d2</sys_id><sys_mod_count>0</sys_mod_count><sys_name>BIC-AF/UFJF</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>question_choice_22a473c993b8f210e21b313efaba10d2</sys_update_name><sys_updated_by>giovane.aguiar</sys_updated_by><sys_updated_on>2025-10-23 20:11:07</sys_updated_on><text>BIC-AF/UFJF</text><value>bic_af_ufjf</value></question_choice><fx_price action="delete_multiple" query="id=22a473c993b8f210e21b313efaba10d2"/><fx_price action="INSERT_OR_UPDATE"><amount>0</amount><currency display_value="USD">USD</currency><field>misc</field><id>22a473c993b8f210e21b313efaba10d2</id><parent/><reference_amount>0</reference_amount><reference_currency display_value="USD">USD</reference_currency><sys_created_by>giovane.aguiar</sys_created_by><sys_created_on>2025-10-23 20:11:07</sys_created_on><sys_id>eea473c993b8f210e21b313efaba10d8</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>giovane.aguiar</sys_updated_by><sys_updated_on>2025-10-23 20:11:07</sys_updated_on><table>question_choice</table><type>calculated</type></fx_price><fx_price action="INSERT_OR_UPDATE"><amount>0</amount><currency display_value="USD">USD</currency><field>rec_misc</field><id>22a473c993b8f210e21b313efaba10d2</id><parent/><reference_amount>0</reference_amount><reference_currency display_value="USD">USD</reference_currency><sys_created_by>giovane.aguiar</sys_created_by><sys_created_on>2025-10-23 20:11:07</sys_created_on><sys_id>a6a473c993b8f210e21b313efaba10d8</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>giovane.aguiar</sys_updated_by><sys_updated_on>2025-10-23 20:11:07</sys_updated_on><table>question_choice</table><type>calculated</type></fx_price></record_update>]]></payload>
+        <payload_hash>-1715830015</payload_hash>
+        <record_name>BIC-AF/UFJF</record_name>
+        <reverted_from/>
+        <source>7ca39aecc891221055906c7518aa2d62</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>giovane.aguiar</sys_created_by>
+        <sys_created_on>2025-10-23 20:11:07</sys_created_on>
+        <sys_id>62a473c993b8f210e21b313efaba10db</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19a12b2505d0000001</sys_recorded_at>
+        <sys_updated_by>giovane.aguiar</sys_updated_by>
+        <sys_updated_on>2025-10-23 20:11:07</sys_updated_on>
+        <type>Question Choice</type>
+        <update_guid>66a473c9e7b8f210f1c306d8f255bfda</update_guid>
+        <update_guid_history>66a473c9e7b8f210f1c306d8f255bfda:-1715830015</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="BIC-AF/UFJF">e847349d93fcf210e21b313efaba1095</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>giovane.aguiar</sys_created_by>
+        <sys_created_on>2025-10-24 01:02:04</sys_created_on>
+        <sys_db_object display_value="" name="question_choice">question_choice</sys_db_object>
+        <sys_id>124da267f46e45fc8176488378c690b1</sys_id>
+        <sys_metadata>22a473c993b8f210e21b313efaba10d2</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>BIC-AF/UFJF</sys_name>
+        <sys_package display_value="Global" source="global">global</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Backup Global">fcb6f56f9344c310e21b313efaba10a7</sys_scope>
+        <sys_scope_delete display_value="">3a08cd4d4e9544da90041791f25d2984</sys_scope_delete>
+        <sys_update_name>sys_metadata_delete_124da267f46e45fc8176488378c690b1</sys_update_name>
+        <sys_update_version display_value="question_choice_22a473c993b8f210e21b313efaba10d2">62a473c993b8f210e21b313efaba10db</sys_update_version>
+        <sys_updated_by>giovane.aguiar</sys_updated_by>
+        <sys_updated_on>2025-10-24 01:02:04</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="98cfcbf6934c8710e21b313efaba10c3" label="Budget Cost Center" max_length="40" name="fm_budget_cost_center" type="collection">
+        <element attributes="encode_utf8=false" label="Cost center" max_length="32" name="cost_center" reference="cmn_cost_center" type="reference"/>
+        <element default="global" label="Domain" max_length="32" name="sys_domain" type="domain_id"/>
+        <element attributes="encode_utf8=false" label="Budget" max_length="32" name="budget" reference="fm_budget" type="reference"/>
+        <index name="index">
+            <element name="budget"/>
+        </index>
+        <index name="index2">
+            <element name="cost_center"/>
+        </index>
+        <index name="index3">
+            <element name="sys_domain"/>
+        </index>
+    </element>
+</database>

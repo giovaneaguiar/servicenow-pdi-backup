@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true,update_synch=true" db_object_id="11bf8fb6934c8710e21b313efaba104a" extends="sys_metadata" label="Planned task Recalculation Exclusions" max_length="40" name="planned_task_recalculation_exclusions" read_roles="project_user" type="collection">
+        <element attributes="base_start=true" label="Exclude Table" max_length="80" name="exclude_table" type="table_name"/>
+    </element>
+</database>

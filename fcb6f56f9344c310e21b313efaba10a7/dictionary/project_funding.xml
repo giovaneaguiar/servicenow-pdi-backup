@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" audit="true" db_object_id="06105f7e934c8710e21b313efaba1056" label="Project Funding" max_length="40" name="project_funding" type="collection">
+        <element default="0" label="Operating budget" max_length="15" name="opex_budget" type="decimal"/>
+        <element default="0" label="Portfolio Index" max_length="40" name="portfolio_index" type="integer"/>
+        <element default="0" label="Capex target" max_length="15" name="capex_target" type="decimal"/>
+        <element default="0" label="Capital budget" max_length="15" name="capex_budget" type="decimal"/>
+        <element default="0" label="Program Index" max_length="40" name="program_index" type="integer"/>
+        <element default="0" label="Target" max_length="15" name="target" type="decimal"/>
+        <element label="Allocated" max_length="40" name="allocated" type="boolean"/>
+        <element default="0" label="Budget" max_length="15" name="budget" type="decimal"/>
+        <element attributes="encode_utf8=false" label="Portfolio" max_length="32" name="portfolio" reference="pm_portfolio" type="reference"/>
+        <element default="global" hint="Domain to which the funding belongs" label="Domain" max_length="32" name="sys_domain" type="domain_id"/>
+        <element default="0" label="Opex target" max_length="15" name="opex_target" type="decimal"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" default="draft" hint="State" label="State" max_length="40" name="state" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Draft" sequence="1" value="draft"/>
+                <element inactive_on_update="false" label="Tracking" sequence="5" value="tracking"/>
+                <element inactive_on_update="false" label="Planning" sequence="2" value="planning"/>
+                <element inactive_on_update="false" label="Budgeting" sequence="3" value="budgeting"/>
+                <element inactive_on_update="false" label="Allocation" sequence="4" value="allocation"/>
+            </choice>
+        </element>
+        <element attributes="encode_utf8=false" label="Program" max_length="32" name="program" reference="pm_program" type="reference"/>
+        <index name="index">
+            <element name="portfolio"/>
+        </index>
+        <index name="index2">
+            <element name="program"/>
+        </index>
+        <index name="index3">
+            <element name="sys_domain"/>
+        </index>
+    </element>
+</database>

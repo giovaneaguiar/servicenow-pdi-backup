@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true,update_synch=true" db_object_id="0a101f7e934c8710e21b313efaba10ee" extends="sys_metadata" label="PM Home Page Card" max_length="40" name="pm_home_page_card" type="collection">
+        <element attributes="encode_utf8=false" label="Config" mandatory="true" max_length="32" name="config" reference="pm_home_page_config" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" label="State" mandatory="true" max_length="40" name="state" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Pending" sequence="2" value="pending_states"/>
+                <element inactive_on_update="false" label="Work in progress" sequence="3" value="work_in_progress_states"/>
+                <element inactive_on_update="false" label="Closed" sequence="4" value="close_states"/>
+                <element inactive_on_update="false" label="Open" sequence="1" value="open_states"/>
+            </choice>
+        </element>
+        <element label="Order" mandatory="true" max_length="40" name="order" type="integer"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Value" mandatory="true" max_length="40" name="value" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Updates" sequence="1" value="updates"/>
+                <element inactive_on_update="false" label="Last missed milestone" sequence="2" value="missed_mile_stone"/>
+            </choice>
+        </element>
+        <element label="Content" mandatory="true" max_length="8000" name="content" type="json"/>
+        <index name="index">
+            <element name="config"/>
+        </index>
+    </element>
+</database>

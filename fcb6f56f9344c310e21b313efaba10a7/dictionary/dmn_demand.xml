@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" audit="true" db_object_id="abdf0b7a934c8710e21b313efaba1045" extends="task" label="Demand" max_length="40" name="dmn_demand" type="collection">
+        <element attributes="omit_sys_original=true" label="Net present value" max_length="20" name="npv_value" read_only="true" read_only_option="client_script_modifiable" type="currency"/>
+        <element attributes="omit_sys_original=true" hint="Expected Financial benefit value of this Request" label="Financial benefit" max_length="20" name="financial_benefit" type="currency"/>
+        <element attributes="array=denormalized,no_sort=true,slushbucket_ref_no_expand=true" label="Business Capabilities" max_length="4000" name="business_capabilities" reference="cmdb_ci_business_capability" type="glide_list"/>
+        <element label="In scope" max_length="8000" name="in_scope" type="html"/>
+        <element attributes="encode_utf8=false,readonly_clickthrough=true" label="Story" max_length="32" name="scrum_story" read_only="true" read_only_option="strict_read_only" reference="rm_story" type="reference"/>
+        <element attributes="array=denormalized,no_sort=true,slushbucket_ref_no_expand=true" label="Strategies" max_length="4000" name="strategic_objectives" reference="strategic_objective" reference_qual="javascript: 'sys_idIN' + getStrategicObjectives(current.business_unit);" type="glide_list"/>
+        <element attributes="encode_utf8=false,tree_picker=true" label="Business Unit" max_length="32" name="business_unit" reference="business_unit" reference_qual="javascript: current.department.business_unit ? 'sys_idIN' + current.department.business_unit : ''" type="reference"/>
+        <element label="Enablers" max_length="8000" name="enablers" type="html"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" default="small" hint="How big is the demand" label="T-Shirt size" max_length="40" name="size" type="string">
+            <choice>
+                <element inactive_on_update="false" label="L - Large" sequence="3" value="large"/>
+                <element inactive_on_update="false" label="XL - Extra Large" sequence="4" value="xlarge"/>
+                <element inactive_on_update="false" label="XXL - Extra Extra Large" sequence="5" value="xxlarge"/>
+                <element inactive_on_update="false" label="S - Small" sequence="1" value="small"/>
+                <element inactive_on_update="false" label="M - Medium" sequence="2" value="medium"/>
+            </choice>
+        </element>
+        <element attributes="encode_utf8=false" label="Software Model" max_length="32" name="software_model" reference="cmdb_software_product_model" reference_qual="javascript:current.model_id.sys_class_name == 'cmdb_application_product_model' ? 'application_model='+current.model_id : ''" type="reference"/>
+        <element label="Out of scope" max_length="8000" name="out_of_scope" type="html"/>
+        <element label="Assumptions" max_length="8000" name="assumptions" type="html"/>
+        <element attributes="omit_sys_original=true" hint="Expected Captial expense associated with this Request" label="Capital expense" max_length="20" name="capital_outlay" type="currency"/>
+        <element attributes="encode_utf8=false,readonly_clickthrough=true" hint="Change created for this Demand if type is change" label="Change" max_length="32" name="change" read_only="true" read_only_option="client_script_modifiable" reference="change_request" type="reference"/>
+        <element default="5" label="Size" max_length="15" name="score_size" type="decimal"/>
+        <element default="5" label="Strategic Alignment" max_length="15" name="score_strategic_allignment" type="decimal"/>
+        <element attributes="encode_utf8=false" label="Department" max_length="32" name="department" reference="cmn_department" reference_qual="javascript: current.business_unit ? 'business_unit=' + current.business_unit : ''" type="reference"/>
+        <element attributes="encode_utf8=false" default="javascript:new RateModelUtils().getDefaultRateModel(current.getTableName())" label="Rate Model" max_length="32" name="rate_model" reference="rate_model" reference_qual="javascript:'active=true^rate_model_transaction_entity.transaction_entity_code='+(new RateModelUtils()).getContext(current.getTableName())+'^EQ'" type="reference" use_reference_qualifier="advanced"/>
+        <element attributes="edge_encryption_enabled=true" default="1" label="Visited States" max_length="255" name="visited_state" read_only="true" read_only_option="client_script_modifiable" type="string"/>
+        <element label="Internal rate of return %" max_length="15" name="irr_value" read_only="true" read_only_option="strict_read_only" type="decimal"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" choice_field="investment_class" choice_table="pm_project" label="Investment Class" max_length="40" name="investment_class" type="string">
+            <choice/>
+        </element>
+        <element attributes="encode_utf8=false" hint="Portfolio this demand falls under" label="Portfolio" max_length="32" name="portfolio" reference="pm_portfolio" reference_qual="javascript:&quot;sys_class_name=&quot;+SNC.PPMConfig.getPortfolioTable(current.getTableName())" type="reference"/>
+        <element attributes="omit_sys_original=true" label="Resource allocated cost" max_length="20" name="resource_allocated_cost" read_only="true" read_only_option="client_script_modifiable" type="currency"/>
+        <element attributes="encode_utf8=false" label="Submitted by" max_length="32" name="submitter" reference="sys_user" type="reference"/>
+        <element attributes="encode_utf8=false,readonly_clickthrough=true" hint="Defect created for this Demand if type is defect" label="Defect" max_length="32" name="defect" read_only="true" read_only_option="strict_read_only" reference="rm_defect" type="reference"/>
+        <element label="Barriers" max_length="8000" name="barriers" type="html"/>
+        <element default="0" label="Score" max_length="15" name="score" type="decimal"/>
+        <element attributes="array=denormalized,no_sort=true,slushbucket_ref_no_expand=true,tree_picker=true" label="Impacted Business Units" max_length="4000" name="impacted_business_units" reference="business_unit" type="glide_list"/>
+        <element label="Risk of not performing" max_length="8000" name="risk_of_not_performing" type="html"/>
+        <element attributes="array=denormalized,no_sort=true,slushbucket_ref_no_expand=true" hint="Related task records to this demand such as change, incident, problem, other demand and projects" label="Related Records" max_length="1024" name="related_records" reference="task" type="glide_list"/>
+        <element attributes="encode_utf8=false" hint="Manager of this demand" label="Demand manager" max_length="32" name="demand_manager" reference="sys_user" reference_qual="javascript:'roles='+DemandConfig.getDemandRole('manager', current.getTableName())" type="reference"/>
+        <element label="Demand Actual Effort" max_length="40" name="demand_actual_effort" read_only="true" read_only_option="strict_read_only" type="glide_duration"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" choice_field="investment_type" choice_table="pm_project" label="Investment Type" max_length="40" name="investment_type" type="string">
+            <choice/>
+        </element>
+        <element attributes="array=denormalized,no_sort=true,slushbucket_ref_no_expand=true" label="Goals" max_length="4000" name="goals" reference="goal" reference_qual="javascript:'sys_idIN' + getGoalIds(current.portfolio, current.strategic_objectives)" type="glide_list" use_reference_qualifier="advanced"/>
+        <element attributes="array=denormalized,no_sort=true,slushbucket_ref_no_expand=true" label="Collaborators" max_length="4000" name="collaborators" reference="sys_user" type="glide_list"/>
+        <element attributes="omit_sys_original=true" hint="Total value of operating budget across all fiscal years" label="Operating budget" max_length="20" name="operational_budget" read_only="true" read_only_option="client_script_modifiable" type="currency"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" default="javascript:DemandUtil.getCloseDemandOption(current);" dependent="type" hint="The options for closing a Demand are available only when the value of the Type field is set as Project" label="Close Demand" max_length="40" name="close_demand" type="string">
+            <choice>
+                <element dependent_value="project" inactive_on_update="false" label="On closure of project" sequence="2" value="on_closing_project"/>
+                <element dependent_value="project" inactive_on_update="false" label="-- None --" sequence="3" value="NULL_OVERRIDE"/>
+                <element dependent_value="project" inactive_on_update="false" label="On creation of project" sequence="1" value="on_creating_project"/>
+            </choice>
+        </element>
+        <element attributes="omit_sys_original=true" hint="Expected Operating expense associated with this Request" label="Operating expense" max_length="20" name="operational_outlay" type="currency"/>
+        <element choice="1" label="testesteses" max_length="40" name="u_testesteses" type="choice">
+            <choice/>
+        </element>
+        <element attributes="encode_utf8=false" hint="Manager of the Related Project" label="Project Manager" max_length="32" name="project_manager" reference="sys_user" reference_qual="javascript:'roles='+SNC.PPMConfig.getProjectRole('manager', current.getTableName())" type="reference"/>
+        <element attributes="encode_utf8=false,readonly_clickthrough=true" hint="Enhancement created for this Demand if type is Enhancement" label="Enhancement" max_length="32" name="enhancement" read_only="true" read_only_option="strict_read_only" reference="rm_enhancement" type="reference"/>
+        <element default="true" label="Assessment Required" max_length="40" name="assessment_required" type="boolean"/>
+        <element default="5" label="Risk" max_length="15" name="score_risk" type="decimal"/>
+        <element attributes="omit_sys_original=true" hint="Expected Other costs associated with this Request" label="Other costs" max_length="20" name="other_costs" type="currency"/>
+        <element label="Risk of performing" max_length="8000" name="risk_of_performing" type="html"/>
+        <element attributes="omit_sys_original=true" hint="Total value of capex budget across all fiscal years" label="Capital budget" max_length="20" name="capital_budget" read_only="true" read_only_option="client_script_modifiable" type="currency"/>
+        <element default="0" label="Discount Rate %" max_length="15" name="discount_rate" type="decimal"/>
+        <element choice="1" label="teste 2" max_length="40" name="u_teste_2" type="choice">
+            <choice/>
+        </element>
+        <element attributes="encode_utf8=false" label="Program" max_length="32" name="primary_program" reference="pm_program" reference_qual="javascript:'sys_idIN' + getPortfolioProgramIds(current.portfolio, current.getTableName());" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" hint="Approved start date is the approved start date of the demand. " label="Approved start date" max_length="40" name="approved_start_date" type="glide_date"/>
+        <element attributes="edge_encryption_enabled=true" hint="Approved end date is the approved end date of the demand." label="Approved end date" max_length="40" name="approved_end_date" type="glide_date"/>
+        <element attributes="omit_sys_original=true" hint="Expected Labor costs associated with this Request" label="Labor costs" max_length="20" name="labor_costs" type="currency"/>
+        <element attributes="omit_sys_original=true" label="Demand Actual Cost" max_length="20" name="demand_actual_cost" read_only="true" read_only_option="client_script_modifiable" type="currency"/>
+        <element attributes="omit_sys_original=true" label="Resource planned cost" max_length="20" name="resource_planned_cost" read_only="true" read_only_option="client_script_modifiable" type="currency"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" default="javascript:DemandUtil.getProjectCalculationDefault(current);" dependent="type" label="Project calculation" max_length="40" name="calculation_type" type="string">
+            <choice>
+                <element inactive_on_update="false" label="-- None --" sequence="3" value="NULL_OVERRIDE"/>
+                <element dependent_value="project" inactive_on_update="false" label="Automatic" sequence="1" value="automatic"/>
+                <element dependent_value="project" inactive_on_update="false" label="Manual" sequence="2" value="manual"/>
+            </choice>
+        </element>
+        <element default="5" label="Cost" max_length="15" name="score_cost" type="decimal"/>
+        <element attributes="first_field=short_description,second_field=number" calculation="current.short_description + '\u200B' + current.number;" label="Demand" max_length="300" name="demand" type="composite_field" virtual="true"/>
+        <element attributes="encode_utf8=false" label="Model ID" max_length="32" name="model_id" reference="cmdb_model" type="reference"/>
+        <element default="5" label="Value" max_length="15" name="score_value" type="decimal"/>
+        <element attributes="array=denormalized,no_sort=true,slushbucket_ref_no_expand=true" label="Impacted Business Applications" max_length="4000" name="business_applications" reference="cmdb_ci_business_app" type="glide_list"/>
+    </element>
+</database>

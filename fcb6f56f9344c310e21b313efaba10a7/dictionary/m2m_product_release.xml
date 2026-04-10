@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" audit="true" db_object_id="9190533a938c8710e21b313efaba101d" label="Release Product" max_length="40" name="m2m_product_release" type="collection">
+        <element attributes="encode_utf8=false,no_truncate=true" hint="The product associated with this release" label="Product" max_length="32" name="model" reference="cmdb_model" type="reference"/>
+        <element default="global" hint="Domain to which the m2m_product_release belongs" label="Domain" max_length="32" name="sys_domain" type="domain_id"/>
+        <element default="javascript:current.getTableName();" hint="Holds the name of the table" label="Sys class name" max_length="40" name="sys_class_name" type="sys_class_name"/>
+        <element attributes="encode_utf8=false" hint="The release associated with this product" label="Release" max_length="32" name="release" reference="rm_release_scrum" type="reference"/>
+        <index name="index">
+            <element name="model"/>
+        </index>
+        <index name="index2">
+            <element name="release"/>
+        </index>
+        <index name="index3">
+            <element name="sys_class_name"/>
+        </index>
+        <index name="index4">
+            <element name="sys_domain"/>
+        </index>
+    </element>
+</database>

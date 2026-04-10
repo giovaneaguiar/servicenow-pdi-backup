@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="af1017be934c8710e21b313efaba109d" label="Custom console member" max_length="40" name="planned_task_custom_console_member" type="collection">
+        <element default="global" label="Domain" max_length="32" name="sys_domain" type="domain_id"/>
+        <element attributes="encode_utf8=false" hint="User Group associated with the console" label="User group" max_length="32" name="user_group" reference="sys_user_group" type="reference"/>
+        <element attributes="encode_utf8=false" hint="User associated with the console" label="User" max_length="32" name="user" reference="sys_user" type="reference"/>
+        <element attributes="encode_utf8=false" hint="Console the user belongs to" label="Console" max_length="32" name="console" reference="planned_task_custom_console" type="reference"/>
+        <index name="index">
+            <element name="console"/>
+        </index>
+        <index name="index2">
+            <element name="sys_domain"/>
+        </index>
+        <index name="index3">
+            <element name="user"/>
+        </index>
+        <index name="index4">
+            <element name="user_group"/>
+        </index>
+    </element>
+</database>

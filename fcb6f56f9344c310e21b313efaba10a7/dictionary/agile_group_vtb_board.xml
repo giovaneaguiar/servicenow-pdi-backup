@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="da90173a938c8710e21b313efaba107c" label="Agile Group Vtb Board" max_length="40" name="agile_group_vtb_board" type="collection">
+        <element default="global" label="Domain" max_length="32" name="sys_domain" type="domain_id"/>
+        <element attributes="encode_utf8=false" label="Vtb board" max_length="32" name="vtb_board" reference="vtb_board" reference_cascade_rule="delete" type="reference"/>
+        <element attributes="encode_utf8=false" label="Group" max_length="32" name="group" reference="sys_user_group" reference_cascade_rule="delete" reference_qual="typeLIKE1bff3b1493030200ea933007f67ffb6d" type="reference"/>
+        <index name="index">
+            <element name="group"/>
+        </index>
+        <index name="index2">
+            <element name="sys_domain"/>
+        </index>
+        <index name="index3">
+            <element name="vtb_board"/>
+        </index>
+    </element>
+</database>

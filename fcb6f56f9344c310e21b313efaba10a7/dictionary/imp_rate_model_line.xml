@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" audit="true" db_object_id="bd001b3e934c8710e21b313efaba1027" extends="sys_import_set_row" label="Rate Line Import Set" max_length="40" name="imp_rate_model_line" type="collection">
+        <element attributes="edge_encryption_enabled=true" default="javascript:getNextObjNumberPadded();" display="true" label="Number" max_length="128" name="u_number" type="string"/>
+        <element hint="Specify the rate for this rate model line." label="Rate" mandatory="true" max_length="15" name="u_rate" type="decimal"/>
+        <element attributes="edge_encryption_enabled=true" hint="Allows different rates for the same user" label="Rate type" max_length="40" name="u_rate_type" type="string"/>
+        <element attributes="edge_encryption_enabled=true" hint="Specify start date of this rate model line." label="Start date" max_length="40" name="u_start_date" type="glide_date"/>
+        <element attributes="edge_encryption_enabled=true" hint="Select the base currency for this rate model line." label="Currency" max_length="40" name="u_currency" type="string"/>
+        <element label="Description" max_length="250" name="u_description" type="wide_text"/>
+        <element attributes="edge_encryption_enabled=true" hint="Assign a rate model to this rate mode line." label="Rate model" mandatory="true" max_length="40" name="u_rate_model" type="string"/>
+        <element attributes="edge_encryption_enabled=true" hint="Specify the end date for this rate model line." label="End date" max_length="40" name="u_end_date" type="glide_date"/>
+        <index name="index">
+            <element name="u_number"/>
+        </index>
+    </element>
+</database>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true,ignore_delete_children=true" audit="true" db_object_id="88905ff6938c8710e21b313efaba10e7" extends="rm_feature" label="Story" max_length="40" name="rm_story" type="collection">
+        <element hint="Overall rank for all stories" label="Rank" max_length="40" name="rank" type="integer"/>
+        <element attributes="encode_utf8=false" hint="Identifies the sprint that this story belongs to" label="Sprint" max_length="32" name="sprint" reference="rm_sprint" reference_floats="true" reference_qual="javascript:ScrumSecurityManager.getStoryDotSprint(current)" type="reference"/>
+        <element attributes="no_audit=true" label="Team Index" max_length="40" name="team_index" type="order_index"/>
+        <element attributes="encode_utf8=false" hint="Identifies original story reference" label="Split from" max_length="32" name="split_from" reference="rm_story" type="reference"/>
+        <element hint="Indicates that this story is blocked" label="Blocked" max_length="40" name="blocked" type="boolean"/>
+        <element hint="An estimated amount of effort required to complete this story" label="Points" max_length="40" name="story_points" type="integer"/>
+        <element attributes="encode_utf8=false" hint="The enhancement that this story was derived from" label="Enhancement" max_length="32" name="enhancement" reference="rm_enhancement" reference_floats="true" type="reference"/>
+        <element hint="Rank for all stories of a Product" label="Product rank" max_length="40" name="product_rank" type="integer"/>
+        <element label="Acceptance criteria" max_length="4000" name="acceptance_criteria" type="html"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" default="product" hint="Identifies the backlog type that this story is associated with" label="Backlog Type" max_length="40" name="backlog_type" read_only="true" read_only_option="strict_read_only" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Project" value="project"/>
+                <element inactive_on_update="false" label="One Off" value="oneoff"/>
+                <element inactive_on_update="false" label="Product" value="product"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" hint="The reason for the story being blocked" label="Blocked reason" max_length="1000" name="blocked_reason" type="string"/>
+        <element attributes="encode_utf8=false" hint="The defect that this story was derived from" label="Defect" max_length="32" name="defect" reference="rm_defect" reference_floats="true" type="reference"/>
+        <element label="Enabler" max_length="40" name="is_enabler" type="boolean"/>
+        <element attributes="no_audit=true" label="Product Index" max_length="40" name="product_rel_index" type="order_index"/>
+        <element attributes="encode_utf8=false" hint="Identifies the project that this story is associated with" label="Project" max_length="32" name="project" reference="pm_project" reference_floats="true" reference_qual="javascript:ScrumSecurityManager.getStoryDotProject(current);" type="reference"/>
+        <element attributes="encode_utf8=false" hint="Identifies the release that this story belongs to" label="Release" max_length="32" name="release" reference="rm_release_scrum" reference_floats="true" reference_qual="javascript:ScrumSecurityManager.getStoryDotRelease(current)" type="reference"/>
+        <element attributes="no_audit=true" label="Project Index" max_length="40" name="project_index" type="order_index"/>
+        <element attributes="no_audit=true" label="Release Index" max_length="40" name="release_index" type="order_index"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" hint="The type of story this is" label="Type" max_length="40" name="type" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Development" sequence="1" value="Development"/>
+                <element inactive_on_update="false" label="Documentation" sequence="2" value="Documentation"/>
+                <element inactive_on_update="false" label="Spike" sequence="3" value="Spike"/>
+            </choice>
+        </element>
+        <element attributes="encode_utf8=false,readonly_clickthrough=true" hint="Identifies the demand that this story is associated with" label="Demand" max_length="32" name="demand" read_only="true" read_only_option="client_script_modifiable" reference="dmn_demand" reference_floats="true" type="reference"/>
+        <element hint="Rank for all stories of an Assignment Group" label="Group rank" max_length="40" name="group_rank" type="integer"/>
+        <element attributes="encode_utf8=false" hint="Identifies the epic that this story belongs to" label="Epic" max_length="32" name="epic" reference="rm_epic" reference_floats="true" reference_qual="javascript:ScrumSecurityManager.getStoryDotEpic(current)" type="reference"/>
+        <element attributes="encode_utf8=false" hint="Identifies the project phase that this story is associated with" label="Project phase" max_length="32" name="project_phase" reference="pm_project_task" reference_floats="true" reference_qual="javascript:'sys_class_nameIN'+PPMRoleClassMapper.getClasses('project_task', gs.getUser()) + '^sys_idIN'+ScrumSecurityManager.getStoryDotPhases(current).join(',');" type="reference"/>
+        <element hint="The prerequisites for this Test Case" label="Prerequisites" max_length="8000" name="prereq" type="html"/>
+        <element attributes="encode_utf8=false" hint="Identifies the scrum team that this story is associated with" label="Team" max_length="32" name="team" reference="scrum_pp_team" reference_floats="true" reference_qual="javascript:'sys_idIN'+ScrumSecurityManager.getStoryDotTeam(current).join(',')" type="reference"/>
+        <element attributes="no_audit=true" label="Sprint Index" max_length="40" name="sprint_index" type="order_index"/>
+        <element hint="Global rank for all stories" label="Global rank" max_length="40" name="global_rank" read_only="true" read_only_option="strict_read_only" type="longint"/>
+        <index name="index">
+            <element name="project_phase"/>
+        </index>
+        <index name="index2">
+            <element name="project"/>
+        </index>
+        <index name="index3">
+            <element name="epic"/>
+        </index>
+        <index name="index4">
+            <element name="defect"/>
+        </index>
+        <index name="index5">
+            <element name="demand"/>
+        </index>
+        <index name="index6">
+            <element name="sprint"/>
+        </index>
+        <index name="index7">
+            <element name="split_from"/>
+        </index>
+        <index name="index8">
+            <element name="enhancement"/>
+        </index>
+        <index name="index9">
+            <element name="release"/>
+        </index>
+        <index name="index10">
+            <element name="team"/>
+        </index>
+    </element>
+</database>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="f5bf43f6934c8710e21b313efaba1002" label="Planned Task Notification" max_length="40" name="planned_task_notification" type="collection">
+        <element label="Viewed" max_length="40" name="viewed" read_only="true" read_only_option="client_script_modifiable" type="boolean"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Status" max_length="40" name="status" read_only="true" read_only_option="client_script_modifiable" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Archive" sequence="3" value="archive"/>
+                <element inactive_on_update="false" label="Accept" sequence="1" value="accept"/>
+                <element inactive_on_update="false" label="Reject" sequence="2" value="reject"/>
+            </choice>
+        </element>
+        <element attributes="encode_utf8=false" label="Task Top Task" max_length="32" name="task_top_task" read_only="true" read_only_option="client_script_modifiable" reference="planned_task" type="reference"/>
+        <element attributes="encode_utf8=false" label="Source" max_length="32" name="source" read_only="true" read_only_option="client_script_modifiable" reference="planned_task" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" label="Message" max_length="800" name="message" type="string"/>
+        <element attributes="encode_utf8=false" label="Relation to be applied" max_length="32" name="relation_applied" read_only="true" read_only_option="client_script_modifiable" reference="planned_task_rel_planned_task" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" default="new" label="State" max_length="40" name="state" read_only="true" read_only_option="client_script_modifiable" type="string">
+            <choice>
+                <element inactive_on_update="false" label="New" sequence="1" value="new"/>
+                <element inactive_on_update="false" label="Processed" sequence="2" value="processed"/>
+            </choice>
+        </element>
+        <element default="global" hint="Domain to which the notification belongs" label="Domain" max_length="32" name="sys_domain" type="domain_id"/>
+        <element attributes="encode_utf8=false" label="Task" max_length="32" name="task" read_only="true" read_only_option="client_script_modifiable" reference="planned_task" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" label="Applied Start date" max_length="40" name="start_date" read_only="true" read_only_option="client_script_modifiable" type="glide_date_time"/>
+        <element attributes="encode_utf8=false" label="Shadow of Task" max_length="32" name="shadow_task" read_only="true" read_only_option="client_script_modifiable" reference="planned_task" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" label="Previous Start date" max_length="40" name="previous_start_date" read_only="true" read_only_option="client_script_modifiable" type="glide_date_time"/>
+        <index name="index">
+            <element name="relation_applied"/>
+        </index>
+        <index name="index2">
+            <element name="shadow_task"/>
+        </index>
+        <index name="index3">
+            <element name="source"/>
+        </index>
+        <index name="index4">
+            <element name="sys_domain"/>
+        </index>
+        <index name="index5">
+            <element name="task"/>
+        </index>
+        <index name="index6">
+            <element name="task_top_task"/>
+        </index>
+    </element>
+</database>

@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_choice action="INSERT_OR_UPDATE" field="distribute_cost" table="fm_contract_rate_card" version="3">
+        <sys_choice_set action="INSERT_OR_UPDATE">
+            <element>distribute_cost</element>
+            <name>fm_contract_rate_card</name>
+            <sys_class_name>sys_choice_set</sys_class_name>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2026-04-08 17:32:16</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>distribute_cost</sys_name>
+            <sys_package display_value="Cost Management" source="com.snc.cost_management">2abf07f6934c8710e21b313efaba1092</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Backup Global">fcb6f56f9344c310e21b313efaba10a7</sys_scope>
+            <sys_update_name>sys_choice_fm_contract_rate_card_distribute_cost</sys_update_name>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2026-04-08 17:32:16</sys_updated_on>
+        </sys_choice_set>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>distribute_cost</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Allocate and distribute cost per asset</label>
+            <language>en</language>
+            <name>fm_contract_rate_card</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2012-09-13 20:44:14</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>3</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2012-09-17 17:19:28</sys_updated_on>
+            <value>per_asset</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>distribute_cost</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Allocate and distribute cost based on value</label>
+            <language>en</language>
+            <name>fm_contract_rate_card</name>
+            <sequence>1</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2012-09-13 20:44:14</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>7</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2012-09-17 17:20:57</sys_updated_on>
+            <value>on_value</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>distribute_cost</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Allocate and distribute cost per user</label>
+            <language>en</language>
+            <name>fm_contract_rate_card</name>
+            <sequence>2</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2012-09-13 21:35:44</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>4</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2012-09-17 17:20:09</sys_updated_on>
+            <value>per_user</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>distribute_cost</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Allocate cost to contract</label>
+            <language>en</language>
+            <name>fm_contract_rate_card</name>
+            <sequence>3</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2012-09-13 21:35:44</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>3</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2012-09-17 17:20:22</sys_updated_on>
+            <value>to_contract</value>
+        </sys_choice>
+    </sys_choice>
+    <sys_claim action="INSERT_OR_UPDATE">
+        <claim_owner_scope display_value="Backup Global">fcb6f56f9344c310e21b313efaba10a7</claim_owner_scope>
+        <claim_timestamp>19d78f9c51b0000001</claim_timestamp>
+        <metadata_update_name>sys_choice_fm_contract_rate_card_distribute_cost</metadata_update_name>
+        <previous_claim_app_version>1.0.0</previous_claim_app_version>
+        <previous_claim_name>Backup Global</previous_claim_name>
+        <previous_claim_scope>fcb6f56f9344c310e21b313efaba10a7</previous_claim_scope>
+        <sys_created_by>giovane.aguiar</sys_created_by>
+        <sys_created_on>2026-04-10 19:58:48</sys_created_on>
+        <sys_id>8e86426f9308c310e21b313efaba10ce</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>giovane.aguiar</sys_updated_by>
+        <sys_updated_on>2026-04-10 19:58:48</sys_updated_on>
+    </sys_claim>
+</record_update>

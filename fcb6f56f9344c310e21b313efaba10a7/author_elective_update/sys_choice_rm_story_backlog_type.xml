@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_choice action="INSERT_OR_UPDATE" field="backlog_type" table="rm_story" version="3">
+        <sys_choice_set action="INSERT_OR_UPDATE">
+            <element>backlog_type</element>
+            <name>rm_story</name>
+            <sys_class_name>sys_choice_set</sys_class_name>
+            <sys_created_by>giovane.aguiar</sys_created_by>
+            <sys_created_on>2026-04-08 17:48:54</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>backlog_type</sys_name>
+            <sys_package display_value="Agile Development" source="com.snc.sdlc.scrum.pp">5b80dbf6938c8710e21b313efaba105e</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Backup Global">fcb6f56f9344c310e21b313efaba10a7</sys_scope>
+            <sys_update_name>sys_choice_rm_story_backlog_type</sys_update_name>
+            <sys_updated_by>giovane.aguiar</sys_updated_by>
+            <sys_updated_on>2026-04-08 17:48:54</sys_updated_on>
+        </sys_choice_set>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>backlog_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>One Off</label>
+            <language>en</language>
+            <name>rm_story</name>
+            <sequence/>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2014-11-19 05:47:20</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2014-11-19 05:47:20</sys_updated_on>
+            <value>oneoff</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>backlog_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Product</label>
+            <language>en</language>
+            <name>rm_story</name>
+            <sequence/>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2014-11-19 05:47:55</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2014-11-19 05:47:55</sys_updated_on>
+            <value>product</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>backlog_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Project</label>
+            <language>en</language>
+            <name>rm_story</name>
+            <sequence/>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2014-11-19 05:47:39</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2014-11-19 05:47:39</sys_updated_on>
+            <value>project</value>
+        </sys_choice>
+    </sys_choice>
+    <sys_claim action="INSERT_OR_UPDATE">
+        <claim_owner_scope display_value="Backup Global">fcb6f56f9344c310e21b313efaba10a7</claim_owner_scope>
+        <claim_timestamp>19d78f9bb850000001</claim_timestamp>
+        <metadata_update_name>sys_choice_rm_story_backlog_type</metadata_update_name>
+        <previous_claim_app_version>1.0.0</previous_claim_app_version>
+        <previous_claim_name>Backup Global</previous_claim_name>
+        <previous_claim_scope>fcb6f56f9344c310e21b313efaba10a7</previous_claim_scope>
+        <sys_created_by>giovane.aguiar</sys_created_by>
+        <sys_created_on>2026-04-10 19:58:45</sys_created_on>
+        <sys_id>9186ce2f9308c310e21b313efaba10e7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>giovane.aguiar</sys_updated_by>
+        <sys_updated_on>2026-04-10 19:58:45</sys_updated_on>
+    </sys_claim>
+</record_update>
